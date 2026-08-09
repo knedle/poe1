@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE1 — Vendor Prices Chart</title>
+<style>
+  :root{
+    --bg:#0a0806;
+    --panel:#14100b;
+    --panel-2:#1b160f;
+    --line:#3a2f1e;
+    --line-soft:#26200f;
+    --gold:#c8aa6e;
+    --gold-dim:#8a7442;
+    --text:#cbbf9f;
+    --dim:#8a7f68;
+    --accent:#e8d3a0;
+    --src:#d8b86a;
+    --calc:#7fc98a;
+    --shadow:0 0 0 1px rgba(200,170,110,.08), 0 8px 28px rgba(0,0,0,.6);
+  }
+
+  *{box-sizing:border-box}
+
+  body{
+    margin:0;
+    padding:28px 18px 64px;
+    background:
+      radial-gradient(1100px 620px at 50% -8%, #1d1710 0%, transparent 62%),
+      var(--bg);
+    color:var(--text);
+    font-family:"Fontin SmallCaps","Fontin",Georgia,"Times New Roman",serif;
+    font-size:15px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .wrap{max-width:640px;margin:0 auto}
+
+  /* ---------- header ---------- */
+  header{text-align:center;margin-bottom:26px}
+
+  h1{
+    margin:0 0 6px;
+    font-size:clamp(22px,4vw,32px);
+    font-weight:400;
+    letter-spacing:.09em;
+    text-transform:uppercase;
+    color:var(--accent);
+    text-shadow:0 0 22px rgba(200,170,110,.28);
+  }
+
+  .rule{
+    height:1px;width:min(420px,80%);margin:12px auto;
+    background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);
+  }
+
+  .sub{margin:0;color:var(--dim);font-size:13.5px}
+  .sub a{color:var(--gold);text-decoration:none;border-bottom:1px dotted var(--gold-dim)}
+  .sub a:hover{color:var(--accent)}
+
+  /* ---------- controls ---------- */
+  .bar{
+    display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between;
+    margin:0 0 14px;
+  }
+
+  .status{font-size:13.5px;color:var(--dim);flex:1 1 300px;min-height:20px}
+  .status b{color:var(--src);font-weight:400}
+  .status .rest{display:block;color:#a08a5c;font-size:12.5px}
+
+  button{
+    font-family:inherit;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);
+    background:linear-gradient(180deg,#2a2114,#1a140d);
+    border:1px solid var(--gold-dim);
+    padding:9px 22px;border-radius:2px;cursor:pointer;flex:none;
+    transition:background .15s,border-color .15s,color .15s;
+  }
+  button:hover{background:linear-gradient(180deg,#3a2d19,#221a10);border-color:var(--gold);color:#fff2d0}
+  button:active{transform:translateY(1px)}
+
+  /* ---------- table ---------- */
+  .panel{
+    background:linear-gradient(180deg,var(--panel-2),var(--panel));
+    border:1px solid var(--line);
+    border-radius:3px;
+    box-shadow:var(--shadow);
+    overflow-x:auto;
+  }
+
+  table{border-collapse:collapse;width:100%;min-width:520px}
+
+  thead th{
+    background:#191309;
+    border-bottom:1px solid var(--gold-dim);
+    padding:12px 16px;
+    font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--gold);text-align:left;white-space:nowrap;
+  }
+  thead th.num{text-align:right}
+
+  tbody td{
+    border-bottom:1px solid var(--line-soft);
+    padding:7px 16px;vertical-align:middle;
+  }
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr{transition:background .15s}
+  tbody tr:hover{background:rgba(200,170,110,.035)}
+
+  /* měna */
+  .orb{display:flex;align-items:center;gap:12px;white-space:nowrap}
+
+  .icon{
+    width:34px;height:34px;flex:none;display:block;
+    image-rendering:auto;
+    filter:drop-shadow(0 1px 3px rgba(0,0,0,.7));
+  }
+
+  .name{color:var(--text)}
+  tr.is-source .name{color:var(--src)}
+  tr.is-calc  .name{color:var(--calc)}
+
+  .price{color:var(--dim);font-size:13.5px;white-space:nowrap}
+  .price em{font-style:normal;color:var(--text)}
+
+  /* input */
+  td.inp{width:150px}
+
+  input[type=text]{
+    width:100%;
+    font-family:inherit;font-size:15px;text-align:right;font-variant-numeric:tabular-nums;
+    color:var(--accent);
+    background:#0c0906;
+    border:1px solid var(--line);
+    border-radius:2px;
+    padding:7px 10px;
+    outline:none;
+    transition:border-color .15s,box-shadow .15s,color .15s,background .15s;
+  }
+  input[type=text]::placeholder{color:#4b4335}
+  input[type=text]:focus{border-color:var(--gold);box-shadow:0 0 0 2px rgba(200,170,110,.14)}
+
+  tr.is-source input[type=text]{border-color:var(--src);color:var(--src);box-shadow:0 0 0 2px rgba(216,184,106,.16)}
+  input[type=text]:disabled{
+    background:#0e1410;border-color:#2c4432;color:var(--calc);
+    cursor:not-allowed;opacity:1;
+  }
+
+  /* zvýraznění řádků */
+  tr.is-source td{background:rgba(216,184,106,.07)}
+  tr.is-calc  td{background:rgba(127,201,138,.045)}
+  tr.dimmed td{opacity:.45}
+  tr.dimmed .icon{filter:grayscale(.7) drop-shadow(0 1px 3px rgba(0,0,0,.7))}
+
+  footer{
+    margin-top:20px;color:var(--dim);font-size:12.5px;line-height:1.75;
+  }
+  footer .back{margin:0 0 10px;font-size:13.5px}
+  footer .back a{color:var(--gold);text-decoration:none;border-bottom:1px dotted var(--gold-dim)}
+  footer .back a:hover{color:var(--accent)}
+  footer code{
+    font-family:ui-monospace,Consolas,monospace;font-size:12px;
+    color:var(--gold);background:#14100b;border:1px solid var(--line);
+    padding:1px 5px;border-radius:2px;
+  }
+
+  @media (max-width:620px){
+    body{padding:18px 10px 48px}
+    thead th{padding:10px 12px}
+    tbody td{padding:6px 12px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Vendor Prices Chart</h1>
+    <div class="rule"></div>
+    <p class="sub">
+      Path&nbsp;of&nbsp;Exile&nbsp;1 &mdash; přepočet měn přes vendor kurzy, vždy <b>2 úrovně nahoru a 2 dolů</b>.
+      Data:&nbsp;<a href="https://www.poewiki.net/wiki/Currency" target="_blank" rel="noopener">poewiki.net/wiki/Currency</a>
+    </p>
+  </header>
+
+  <div class="bar">
+    <div class="status" id="status">Zadej počet do libovolného řádku.</div>
+    <button type="button" id="reset">Reset</button>
+  </div>
+
+  <div class="panel">
+    <table>
+      <thead>
+        <tr>
+          <th>Měna</th>
+          <th>Vendor cena</th>
+          <th class="num">Počet</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p class="back"><a href="./">&larr; zpět na přehled</a></p>
+    Zaokrouhluje se <b>dolů</b> — nevyužitý zbytek se vypíše nad tabulkou.
+    Směrem k levnější měně je přepočet přesný.
+    Vypočtené řádky jsou zamčené; přepsáním jiného vstupu přepneš zdroj, <code>Esc</code> nebo tlačítko Reset vše vymaže.
+  </footer>
+
+</div>
+
+<script>
+"use strict";
+
+/* Řetěz od nejlevnější měny po nejdražší.
+   cost = kolik kusů předchozí (levnější) měny stojí 1 kus této měny u vendora.
+   Ikony jsou staženy z web.poecdn.com do složky img/. */
+const CHAIN = [
+  { id:"wisdom",     name:"Scroll of Wisdom",     cost:null },
+  { id:"portal",     name:"Portal Scroll",        cost:3    },
+  { id:"transmute",  name:"Orb of Transmutation", cost:7    },
+  { id:"augment",    name:"Orb of Augmentation",  cost:4    },
+  { id:"alteration", name:"Orb of Alteration",    cost:4    },
+  { id:"jeweller",   name:"Jeweller's Orb",       cost:2    },
+  { id:"fusing",     name:"Orb of Fusing",        cost:4    },
+  { id:"chance",     name:"Orb of Chance",        cost:1    },
+  { id:"scouring",   name:"Orb of Scouring",      cost:4    },
+  { id:"regret",     name:"Orb of Regret",        cost:2    },
+  { id:"alchemy",    name:"Orb of Alchemy",       cost:1    }
+];
+
+const SPAN = 2;                       // kolik úrovní každým směrem
+const nf = new Intl.NumberFormat("cs-CZ");
+const tbody  = document.getElementById("rows");
+const status = document.getElementById("status");
+
+let sourceIndex = null;
+
+/* ---------- render ---------- */
+CHAIN.forEach((c, i) => {
+  const tr = document.createElement("tr");
+  tr.dataset.index = i;
+
+  const price = c.cost === null
+    ? '<span class="price">základní měna</span>'
+    : '<span class="price"><em>' + c.cost + '×</em> ' + CHAIN[i - 1].name + '</span>';
+
+  tr.innerHTML =
+    '<td><span class="orb">' +
+      '<img class="icon" src="img/' + c.id + '.png" alt="" width="34" height="34">' +
+      '<span class="name">' + c.name + '</span>' +
+    '</span></td>' +
+    '<td>' + price + '</td>' +
+    '<td class="inp"><input type="text" inputmode="numeric" autocomplete="off" placeholder="0" ' +
+      'aria-label="Počet — ' + c.name + '"></td>';
+
+  tbody.appendChild(tr);
+});
+
+const rows   = [...tbody.querySelectorAll("tr")];
+const inputs = rows.map(tr => tr.querySelector("input"));
+
+/* ---------- výpočet ---------- */
+function parseCount(raw) {
+  const cleaned = raw.replace(/[\s .,]/g, "");
+  if (!/^\d+$/.test(cleaned)) return null;
+  const n = parseInt(cleaned, 10);
+  return n > 0 ? n : null;
+}
+
+function compute(src, amount) {
+  const out = {};                     // { index: {amount, dir, rest, restOf} }
+
+  // nahoru = k dražší měně, dělení kurzem, zaokrouhlení dolů
+  let cur = amount;
+  for (let step = 1; step <= SPAN; step++) {
+    const i = src + step;
+    if (i >= CHAIN.length) break;
+    const rate = CHAIN[i].cost;
+    const got  = Math.floor(cur / rate);
+    out[i] = { amount: got, dir: "up", rest: cur - got * rate, restOf: CHAIN[i - 1].name };
+    cur = got;
+    if (got === 0) break;             // dál už není z čeho počítat
+  }
+
+  // dolů = k levnější měně, násobení kurzem, přesné
+  cur = amount;
+  for (let step = 1; step <= SPAN; step++) {
+    const i = src - step;
+    if (i < 0) break;
+    cur = cur * CHAIN[i + 1].cost;
+    out[i] = { amount: cur, dir: "down", rest: 0 };
+  }
+
+  return out;
+}
+
+/* ---------- vykreslení stavu ---------- */
+function paint() {
+  const amount = sourceIndex === null ? null : parseCount(inputs[sourceIndex].value);
+  const active = sourceIndex !== null && amount !== null;
+  const calc   = active ? compute(sourceIndex, amount) : {};
+
+  rows.forEach((tr, i) => {
+    const input = inputs[i];
+    const res   = calc[i];
+
+    tr.classList.toggle("is-source", i === sourceIndex);
+    tr.classList.toggle("is-calc",   !!res);
+    tr.classList.toggle("dimmed",    active && i !== sourceIndex && !res);
+
+    if (res) {
+      input.disabled = true;
+      input.value    = nf.format(res.amount);
+      input.title    = res.dir === "up"
+        ? "↑ dražší" + (res.rest > 0 ? " — zbývá " + nf.format(res.rest) + "× " + res.restOf : "")
+        : "↓ levnější";
+    } else {
+      input.disabled = false;
+      input.title    = "";
+      if (i !== sourceIndex) input.value = "";
+    }
+  });
+
+  if (!active) {
+    status.textContent = "Zadej počet do libovolného řádku.";
+    return;
+  }
+
+  const rests = Object.keys(calc).map(Number)
+    .filter(i => calc[i].rest > 0)
+    .sort((a, b) => a - b)
+    .map(i => nf.format(calc[i].rest) + "× " + calc[i].restOf);
+
+  status.innerHTML =
+    "Zdroj: <b>" + nf.format(amount) + "× " + CHAIN[sourceIndex].name + "</b>" +
+    (rests.length ? '<span class="rest">nevyužitý zbytek: ' + rests.join(", ") + "</span>" : "");
+}
+
+/* ---------- události ---------- */
+inputs.forEach((input, i) => {
+  // Zdroj se přepíná až psaním — pouhé proklikání/protabování inputů nic nemaže.
+  input.addEventListener("input", () => {
+    sourceIndex = i;
+    paint();
+  });
+});
+
+function reset() {
+  sourceIndex = null;
+  inputs.forEach(inp => { inp.disabled = false; inp.value = ""; inp.title = ""; });
+  paint();
+}
+
+document.getElementById("reset").addEventListener("click", () => { reset(); inputs[0].focus(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") reset(); });
+
+paint();
+</script>
+</body>
+</html>

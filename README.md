@@ -1,0 +1,31 @@
+# PoE 1 — drobné pomůcky
+
+Sbírka malých jednoúčelových stránek pro **Path of Exile 1**. Nic velkého, žádná instalace,
+žádné přihlašování — prostě drobnosti, které se hodí mít po ruce při hraní.
+
+Každá stránka je samostatná, běží celá v prohlížeči a funguje i po stažení na disk.
+
+---
+
+## Stránky
+
+### [Vendor Prices Chart](vendor-prices.html)
+
+Přepočet měn přes vendor kurzy. Napíšeš počet do libovolného řádku a dopočítá se ti
+**2 úrovně nahoru** (k dražší měně) a **2 úrovně dolů** (k levnější).
+
+Zaokrouhluje se dolů a nevyužitý zbytek se vypíše — takže vidíš, co ti u vendora reálně zbyde
+v inventáři. Řetěz jde od Scroll of Wisdom až po Orb of Alchemy.
+
+Data z [poewiki.net/wiki/Currency](https://www.poewiki.net/wiki/Currency), sekce *Vendor prices chart*.
+
+---
+
+## Chystá se
+
+Zatím nic konkrétního — přibude, až bude potřeba.
+
+---
+
+<sub>Ikony měn pocházejí z oficiálního CDN Grinding Gear Games. Path of Exile je ochranná známka GGG.
+Tenhle web s GGG nijak nesouvisí.</sub>
