@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<style>
+  :root{
+    --bg:#0a0806;
+    --panel:#14100b;
+    --panel-2:#1b160f;
+    --line:#3a2f1e;
+    --gold:#c8aa6e;
+    --gold-dim:#8a7442;
+    --text:#cbbf9f;
+    --dim:#8a7f68;
+    --accent:#e8d3a0;
+  }
+
+  *{box-sizing:border-box}
+
+  body{
+    margin:0;
+    padding:32px 18px 64px;
+    background:
+      radial-gradient(1100px 620px at 50% -8%, #1d1710 0%, transparent 62%),
+      var(--bg);
+    color:var(--text);
+    font-family:"Fontin SmallCaps","Fontin",Georgia,"Times New Roman",serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .wrap{max-width:660px;margin:0 auto}
+
+  header{text-align:center;margin-bottom:34px}
+
+  header h1{
+    margin:0;
+    font-size:clamp(24px,4.5vw,34px);
+    font-weight:400;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--accent);
+    text-shadow:0 0 22px rgba(200,170,110,.28);
+  }
+
+  .rule{
+    height:1px;width:min(420px,80%);margin:14px auto;
+    background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);
+  }
+
+  header p{margin:0;color:var(--dim);font-size:14px}
+
+  /* obsah z markdownu */
+  .content h1{display:none}          /* nadpis dodává hlavička výše */
+
+  .content h2{
+    margin:34px 0 14px;
+    font-size:13px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold);
+    padding-bottom:8px;border-bottom:1px solid var(--line);
+  }
+
+  .content h3{
+    margin:26px 0 10px;
+    font-size:21px;font-weight:400;letter-spacing:.03em;
+  }
+  .content h3 a{color:var(--accent);border:none}
+  .content h3 a:hover{color:#fff2d0;text-shadow:0 0 18px rgba(232,211,160,.35)}
+
+  .content p{margin:0 0 14px;font-size:15px}
+  .content h3 + p{color:var(--dim)}
+  .content b,.content strong{color:var(--text);font-weight:400}
+  .content em{color:var(--text)}
+
+  .content a{color:var(--gold);text-decoration:none;border-bottom:1px dotted var(--gold-dim)}
+  .content a:hover{color:var(--accent)}
+
+  .content hr{display:none}
+
+  .content sub{display:block;margin-top:24px;font-size:12px;line-height:1.7;color:#6e6555}
+
+  footer{
+    margin-top:36px;padding-top:16px;border-top:1px solid var(--line);
+    text-align:center;font-size:12.5px;color:#6e6555;
+  }
+  footer a{color:var(--gold-dim);text-decoration:none}
+  footer a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>{{ site.title }}</h1>
+    <div class="rule"></div>
+    <p>{{ site.description }}</p>
+  </header>
+
+  <main class="content">
+    {{ content }}
+  </main>
+
+  <footer>
+    <a href="https://github.com/{{ site.repository | default: 'knedle/poe1' }}">zdroj na GitHubu</a>
+  </footer>
+
+</div>
+</body>
+</html>
