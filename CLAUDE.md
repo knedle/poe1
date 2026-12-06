@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Statická stránka (GitHub Pages, `https://knedle.github.io/poe1-debuff/`): ikonkový přehled debuffů PoE1, bloky Player / Monster, tooltip s názvem a popisem. Bez buildu; `index.html` načítá `json/debuffs.json` přes `fetch`, lokálně jen přes HTTP (`python -m http.server 8000`). UI texty anglicky (jako ve hře), README a commity česky.
+Statická stránka (GitHub Pages, `https://knedle.github.io/poe1-debuff/`): ikonkový přehled debuffů PoE1, bloky Player / Monster, tooltip s názvem a popisem, nahoře vyhledávání a filtr podle barvy ikony. Bez buildu; `index.html` načítá `json/debuffs.json` přes `fetch`, lokálně jen přes HTTP (`python -m http.server 8000`). UI texty anglicky (jako ve hře), README a commity česky.
 
 ## Aktualizace dat z hry (zdroj pravdy)
 
@@ -20,6 +20,8 @@ Přepíše `json/debuffs.json`, `img/icons.webp`, `img/frame-*.png`, `img/favico
 - Vyřazeno: `Invisible`, bez ikony, prázdné `Name`, `[DNT`/`UNUSED`. Seskupuje se podle souboru ikony; jedna ikona může mít víc názvů (oheň ~16).
 - Hráč vs. mob: herní data neříkají, jestli debuff jde na hráče nebo na moba. Ikony jsou stejné, liší se jen rámeček: hráč `InGame/Debuff`, `InGame/CurseDebuff`; mob `InGame/EnemyHealthBars/DebuffEnemyFrame` (souřadnice v `art/uiimages1.txt`, UTF-16, `"název" "atlas.dds" x1 y1 x2 y2` včetně).
 - Sekce „Resistances & armour“ u moba je dočasná: ikony `IconEnemyResistance*` / `IconEnemyArmour*` (weak/strong) nemají v datech popis, popisky jsou ručně v `ENEMY` v generátoru.
+- Barva ikony (`color` v JSON, filtr na stránce) se počítá v generátoru (`main_color`): převažující odstín pixelů vážený sytostí a jasem, intervaly v `HUES` (red/orange/yellow/green/blue/purple), málo syté nebo tmavé ikony = `grey`. Tyrkysová spadá do `blue`. Seznam barev na stránce (`COLORS` v `index.html`) musí odpovídat.
+- Herní markup v textech (`[PlayerItemRarity|Item Rarity]`) se čistí funkcí `clean`; filtr `[DNT`/`UNUSED` se kontroluje na surovém textu, před čištěním.
 - DDS: sRGB formáty (DXGI 29/72/78/99) se v hlavičce přepisují na UNORM (−1), jinak je Pillow neotevře.
 
 `data/` je v `.gitignore` (lokálně rozbalená surová data), grafika GGG jde do repa jen jako vygenerované výstupy v `img/`.

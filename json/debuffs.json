@@ -5,6 +5,7 @@
   {
    "icon": 0,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Abyssal Cry",
@@ -15,6 +16,7 @@
   {
    "icon": 1,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Abyssal Wasting",
@@ -25,6 +27,7 @@
   {
    "icon": 2,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Accursed Prism",
@@ -35,6 +38,7 @@
   {
    "icon": 3,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Annihilating Light",
@@ -45,6 +49,7 @@
   {
    "icon": 4,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Arc Trap",
@@ -63,6 +68,7 @@
   {
    "icon": 5,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Arcanist Brand",
@@ -73,6 +79,7 @@
   {
    "icon": 6,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Armageddon Brand",
@@ -83,6 +90,7 @@
   {
    "icon": 7,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Astral Chains",
@@ -93,6 +101,7 @@
   {
    "icon": 8,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Augury of Penitence",
@@ -107,6 +116,7 @@
   {
    "icon": 9,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Aukuna's Lasso",
@@ -117,6 +127,7 @@
   {
    "icon": 10,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Aul's Uprising",
@@ -139,6 +150,7 @@
   {
    "icon": 11,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Aura of Death",
@@ -157,6 +169,7 @@
   {
    "icon": 12,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Bane",
@@ -167,6 +180,7 @@
   {
    "icon": 13,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Barnacles",
@@ -181,6 +195,7 @@
   {
    "icon": 14,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Bear Trap",
@@ -195,6 +210,7 @@
   {
    "icon": 15,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Black Smoke",
@@ -205,6 +221,7 @@
   {
    "icon": 16,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Blackfire",
@@ -215,6 +232,7 @@
   {
    "icon": 17,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Blackfire Tornado",
@@ -225,6 +243,7 @@
   {
    "icon": 18,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Bleeding",
@@ -243,6 +262,7 @@
   {
    "icon": 19,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Blight",
@@ -257,6 +277,7 @@
   {
    "icon": 20,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Blinded",
@@ -267,6 +288,7 @@
   {
    "icon": 21,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Bone Roil",
@@ -277,6 +299,7 @@
   {
    "icon": 22,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Branching Affliction",
@@ -287,6 +310,7 @@
   {
    "icon": 23,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Brine Ground",
@@ -297,6 +321,7 @@
   {
    "icon": 24,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Brittle",
@@ -311,6 +336,7 @@
   {
    "icon": 25,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Brutally Pinned",
@@ -321,6 +347,7 @@
   {
    "icon": 26,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Burning Arrow",
@@ -331,6 +358,7 @@
   {
    "icon": 27,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Burning Bond",
@@ -345,6 +373,7 @@
   {
    "icon": 28,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Burning Ground",
@@ -387,6 +416,7 @@
   {
    "icon": 29,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Cackling Doom",
@@ -397,6 +427,7 @@
   {
    "icon": 30,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Cackling Rune",
@@ -407,6 +438,7 @@
   {
    "icon": 31,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Caustic Ground",
@@ -425,6 +457,7 @@
   {
    "icon": 32,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Caustic Strike",
@@ -435,6 +468,7 @@
   {
    "icon": 33,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Chaos Sandstorm",
@@ -445,6 +479,7 @@
   {
    "icon": 34,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Chaotic Bond",
@@ -455,6 +490,7 @@
   {
    "icon": 35,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Chilled",
@@ -493,6 +529,7 @@
   {
    "icon": 36,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Chilling Barrier",
@@ -503,6 +540,7 @@
   {
    "icon": 37,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Chilling Bond",
@@ -513,6 +551,7 @@
   {
    "icon": 38,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Chilling Vision",
@@ -523,6 +562,7 @@
   {
    "icon": 39,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Choking Miasma",
@@ -537,6 +577,7 @@
   {
    "icon": 40,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Cinderflame",
@@ -547,6 +588,7 @@
   {
    "icon": 41,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Coated in Azurite",
@@ -557,6 +599,7 @@
   {
    "icon": 42,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Cold Exposure",
@@ -567,6 +610,7 @@
   {
    "icon": 43,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Cold Snap",
@@ -581,6 +625,7 @@
   {
    "icon": 44,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Cold Swarm",
@@ -591,6 +636,7 @@
   {
    "icon": 45,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Consecrated Ground",
@@ -601,6 +647,7 @@
   {
    "icon": 46,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Converted",
@@ -611,6 +658,7 @@
   {
    "icon": 47,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Corpserot",
@@ -621,6 +669,7 @@
   {
    "icon": 48,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Corrosive Hunger",
@@ -631,6 +680,7 @@
   {
    "icon": 49,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Corrupted Blood",
@@ -641,6 +691,7 @@
   {
    "icon": 50,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Corrupting Smoke",
@@ -727,6 +778,7 @@
   {
    "icon": 51,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Coven's Flame",
@@ -737,6 +789,7 @@
   {
    "icon": 52,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Covered In Ash",
@@ -747,6 +800,7 @@
   {
    "icon": 53,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Covered In Frost",
@@ -757,6 +811,7 @@
   {
    "icon": 54,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Covered in Spiders",
@@ -771,6 +826,7 @@
   {
    "icon": 55,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Craiceann's Torment",
@@ -781,6 +837,7 @@
   {
    "icon": 56,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Creeping Agony",
@@ -791,6 +848,7 @@
   {
    "icon": 57,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Creeping Frost",
@@ -801,6 +859,7 @@
   {
    "icon": 58,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Creeping Ice",
@@ -815,6 +874,7 @@
   {
    "icon": 59,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Crow Storm",
@@ -825,6 +885,7 @@
   {
    "icon": 60,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Crushing Darkness",
@@ -835,6 +896,7 @@
   {
    "icon": 61,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Crystalised Fear",
@@ -849,6 +911,7 @@
   {
    "icon": 62,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Dancing Dervish",
@@ -859,6 +922,7 @@
   {
    "icon": 63,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Dark Pit",
@@ -869,6 +933,7 @@
   {
    "icon": 64,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Dark Vortex",
@@ -879,6 +944,7 @@
   {
    "icon": 65,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Darkness",
@@ -889,6 +955,7 @@
   {
    "icon": 66,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Death Draw",
@@ -899,6 +966,7 @@
   {
    "icon": 67,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Death Geas",
@@ -913,6 +981,7 @@
   {
    "icon": 68,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Deathly Chill",
@@ -923,6 +992,7 @@
   {
    "icon": 69,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Debilitate",
@@ -933,6 +1003,7 @@
   {
    "icon": 70,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Decay",
@@ -943,6 +1014,7 @@
   {
    "icon": 71,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Degeneration Aura",
@@ -957,6 +1029,7 @@
   {
    "icon": 72,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Degeneration Aura",
@@ -967,6 +1040,7 @@
   {
    "icon": 73,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Degeneration Aura",
@@ -997,6 +1071,7 @@
   {
    "icon": 74,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Demonic Skull",
@@ -1007,6 +1082,7 @@
   {
    "icon": 75,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Desecrated Ground",
@@ -1017,6 +1093,7 @@
   {
    "icon": 76,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Diluting Touch",
@@ -1027,6 +1104,7 @@
   {
    "icon": 77,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Divine Beam",
@@ -1041,6 +1119,7 @@
   {
    "icon": 78,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Divine Flare",
@@ -1055,6 +1134,7 @@
   {
    "icon": 79,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Doomed",
@@ -1065,6 +1145,7 @@
   {
    "icon": 80,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Drenched",
@@ -1075,6 +1156,7 @@
   {
    "icon": 81,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Drought",
@@ -1089,6 +1171,7 @@
   {
    "icon": 82,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Drowning",
@@ -1099,6 +1182,7 @@
   {
    "icon": 83,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Drowning",
@@ -1109,6 +1193,7 @@
   {
    "icon": 84,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Dying Breath",
@@ -1131,6 +1216,7 @@
   {
    "icon": 85,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Ebon Affliction",
@@ -1141,6 +1227,7 @@
   {
    "icon": 86,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Effigy",
@@ -1151,6 +1238,7 @@
   {
    "icon": 87,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Eldritch Decay",
@@ -1161,6 +1249,7 @@
   {
    "icon": 88,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Electrifying Bond",
@@ -1171,6 +1260,7 @@
   {
    "icon": 89,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Electrifying Sight",
@@ -1185,6 +1275,7 @@
   {
    "icon": 90,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Emberstorm",
@@ -1195,6 +1286,7 @@
   {
    "icon": 91,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Endless Hazard",
@@ -1229,6 +1321,7 @@
   {
    "icon": 92,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Endless Pain",
@@ -1239,6 +1332,7 @@
   {
    "icon": 93,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Enervation",
@@ -1249,6 +1343,7 @@
   {
    "icon": 94,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Eroding Touch",
@@ -1259,6 +1354,7 @@
   {
    "icon": 95,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Essence Drain",
@@ -1269,6 +1365,7 @@
   {
    "icon": 96,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Essence of Anger",
@@ -1279,6 +1376,7 @@
   {
    "icon": 97,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Essence of Hatred",
@@ -1289,6 +1387,7 @@
   {
    "icon": 98,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Essence of Misery",
@@ -1299,6 +1398,7 @@
   {
    "icon": 99,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Essence of Wrath",
@@ -1309,6 +1409,7 @@
   {
    "icon": 100,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Excommunicated",
@@ -1319,6 +1420,7 @@
   {
    "icon": 101,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Executioner's Presence",
@@ -1329,6 +1431,7 @@
   {
    "icon": 102,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Explosive Retch",
@@ -1339,6 +1442,7 @@
   {
    "icon": 103,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Exposed to Corruption",
@@ -1349,6 +1453,7 @@
   {
    "icon": 104,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Exsanguinate",
@@ -1371,6 +1476,7 @@
   {
    "icon": 105,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Exterminating Flame",
@@ -1385,6 +1491,7 @@
   {
    "icon": 106,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Extinguish",
@@ -1395,6 +1502,7 @@
   {
    "icon": 107,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Eye of Malice",
@@ -1405,6 +1513,7 @@
   {
    "icon": 108,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Fading Flesh",
@@ -1415,6 +1524,7 @@
   {
    "icon": 109,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Fed Upon",
@@ -1429,6 +1539,7 @@
   {
    "icon": 110,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Fire Exposure",
@@ -1443,6 +1554,7 @@
   {
    "icon": 111,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Fire Resistance Loss",
@@ -1473,6 +1585,7 @@
   {
    "icon": 112,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Fire Swarm",
@@ -1483,6 +1596,7 @@
   {
    "icon": 113,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Flame of the Well",
@@ -1493,6 +1607,7 @@
   {
    "icon": 114,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Fragment of Past Trauma",
@@ -1503,6 +1618,7 @@
   {
    "icon": 115,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Fragment of Renewed Pain",
@@ -1513,6 +1629,7 @@
   {
    "icon": 116,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Freeze Mine",
@@ -1523,6 +1640,7 @@
   {
    "icon": 117,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Fright Mask",
@@ -1533,6 +1651,7 @@
   {
    "icon": 118,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Frigid Roar",
@@ -1547,6 +1666,7 @@
   {
    "icon": 119,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Frost Bomb",
@@ -1557,6 +1677,7 @@
   {
    "icon": 120,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Frozen",
@@ -1567,6 +1688,7 @@
   {
    "icon": 121,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Fungal Ground",
@@ -1577,6 +1699,7 @@
   {
    "icon": 122,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Galvanic Flare",
@@ -1587,10 +1710,11 @@
   {
    "icon": 123,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Gambler's Greed",
-     "desc": "You have additional [PlayerItemRarity|Item Rarity] and increased item Quantity. You also take increased damage."
+     "desc": "You have additional Item Rarity and increased item Quantity. You also take increased damage."
     },
     {
      "name": "Gambler's Greed",
@@ -1601,6 +1725,7 @@
   {
    "icon": 124,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Garb of the Ephemeral",
@@ -1611,6 +1736,7 @@
   {
    "icon": 125,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Ghastly Scythe",
@@ -1621,6 +1747,7 @@
   {
    "icon": 126,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Glimpse of Infinity",
@@ -1635,6 +1762,7 @@
   {
    "icon": 127,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Goreblossom",
@@ -1645,6 +1773,7 @@
   {
    "icon": 128,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Grasping Hooks",
@@ -1655,6 +1784,7 @@
   {
    "icon": 129,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Grasping Ornaments",
@@ -1665,6 +1795,7 @@
   {
    "icon": 130,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Grasping Tentacles",
@@ -1679,6 +1810,7 @@
   {
    "icon": 131,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Gravity Well",
@@ -1689,6 +1821,7 @@
   {
    "icon": 132,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Green Effluent",
@@ -1707,6 +1840,7 @@
   {
    "icon": 133,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Ground Spores",
@@ -1717,6 +1851,7 @@
   {
    "icon": 134,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Gruesome Grafts",
@@ -1727,6 +1862,7 @@
   {
    "icon": 135,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Gruthkul's Despair",
@@ -1737,6 +1873,7 @@
   {
    "icon": 136,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Haemolytic Aura",
@@ -1747,6 +1884,7 @@
   {
    "icon": 137,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Hallowing Flame",
@@ -1757,6 +1895,7 @@
   {
    "icon": 138,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Harmony of Purpose",
@@ -1767,6 +1906,7 @@
   {
    "icon": 139,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Harmony of Purpose",
@@ -1777,6 +1917,7 @@
   {
    "icon": 140,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Heat",
@@ -1787,6 +1928,7 @@
   {
    "icon": 141,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Her Blessing",
@@ -1797,6 +1939,7 @@
   {
    "icon": 142,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Heretical Flare",
@@ -1815,6 +1958,7 @@
   {
    "icon": 143,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "High-Impact Mines",
@@ -1825,6 +1969,7 @@
   {
    "icon": 144,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Hinder",
@@ -1839,6 +1984,7 @@
   {
    "icon": 145,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Hit by Explosive Arrow",
@@ -1849,6 +1995,7 @@
   {
    "icon": 146,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Hoarfrost",
@@ -1859,6 +2006,7 @@
   {
    "icon": 147,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Honed Claws",
@@ -1869,6 +2017,7 @@
   {
    "icon": 148,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Icicle Dart",
@@ -1879,6 +2028,7 @@
   {
    "icon": 149,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Icicle Mines",
@@ -1889,6 +2039,7 @@
   {
    "icon": 150,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Ignited",
@@ -1955,6 +2106,7 @@
   {
    "icon": 151,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Impaled",
@@ -1965,6 +2117,7 @@
   {
    "icon": 152,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Impotence",
@@ -1975,6 +2128,7 @@
   {
    "icon": 153,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Imprisoned",
@@ -1985,6 +2139,7 @@
   {
    "icon": 154,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Impurity of Fire",
@@ -1995,6 +2150,7 @@
   {
    "icon": 155,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Impurity of Ice",
@@ -2005,6 +2161,7 @@
   {
    "icon": 156,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Impurity of Lightning",
@@ -2015,6 +2172,7 @@
   {
    "icon": 157,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Indifference of the Cosmos",
@@ -2025,6 +2183,7 @@
   {
    "icon": 158,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Infernal Blow",
@@ -2035,6 +2194,7 @@
   {
    "icon": 159,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Infernal Cry",
@@ -2045,6 +2205,7 @@
   {
    "icon": 160,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Infested",
@@ -2055,6 +2216,7 @@
   {
    "icon": 161,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Intimidated",
@@ -2069,6 +2231,7 @@
   {
    "icon": 162,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Iron Manacles",
@@ -2079,6 +2242,7 @@
   {
    "icon": 163,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Lightning Bomb",
@@ -2089,6 +2253,7 @@
   {
    "icon": 164,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Lightning Exposure",
@@ -2099,6 +2264,7 @@
   {
    "icon": 165,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Lightning Swarm",
@@ -2109,6 +2275,7 @@
   {
    "icon": 166,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Lioneye's Arrows",
@@ -2119,6 +2286,7 @@
   {
    "icon": 167,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Livewire",
@@ -2133,6 +2301,7 @@
   {
    "icon": 168,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Magnetic Storm",
@@ -2147,6 +2316,7 @@
   {
    "icon": 169,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Maimed",
@@ -2157,6 +2327,7 @@
   {
    "icon": 170,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Malediction",
@@ -2167,6 +2338,7 @@
   {
    "icon": 171,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Malignant Madness",
@@ -2181,6 +2353,7 @@
   {
    "icon": 172,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Mana Burn",
@@ -2191,6 +2364,7 @@
   {
    "icon": 173,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Mana Rune",
@@ -2201,6 +2375,7 @@
   {
    "icon": 174,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Mania",
@@ -2211,6 +2386,7 @@
   {
    "icon": 175,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Mark of Dominus",
@@ -2221,6 +2397,7 @@
   {
    "icon": 176,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Mark of the Synthete",
@@ -2231,6 +2408,7 @@
   {
    "icon": 177,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Marked for Death",
@@ -2241,6 +2419,7 @@
   {
    "icon": 178,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Maven's Game",
@@ -2255,6 +2434,7 @@
   {
    "icon": 179,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Moon's Presence",
@@ -2265,6 +2445,7 @@
   {
    "icon": 180,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Net Throw",
@@ -2275,6 +2456,7 @@
   {
    "icon": 181,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Noxious Fumes",
@@ -2289,6 +2471,7 @@
   {
    "icon": 182,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Offering Of Judgement",
@@ -2299,6 +2482,7 @@
   {
    "icon": 183,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Offering Of Judgement",
@@ -2309,6 +2493,7 @@
   {
    "icon": 184,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "One Step Ahead",
@@ -2319,6 +2504,7 @@
   {
    "icon": 185,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Oppression",
@@ -2329,6 +2515,7 @@
   {
    "icon": 186,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Orb Fire",
@@ -2339,6 +2526,7 @@
   {
    "icon": 187,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Orb Rot",
@@ -2349,6 +2537,7 @@
   {
    "icon": 188,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Outer Crowstorm",
@@ -2363,6 +2552,7 @@
   {
    "icon": 189,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Overpowered",
@@ -2373,6 +2563,7 @@
   {
    "icon": 190,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Pacify",
@@ -2387,6 +2578,7 @@
   {
    "icon": 191,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Paralysing Touch",
@@ -2397,6 +2589,7 @@
   {
    "icon": 192,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Penance Brand",
@@ -2411,6 +2604,7 @@
   {
    "icon": 193,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Pestilent Strike",
@@ -2421,6 +2615,7 @@
   {
    "icon": 194,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Pestilent Strike Damage",
@@ -2431,6 +2626,7 @@
   {
    "icon": 195,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Petrified",
@@ -2453,6 +2649,7 @@
   {
    "icon": 196,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Phoenix Fire Bomb",
@@ -2463,6 +2660,7 @@
   {
    "icon": 197,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Piercing Screech",
@@ -2473,6 +2671,7 @@
   {
    "icon": 198,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Piety's Rage",
@@ -2483,6 +2682,7 @@
   {
    "icon": 199,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Pinned",
@@ -2493,6 +2693,7 @@
   {
    "icon": 200,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Plague Bearer",
@@ -2503,6 +2704,7 @@
   {
    "icon": 201,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Plaguebringer",
@@ -2513,6 +2715,7 @@
   {
    "icon": 202,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Poisoned",
@@ -2527,6 +2730,7 @@
   {
    "icon": 203,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Poisoned Water",
@@ -2537,6 +2741,7 @@
   {
    "icon": 204,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Pride",
@@ -2547,6 +2752,7 @@
   {
    "icon": 205,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Primal Malady",
@@ -2557,6 +2763,7 @@
   {
    "icon": 206,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Profane Ground",
@@ -2567,6 +2774,7 @@
   {
    "icon": 207,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Purple Effluent",
@@ -2585,6 +2793,7 @@
   {
    "icon": 208,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Pyroclast Mines",
@@ -2595,6 +2804,7 @@
   {
    "icon": 209,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Reap",
@@ -2609,6 +2819,7 @@
   {
    "icon": 210,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Red Effluent",
@@ -2627,6 +2838,7 @@
   {
    "icon": 211,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Remnant of Corruption",
@@ -2641,6 +2853,7 @@
   {
    "icon": 212,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Resolve Weakness",
@@ -2651,6 +2864,7 @@
   {
    "icon": 213,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Ritual of Dance",
@@ -2661,6 +2875,7 @@
   {
    "icon": 214,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Ritual of Meditation",
@@ -2671,6 +2886,7 @@
   {
    "icon": 215,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Rotting Flesh",
@@ -2681,6 +2897,7 @@
   {
    "icon": 216,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Ruin",
@@ -2703,6 +2920,7 @@
   {
    "icon": 217,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Ruinous Burning Bond",
@@ -2725,6 +2943,7 @@
   {
    "icon": 218,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Rupture",
@@ -2735,6 +2954,7 @@
   {
    "icon": 219,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Sacred Ashes",
@@ -2749,6 +2969,7 @@
   {
    "icon": 220,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Sandstorm",
@@ -2771,6 +2992,7 @@
   {
    "icon": 221,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Sapped",
@@ -2789,6 +3011,7 @@
   {
    "icon": 222,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Scorched",
@@ -2807,6 +3030,7 @@
   {
    "icon": 223,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Scorching Ray",
@@ -2821,6 +3045,7 @@
   {
    "icon": 224,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Screech",
@@ -2835,6 +3060,7 @@
   {
    "icon": 225,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Searing Rune",
@@ -2849,6 +3075,7 @@
   {
    "icon": 226,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Serpent Extract",
@@ -2859,6 +3086,7 @@
   {
    "icon": 227,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Sewage Toxins",
@@ -2877,6 +3105,7 @@
   {
    "icon": 228,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Shadow Surge",
@@ -2887,6 +3116,7 @@
   {
    "icon": 229,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Shattered Shield",
@@ -2897,6 +3127,7 @@
   {
    "icon": 230,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Shocked",
@@ -2927,6 +3158,7 @@
   {
    "icon": 231,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Shrill Screech",
@@ -2937,6 +3169,7 @@
   {
    "icon": 232,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Shrink",
@@ -2947,6 +3180,7 @@
   {
    "icon": 233,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Sigil of Power",
@@ -2957,6 +3191,7 @@
   {
    "icon": 234,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Signalled Prey",
@@ -2967,6 +3202,7 @@
   {
    "icon": 235,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Siphoning Ring",
@@ -2981,6 +3217,7 @@
   {
    "icon": 236,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Siphoning Trap",
@@ -2991,6 +3228,7 @@
   {
    "icon": 237,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Slow Aura",
@@ -3005,6 +3243,7 @@
   {
    "icon": 238,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Slow Aura",
@@ -3015,6 +3254,7 @@
   {
    "icon": 239,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Smothered",
@@ -3025,6 +3265,7 @@
   {
    "icon": 240,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Snared",
@@ -3035,6 +3276,7 @@
   {
    "icon": 241,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Soulchill",
@@ -3045,6 +3287,7 @@
   {
    "icon": 242,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Soulfire",
@@ -3063,6 +3306,7 @@
   {
    "icon": 243,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Soulrend",
@@ -3073,6 +3317,7 @@
   {
    "icon": 244,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Spider's Web",
@@ -3091,6 +3336,7 @@
   {
    "icon": 245,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Spirit Containment",
@@ -3101,6 +3347,7 @@
   {
    "icon": 246,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Static Tether",
@@ -3111,6 +3358,7 @@
   {
    "icon": 247,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Storm Brand",
@@ -3121,6 +3369,7 @@
   {
    "icon": 248,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Stormblast Mines",
@@ -3131,6 +3380,7 @@
   {
    "icon": 249,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Sunscald",
@@ -3141,6 +3391,7 @@
   {
    "icon": 250,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Suppressing Fire",
@@ -3151,6 +3402,7 @@
   {
    "icon": 251,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Tainted Endurance Charges",
@@ -3161,6 +3413,7 @@
   {
    "icon": 252,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Tainted Frenzy Charges",
@@ -3171,6 +3424,7 @@
   {
    "icon": 253,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Tainted Power Charges",
@@ -3181,6 +3435,7 @@
   {
    "icon": 254,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Tarred Ground",
@@ -3199,6 +3454,7 @@
   {
    "icon": 255,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Taunted",
@@ -3209,6 +3465,7 @@
   {
    "icon": 256,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Temporal Anomaly",
@@ -3219,6 +3476,7 @@
   {
    "icon": 257,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Temporal Bubble",
@@ -3229,6 +3487,7 @@
   {
    "icon": 258,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Temporal Interference",
@@ -3239,6 +3498,7 @@
   {
    "icon": 259,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "The Black Reaping",
@@ -3257,6 +3517,7 @@
   {
    "icon": 260,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "Tidal Wave",
@@ -3267,6 +3528,7 @@
   {
    "icon": 261,
    "cat": "debuff",
+   "color": "green",
    "entries": [
     {
      "name": "Toxic Vines",
@@ -3281,6 +3543,7 @@
   {
    "icon": 262,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Trialmaster's Tether",
@@ -3291,6 +3554,7 @@
   {
    "icon": 263,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Unholy Urn",
@@ -3301,6 +3565,7 @@
   {
    "icon": 264,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Unnerve",
@@ -3311,6 +3576,7 @@
   {
    "icon": 265,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Vaal Temptation",
@@ -3321,6 +3587,7 @@
   {
    "icon": 266,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Venipuncture",
@@ -3331,6 +3598,7 @@
   {
    "icon": 267,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Venomous Web",
@@ -3341,6 +3609,7 @@
   {
    "icon": 268,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Verdant Spores",
@@ -3351,6 +3620,7 @@
   {
    "icon": 269,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Viscous Swamp",
@@ -3361,6 +3631,7 @@
   {
    "icon": 270,
    "cat": "debuff",
+   "color": "yellow",
    "entries": [
     {
      "name": "Vivid Malady",
@@ -3371,6 +3642,7 @@
   {
    "icon": 271,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Void Beacon",
@@ -3385,6 +3657,7 @@
   {
    "icon": 272,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Void Gaze",
@@ -3395,6 +3668,7 @@
   {
    "icon": 273,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Void Lens",
@@ -3413,6 +3687,7 @@
   {
    "icon": 274,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Vortex",
@@ -3439,6 +3714,7 @@
   {
    "icon": 275,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Vortex",
@@ -3449,6 +3725,7 @@
   {
    "icon": 276,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Wasting Touch",
@@ -3463,6 +3740,7 @@
   {
    "icon": 277,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Weeping Black",
@@ -3473,6 +3751,7 @@
   {
    "icon": 278,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Weeping Wounds",
@@ -3483,6 +3762,7 @@
   {
    "icon": 279,
    "cat": "debuff",
+   "color": "red",
    "entries": [
     {
      "name": "Wickerlight Blackflame",
@@ -3493,6 +3773,7 @@
   {
    "icon": 280,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Wild Malady",
@@ -3503,6 +3784,7 @@
   {
    "icon": 281,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Wintertide Brand",
@@ -3521,6 +3803,7 @@
   {
    "icon": 282,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Withered",
@@ -3531,6 +3814,7 @@
   {
    "icon": 283,
    "cat": "debuff",
+   "color": "purple",
    "entries": [
     {
      "name": "Worn Sandals",
@@ -3541,6 +3825,7 @@
   {
    "icon": 284,
    "cat": "debuff",
+   "color": "orange",
    "entries": [
     {
      "name": "Wrath of the Cosmos",
@@ -3551,6 +3836,7 @@
   {
    "icon": 285,
    "cat": "debuff",
+   "color": "blue",
    "entries": [
     {
      "name": "Wrath of the Drowned",
@@ -3561,6 +3847,7 @@
   {
    "icon": 286,
    "cat": "debuff",
+   "color": "grey",
    "entries": [
     {
      "name": "You Fell For It Fool",
@@ -3571,6 +3858,7 @@
   {
    "icon": 287,
    "cat": "curse",
+   "color": "blue",
    "entries": [
     {
      "name": "Conductivity",
@@ -3581,6 +3869,7 @@
   {
    "icon": 288,
    "cat": "curse",
+   "color": "purple",
    "entries": [
     {
      "name": "Despair",
@@ -3591,6 +3880,7 @@
   {
    "icon": 289,
    "cat": "curse",
+   "color": "blue",
    "entries": [
     {
      "name": "Elemental Weakness",
@@ -3601,6 +3891,7 @@
   {
    "icon": 290,
    "cat": "curse",
+   "color": "green",
    "entries": [
     {
      "name": "Enfeeble",
@@ -3611,6 +3902,7 @@
   {
    "icon": 291,
    "cat": "curse",
+   "color": "orange",
    "entries": [
     {
      "name": "Flammability",
@@ -3621,6 +3913,7 @@
   {
    "icon": 292,
    "cat": "curse",
+   "color": "blue",
    "entries": [
     {
      "name": "Frostbite",
@@ -3631,6 +3924,7 @@
   {
    "icon": 293,
    "cat": "curse",
+   "color": "yellow",
    "entries": [
     {
      "name": "Punishment",
@@ -3641,6 +3935,7 @@
   {
    "icon": 294,
    "cat": "curse",
+   "color": "orange",
    "entries": [
     {
      "name": "Silence",
@@ -3655,6 +3950,7 @@
   {
    "icon": 295,
    "cat": "curse",
+   "color": "purple",
    "entries": [
     {
      "name": "Temporal Chains",
@@ -3665,6 +3961,7 @@
   {
    "icon": 296,
    "cat": "curse",
+   "color": "red",
    "entries": [
     {
      "name": "Vulnerability",
@@ -3675,6 +3972,7 @@
   {
    "icon": 297,
    "cat": "mark",
+   "color": "green",
    "entries": [
     {
      "name": "Alchemist's Mark",
@@ -3685,6 +3983,7 @@
   {
    "icon": 298,
    "cat": "mark",
+   "color": "blue",
    "entries": [
     {
      "name": "Assassin's Mark",
@@ -3695,6 +3994,7 @@
   {
    "icon": 299,
    "cat": "mark",
+   "color": "red",
    "entries": [
     {
      "name": "Penance Mark",
@@ -3705,6 +4005,7 @@
   {
    "icon": 300,
    "cat": "mark",
+   "color": "yellow",
    "entries": [
     {
      "name": "Poacher's Mark",
@@ -3715,6 +4016,7 @@
   {
    "icon": 301,
    "cat": "mark",
+   "color": "green",
    "entries": [
     {
      "name": "Sniper's Mark",
@@ -3725,6 +4027,7 @@
   {
    "icon": 302,
    "cat": "mark",
+   "color": "orange",
    "entries": [
     {
      "name": "Warlord's Mark",
@@ -3736,62 +4039,77 @@
  "enemy": [
   {
    "icon": 303,
+   "color": "grey",
    "label": "Armour"
   },
   {
    "icon": 304,
+   "color": "red",
    "label": "Armour – weak"
   },
   {
    "icon": 305,
+   "color": "orange",
    "label": "Armour – strong"
   },
   {
    "icon": 306,
+   "color": "grey",
    "label": "Fire resistance"
   },
   {
    "icon": 307,
+   "color": "red",
    "label": "Fire resistance – weak"
   },
   {
    "icon": 308,
+   "color": "orange",
    "label": "Fire resistance – strong"
   },
   {
    "icon": 309,
+   "color": "grey",
    "label": "Cold resistance"
   },
   {
    "icon": 310,
+   "color": "red",
    "label": "Cold resistance – weak"
   },
   {
    "icon": 311,
+   "color": "orange",
    "label": "Cold resistance – strong"
   },
   {
    "icon": 312,
+   "color": "grey",
    "label": "Lightning resistance"
   },
   {
    "icon": 313,
+   "color": "red",
    "label": "Lightning resistance – weak"
   },
   {
    "icon": 314,
+   "color": "orange",
    "label": "Lightning resistance – strong"
   },
   {
    "icon": 315,
+   "color": "grey",
    "label": "Chaos resistance"
   },
   {
    "icon": 316,
+   "color": "red",
    "label": "Chaos resistance – weak"
   },
   {
    "icon": 317,
+   "color": "orange",
    "label": "Chaos resistance – strong"
   }
  ]

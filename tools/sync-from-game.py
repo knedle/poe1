@@ -10,6 +10,7 @@ Pouziti (z korene repa, potrebuje `pip install pyooz pillow`):
   python tools/poeindex.py tools "<PoE>/Bundles2/_.index.bin" <tmp>/poe1-index.json
   python tools/sync-from-game.py <tmp> "<PoE>/Bundles2"
 """
+import colorsys
 import io
 import json
 import re
@@ -118,6 +119,37 @@ def ui_crop(ui, name):
     return _atlas[f].crop((x1, y1, x2 + 1, y2 + 1))
 
 
+# odstin (stupne) -> barva; cislo = horni mez intervalu
+HUES = [(15, "red"), (40, "orange"), (70, "yellow"), (160, "green"), (250, "blue"), (330, "purple"), (360, "red")]
+
+
+def main_color(im):
+    """Prevazujici barva ikony podle odstinu; pixely vazene sytosti a jasem, tmave/sede zvlast."""
+    im = im.convert("RGBA").resize((32, 32), Image.BILINEAR)
+    px = im.tobytes()
+    score, grey = {}, 0.0
+    for k in range(0, len(px), 4):
+        r, g, b, a = px[k:k + 4]
+        if a < 128:
+            continue
+        h, sat, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+        if v < 0.2:
+            continue
+        if sat < 0.25:
+            grey += v
+            continue
+        name = next(n for lim, n in HUES if h * 360 < lim)
+        score[name] = score.get(name, 0) + sat * v * v
+    if not score or sum(score.values()) < grey * 0.15:
+        return "grey"
+    return max(score, key=score.get)
+
+
+def clean(s):
+    """Herni markup [Id|Text] -> Text, [Text] -> Text."""
+    return re.sub(r"\[(?:[^|\]]*\|)?([^\]]*)\]", r"\1", s).strip()
+
+
 def bad(s):
     return "[DNT" in s or "UNUSED" in s
 
@@ -130,8 +162,11 @@ def main():
         if not cat or b["Invisible"] or b["BuffVisualsKey"] is None:
             continue
         f = bv[b["BuffVisualsKey"]]["BuffDDSFile"]
-        name, desc = b["Name"].strip(), b["Description"].strip()
-        if not f or not name or bad(name) or bad(desc):
+        if bad(b["Name"]) or bad(b["Description"]):
+            continue
+        name, desc = clean(b["Name"]), clean(b["Description"])
+        if not f or not name:
+            continue
             continue
         g = groups.setdefault(f, {"cat": cat, "entries": []})
         # ikona sdilena napric kategoriemi -> nizsi poradi (debuff < curse < mark)
@@ -149,13 +184,14 @@ def main():
     for i, (f, g) in enumerate(items):
         im = dds(load(f)).resize((CELL, CELL), Image.LANCZOS)
         atlas.paste(im, ((i % COLS) * CELL, (i // COLS) * CELL))
-        debuffs.append({"icon": i, "cat": g["cat"], "entries": g["entries"]})
+        debuffs.append({"icon": i, "cat": g["cat"], "color": main_color(im), "entries": g["entries"]})
     for j, (key, label) in enumerate(ENEMY):
         i = len(items) + j
         im = ui_crop(ui, f"Art/2DArt/UIImages/InGame/EnemyHealthBars/{key}")
+        assert im.width <= CELL and im.height <= CELL, (key, im.size)
         x, y = (i % COLS) * CELL + (CELL - im.width) // 2, (i // COLS) * CELL + (CELL - im.height) // 2
         atlas.paste(im, (x, y))
-        enemy.append({"icon": i, "label": label})
+        enemy.append({"icon": i, "color": main_color(im), "label": label})
 
     # kontroly
     assert 250 <= len(debuffs) <= 400, len(debuffs)
@@ -167,7 +203,7 @@ def main():
     (ROOT / "img").mkdir(exist_ok=True)
     (ROOT / "json").mkdir(exist_ok=True)
     atlas.save(ROOT / "img/icons.webp", quality=90, method=6)
-    fav = next(i for i, (f, g) in enumerate(items) if any(e["name"] == "Shocked" for e in g["entries"]))
+    fav = next((i for i, (f, g) in enumerate(items) if any(e["name"] == "Shocked" for e in g["entries"])), 0)
     atlas.crop(((fav % COLS) * CELL, (fav // COLS) * CELL, (fav % COLS + 1) * CELL, (fav // COLS + 1) * CELL)).resize((32, 32), Image.LANCZOS).save(ROOT / "img/favicon.png")
     for out, name in FRAMES.items():
         im = ui_crop(ui, name)
@@ -176,6 +212,10 @@ def main():
     data = {"cell": CELL, "cols": COLS, "debuffs": debuffs, "enemy": enemy}
     (ROOT / "json/debuffs.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     cnt = {c: sum(1 for d in debuffs if d["cat"] == c) for c in order}
+    colors = {}
+    for d in debuffs + enemy:
+        colors[d["color"]] = colors.get(d["color"], 0) + 1
+    print("barvy", colors)
     print("debuffs", len(debuffs), cnt, "enemy", len(enemy), "atlas", atlas.size)
 
 

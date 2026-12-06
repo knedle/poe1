@@ -24,7 +24,47 @@
       font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     h1 { margin: 0 0 4px; font-size: 1.6em; color: var(--accent); font-weight: 600; }
-    .lead { margin: 0 0 20px; color: var(--muted); }
+    .lead { margin: 0 0 12px; color: var(--muted); }
+
+    /* vyhledavani + barvy, drzi se nahore pri scrollovani */
+    #filters {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      margin: 0 -20px 16px;
+      padding: 10px 20px;
+      background: var(--bg);
+      border-bottom: 1px solid #2e2823;
+    }
+    #q {
+      width: min(480px, 100%);
+      padding: 8px 12px;
+      font: inherit;
+      color: var(--text);
+      background: var(--panel);
+      border: 1px solid #4a3f33;
+      border-radius: 6px;
+    }
+    #q:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    #colors { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    #colors button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px 4px 6px;
+      font: inherit;
+      font-size: .9em;
+      color: var(--text);
+      background: var(--panel);
+      border: 1px solid #3a322a;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    #colors button:hover { border-color: var(--accent); }
+    #colors button[aria-pressed="true"] { border-color: var(--accent); background: #3a2f22; }
+    #colors .sw { width: 16px; height: 16px; border-radius: 50%; border: 1px solid #0006; }
+    #colors small { color: var(--muted); }
+
     #blocks {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
@@ -39,9 +79,11 @@
     }
     .block > h2 { margin: 0 0 4px; font-size: 1.3em; }
     .block > p { margin: 0 0 8px; color: var(--muted); font-size: .9em; }
+    .block .empty { color: var(--muted); font-style: italic; }
     h3 { margin: 14px 0 6px; font-size: 1em; color: var(--accent); font-weight: 600; }
     h3 small { color: var(--muted); font-weight: 400; }
     .grid { display: flex; flex-wrap: wrap; gap: 2px; }
+    [hidden] { display: none !important; }
 
     /* slot = ikona + ramecek pres ni */
     .slot {
@@ -51,6 +93,7 @@
       cursor: help;
       border-radius: 4px;
     }
+    @media (hover: none) { .slot { cursor: pointer; } } /* iOS posila tap jako click jen "klikacim" prvkum */
     .slot:hover, .slot.active { background: rgba(200, 164, 106, .15); }
     .icon {
       width: var(--s);
@@ -78,9 +121,10 @@
     #tip {
       position: fixed;
       z-index: 10;
-      max-width: 340px;
+      max-width: min(340px, calc(100vw - 16px));
       max-height: calc(100vh - 16px);
       overflow: auto;
+      overscroll-behavior: contain;
       padding: 8px 12px;
       background: #0b0908f2;
       border: 1px solid #5c4a30;
@@ -89,11 +133,13 @@
       pointer-events: none;
       font-size: .9em;
     }
-    #tip[hidden] { display: none; }
+    #tip.pinned { pointer-events: auto; }   /* pripnuty (dotyk) jde scrollovat */
+    #tip.wide { max-width: min(720px, calc(100vw - 16px)); columns: 300px 2; column-gap: 20px; }
+    #tip .grp { break-inside: avoid; margin-bottom: 6px; }
+    #tip .grp:last-child { margin-bottom: 0; }
     #tip .name { color: var(--accent); font-weight: 600; }
-    #tip .desc { margin: 0 0 6px; }
-    #tip .desc:last-child { margin-bottom: 0; }
-    #tip .cat { color: var(--muted); font-size: .85em; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+    #tip .desc { white-space: pre-line; }
+    #tip .cat { color: var(--muted); font-size: .85em; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; column-span: all; }
     #error { color: #e07a5f; }
     footer { margin-top: 24px; color: var(--muted); font-size: .8em; }
   </style>
@@ -102,6 +148,12 @@
 
 <h1>Path of Exile – debuff icons</h1>
 <p class="lead">All debuff icons from the game client. Hover (or tap) an icon to see its name and description.</p>
+
+<div id="filters">
+  <input type="search" id="q" placeholder="Search name or description…" aria-label="Search debuffs" autocomplete="off">
+  <div id="colors" role="group" aria-label="Filter by main icon colour"></div>
+</div>
+
 <p id="error" hidden></p>
 
 <div id="blocks">
@@ -117,7 +169,7 @@
 
 <div id="tip" hidden></div>
 
-<footer>Data and icons extracted from the Path of Exile client. Path of Exile is a trademark of Grinding Gear Games; this is an unofficial fan page.</footer>
+<footer>Data and icons extracted from the Path of Exile client. Icon colours are detected automatically. Path of Exile is a trademark of Grinding Gear Games; this is an unofficial fan page.</footer>
 
 <script>
   const SECTIONS = [
@@ -126,8 +178,20 @@
     ['mark', 'Marks'],
   ];
   const CAT_LABEL = { debuff: 'Debuff', curse: 'Curse', mark: 'Mark', enemy: 'Monster status' };
+  // barvy z generatoru (tools/sync-from-game.py, main_color) -> popisek a vzorek
+  const COLORS = [
+    ['red', 'Red', '#c0392b'],
+    ['orange', 'Orange', '#e07b28'],
+    ['yellow', 'Yellow', '#e3c13b'],
+    ['green', 'Green', '#4caf50'],
+    ['blue', 'Blue', '#2f80d1'],
+    ['purple', 'Purple', '#8e44ad'],
+    ['grey', 'Grey / dark', '#8a8a8a'],
+  ];
   const tip = document.getElementById('tip');
-  let pinned = null; // slot otevreny klepnutim (dotyk)
+  const filter = { q: '', color: null };
+  let pinned = null;      // slot otevreny klepnutim (dotyk)
+  let tipSource = null;   // 'mouse' | 'touch' | 'focus'
 
   function iconDiv(i, data) {
     const d = document.createElement('div');
@@ -137,23 +201,29 @@
     return d;
   }
 
-  function slot(i, cat, entries, data) {
+  function slot(i, cat, color, entries, data) {
     const s = document.createElement('div');
     s.className = 'slot ' + cat;
     s.appendChild(iconDiv(i, data));
     s.tipData = { cat, entries };
+    s.dataset.color = color;
+    s.searchText = entries.map(e => e.name + ' ' + e.desc).join(' ').toLowerCase();
+    s.setAttribute('role', 'img');
     s.setAttribute('aria-label', entries.map(e => e.name).join(', '));
     s.tabIndex = 0;
     return s;
   }
 
   function section(block, title, slots) {
+    const sec = document.createElement('div');
+    sec.className = 'sec';
     const h = document.createElement('h3');
-    h.innerHTML = `${title} <small>(${slots.length})</small>`;
+    h.innerHTML = `${title} <small></small>`;
     const g = document.createElement('div');
     g.className = 'grid';
     slots.forEach(s => g.appendChild(s));
-    block.append(h, g);
+    sec.append(h, g);
+    block.appendChild(sec);
   }
 
   function render(data) {
@@ -162,36 +232,113 @@
       const block = document.getElementById(id);
       for (const [cat, title] of SECTIONS) {
         const items = data.debuffs.filter(d => d.cat === cat);
-        section(block, title, items.map(d => slot(d.icon, cat, d.entries, data)));
+        section(block, title, items.map(d => slot(d.icon, cat, d.color, d.entries, data)));
       }
     }
-    section(document.getElementById('monster'), 'Resistances & armour <small>– temporary</small>',
-      data.enemy.map(e => slot(e.icon, 'enemy', [{ name: e.label, desc: '' }], data)));
+    section(document.getElementById('monster'), 'Resistances & armour <small class="tmp">– temporary</small>',
+      data.enemy.map(e => slot(e.icon, 'enemy', e.color, [{ name: e.label, desc: '' }], data)));
+    for (const id of ['player', 'monster']) {
+      const p = document.createElement('p');
+      p.className = 'empty';
+      p.textContent = 'No matching icons.';
+      p.hidden = true;
+      document.getElementById(id).appendChild(p);
+    }
+    renderColors();
+    applyFilter();
   }
+
+  // --- filtr: hledani + barva ---
+  function renderColors() {
+    const box = document.getElementById('colors');
+    for (const [key, label, hex] of COLORS) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.color = key;
+      b.setAttribute('aria-pressed', 'false');
+      b.innerHTML = `<span class="sw" style="background:${hex}"></span>${label} <small></small>`;
+      b.addEventListener('click', () => {
+        filter.color = filter.color === key ? null : key;
+        applyFilter();
+      });
+      box.appendChild(b);
+    }
+  }
+
+  function matchesText(s) {
+    return !filter.q || s.searchText.includes(filter.q);
+  }
+
+  function applyFilter() {
+    hideTip();
+    for (const block of document.querySelectorAll('.block')) {
+      let shown = 0;
+      for (const sec of block.querySelectorAll('.sec')) {
+        let n = 0;
+        for (const s of sec.querySelectorAll('.slot')) {
+          const ok = matchesText(s) && (!filter.color || s.dataset.color === filter.color);
+          s.hidden = !ok;
+          if (ok) n++;
+        }
+        sec.hidden = n === 0;
+        sec.querySelector('h3 small:not(.tmp)').textContent = `(${n})`;
+        shown += n;
+      }
+      block.querySelector('.empty').hidden = shown > 0;
+    }
+    // pocty u barev = kolik ikon odpovida hledani (v bloku Player + enemy ikony)
+    for (const b of document.querySelectorAll('#colors button')) {
+      const key = b.dataset.color;
+      const n = [...document.querySelectorAll('#player .slot, #monster .slot.enemy')]
+        .filter(s => s.dataset.color === key && matchesText(s)).length;
+      b.querySelector('small').textContent = n;
+      b.setAttribute('aria-pressed', String(filter.color === key));
+    }
+  }
+
+  document.getElementById('q').addEventListener('input', ev => {
+    filter.q = ev.target.value.trim().toLowerCase();
+    applyFilter();
+  });
 
   // --- tooltip ---
   function fillTip(s) {
     const { cat, entries } = s.tipData;
+    // stejne popisy sloucit: "Name A, Name B" + popis
+    const groups = new Map();
+    for (const e of entries) {
+      if (!groups.has(e.desc)) groups.set(e.desc, []);
+      if (!groups.get(e.desc).includes(e.name)) groups.get(e.desc).push(e.name);
+    }
     tip.replaceChildren();
     const c = document.createElement('div');
     c.className = 'cat';
     c.textContent = CAT_LABEL[cat];
     tip.appendChild(c);
-    for (const e of entries) {
+    for (const [desc, names] of groups) {
+      const g = document.createElement('div');
+      g.className = 'grp';
       const n = document.createElement('div');
       n.className = 'name';
-      n.textContent = e.name;
-      const p = document.createElement('p');
-      p.className = 'desc';
-      p.textContent = e.desc;
-      tip.append(n, p);
+      n.textContent = names.join(', ');
+      g.appendChild(n);
+      if (desc) {
+        const p = document.createElement('div');
+        p.className = 'desc';
+        p.textContent = desc;
+        g.appendChild(p);
+      }
+      tip.appendChild(g);
     }
+    tip.classList.toggle('wide', groups.size > 5);
+    tip.scrollTop = 0;
     tip.hidden = false;
   }
 
   // umisti tooltip vedle bodu (x, y), ale vzdy cely do okna
   function placeTip(x, y) {
     const m = 8, gap = 14;
+    tip.style.left = tip.style.top = '0px'; // merit sirku bez vlivu stare pozice
     const w = tip.offsetWidth, h = tip.offsetHeight;
     let left = x + gap, top = y + gap;
     if (left + w > innerWidth - m) left = x - gap - w;
@@ -200,47 +347,61 @@
     tip.style.top = Math.max(m, top) + 'px';
   }
 
+  function showAt(s, source) {
+    tipSource = source;
+    fillTip(s);
+    const r = s.getBoundingClientRect();
+    placeTip(r.right - 14, r.bottom - 14);
+  }
+
   function hideTip() {
     tip.hidden = true;
+    tip.classList.remove('pinned');
     if (pinned) pinned.classList.remove('active');
     pinned = null;
+    tipSource = null;
   }
 
   document.addEventListener('pointerover', ev => {
-    if (ev.pointerType !== 'mouse') return;
+    if (ev.pointerType !== 'mouse' || pinned) return;
     const s = ev.target.closest('.slot');
-    if (s && !pinned) fillTip(s);
+    if (s) { tipSource = 'mouse'; fillTip(s); }
   });
   document.addEventListener('pointermove', ev => {
     if (ev.pointerType !== 'mouse' || pinned) return;
     if (ev.target.closest('.slot')) placeTip(ev.clientX, ev.clientY);
-    else tip.hidden = true;
+    else if (tipSource === 'mouse') hideTip();
   });
-  // klepnuti (dotyk) / klik: otevre tooltip u ikony, dalsi klepnuti jinam zavre
+  document.documentElement.addEventListener('mouseleave', () => { if (tipSource === 'mouse') hideTip(); });
+
+  // klepnuti (dotyk): otevre tooltip u ikony, dalsi klepnuti mimo tooltip ho zavre
   let lastPointer = 'mouse';
   document.addEventListener('pointerdown', ev => { lastPointer = ev.pointerType; });
   document.addEventListener('click', ev => {
     if (lastPointer === 'mouse') return; // mys ma hover
+    if (ev.target.closest('#tip')) return; // klepnuti / scroll uvnitr tooltipu
     const s = ev.target.closest('.slot');
     if (!s || s === pinned) { hideTip(); return; }
     hideTip();
     pinned = s;
     s.classList.add('active');
-    fillTip(s);
-    const r = s.getBoundingClientRect();
-    placeTip(r.right - 14, r.bottom - 14);
+    tip.classList.add('pinned');
+    showAt(s, 'touch');
   });
   // klavesnice
   document.addEventListener('focusin', ev => {
     const s = ev.target.closest('.slot');
-    if (!s) return;
-    fillTip(s);
-    const r = s.getBoundingClientRect();
-    placeTip(r.right - 14, r.bottom - 14);
+    if (s && !pinned) showAt(s, 'focus');
   });
-  document.addEventListener('focusout', () => { if (!pinned) tip.hidden = true; });
+  document.addEventListener('focusout', () => { if (tipSource === 'focus') hideTip(); });
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape') hideTip(); });
-  addEventListener('scroll', hideTip, { passive: true });
+  // scroll stranky: tooltip by visel mimo ikonu; u klavesnice ho prohlizec scrolluje sam k fokusu
+  addEventListener('scroll', () => {
+    if (tipSource === 'focus') {
+      const s = document.activeElement.closest?.('.slot');
+      if (s) { const r = s.getBoundingClientRect(); placeTip(r.right - 14, r.bottom - 14); }
+    } else if (tipSource) hideTip();
+  }, { passive: true });
 
   fetch('json/debuffs.json')
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
