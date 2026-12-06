@@ -5,8 +5,8 @@ Zdroj: herni tabulky z instalace PoE1 (Bundles2):
   data/heistnpcs.datc64              - rogue a jejich joby (+ urovne)
   data/heistchestrewardtypes.datc64  - typ reward truhly, joby ktere ji maji, vaha (0 = uz nepada)
 
-Pouziti (z koren repa, potrebuje `pip install pyooz`):
-  python tools/poeindex.py tools "<PoE>/Bundles2/_.index.bin" <tmp>/poe1-index.json
+Pouziti (ze slozky heist/, potrebuje `pip install pyooz`):
+  python ../tools/poeindex.py ../tools "<PoE>/Bundles2/_.index.bin" <tmp>/poe1-index.json   (z heist/ nebo debuff/)
   python tools/sync-from-game.py <tmp> "<PoE>/Bundles2"            # jen vypise rozdily
   python tools/sync-from-game.py <tmp> "<PoE>/Bundles2" --write    # prepise json/poe-heist-reward.json
 <tmp> = slozka, kde je poe1-index.json.
@@ -18,7 +18,7 @@ from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
-sys.path.insert(0, str(TOOLS))
+sys.path.insert(0, str(ROOT.parent / "tools"))  # spolecne bundle.py, datc.py (poe1/tools)
 import datc  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")

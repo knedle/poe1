@@ -3,13 +3,15 @@
 Sbírka malých jednoúčelových stránek pro **Path of Exile 1**. Nic velkého, žádná instalace,
 žádné přihlašování — prostě drobnosti, které se hodí mít po ruce při hraní.
 
-Každá stránka je samostatná, běží celá v prohlížeči a funguje i po stažení na disk.
+Každá stránka je samostatná a běží celá v prohlížeči. Nahoře mají společnou lištu odkazů (`nav.js`).
 
 ---
 
 ## Stránky
 
 ### [Vendor Prices Chart](vendor-prices.html)
+
+Živě na **https://knedle.github.io/poe1/vendor-prices.html**.
 
 Přepočet měn přes vendor kurzy. Napíšeš počet do libovolného řádku a dopočítá se ti
 **2 úrovně nahoru** (k dražší měně) a **2 úrovně dolů** (k levnější).
@@ -19,9 +21,16 @@ v inventáři. Řetěz jde od Scroll of Wisdom až po Orb of Alchemy.
 
 Data z [poewiki.net/wiki/Currency](https://www.poewiki.net/wiki/Currency), sekce *Vendor prices chart*.
 
-### [Debuff Icons](https://knedle.github.io/poe1-debuff/)
+### [Heist Brooch Helper](heist/)
 
-Živě na **https://knedle.github.io/poe1-debuff/** (samostatné repo `knedle/poe1-debuff`).
+Živě na **https://knedle.github.io/poe1/heist/**.
+
+Pomůcka pro výběr Heist brože: vybereš sufix „Heist Chests have a #% chance to Duplicate contained …“
+a ukáže se, kteří rogue a joby k němu sedí, plus přehled všech reward truhel. Data z herního klienta.
+
+### [Debuff Icons](debuff/)
+
+Živě na **https://knedle.github.io/poe1/debuff/**.
 
 Ikonkový přehled všech debuffů, curse a marků ze hry – zvlášť jak je vidí hráč u sebe
 a jak se ukazují u lišty života nepřítele. Po najetí myší název a popis, nahoře vyhledávání

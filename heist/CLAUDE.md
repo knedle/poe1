@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Statická stránka (GitHub Pages, `https://knedle.github.io/poe-heist/`): helper pro výběr Heist brože v PoE1. Bez buildu; `index.html` načítá přes `fetch` `json/poe-heist.json` a `json/poe-heist-reward.json`, takže lokálně jen přes HTTP (`python -m http.server 8000`). Dřív běželo jako `poe-heist.3tecky.cz` (`index.htm`).
+Podsložka `heist/` repa `knedle/poe1` (GitHub Pages, `https://knedle.github.io/poe1/heist/`): helper pro výběr Heist brože v PoE1. Dřív samostatné repo `knedle/poe-heist` (teď jen přesměrování) a ještě dřív `poe-heist.3tecky.cz`. Bez buildu; `index.html` načítá přes `fetch` `json/poe-heist.json` a `json/poe-heist-reward.json`, takže lokálně jen přes HTTP (z kořene repa `python -m http.server 8000` → `/heist/`). Lišta odkazů nahoře je společná `../nav.js`. Cesty níže jsou relativně k `heist/`, příkazy se spouští odsud.
 
 ## Ověření, že data odpovídají hře (zdroj pravdy)
 
@@ -37,8 +37,8 @@ Název truhly ≠ klíč rewardu (Oils→`blight`, Breach Splinters→`breach`, 
 Sprite je **herní atlas minimapy** `art/2dart/minimap/player.dds` (896 px široký, mřížka 14 × 64 px), převedený do PNG. Ikona s indexem `i` z herní tabulky `data/minimapicons.datc64` leží na `x = (i % 14) * 64`, `y = (i // 14) * 64`. Truhly heistu jsou `RewardChest*` (indexy 541–566), např. `currency` = 542 `RewardChestCurrency`, `threads` = 554 `RewardChestFragment` (ve hře se typ `Fragments` zobrazuje jako „Threads“, viz `data/heistchestrewardtypes.datc64`).
 
 Aktualizace z vlastní instalace PoE (potřebuje `pip install pyooz` kvůli Oodle):
-- `python tools/poeindex.py tools "<PoE>/Bundles2/_.index.bin" <vystup>/poe1-index.json` (1. argument = složka s `bundle.py`) – rozbalí index (cesta → bundle, offset, velikost),
-- `tools/bundle.py` (rozbalení `*.bundle.bin`), `tools/datc.py` (čtení `.datc64` tabulek) – použití viz historie commitu, který je přidal.
+- `python ../tools/poeindex.py ../tools "<PoE>/Bundles2/_.index.bin" <vystup>/poe1-index.json` (1. argument = složka s `bundle.py`) – rozbalí index (cesta → bundle, offset, velikost),
+- společné `../tools/bundle.py` (rozbalení `*.bundle.bin`), `../tools/datc.py` (čtení `.datc64` tabulek) – sdílí je i `debuff/`; `tools/sync-from-game.py` si je přidává do `sys.path`.
 - Pillow umí BC1/BC7 DDS; sRGB varianty (DXGI 72/78/99) přepsat v hlavičce na UNORM (−1).
 
 `data/` je v `.gitignore` – lokálně tam jsou vytažené obrázky (`data/extracted/index.html` = galerie), grafika GGG se do repa nedává.

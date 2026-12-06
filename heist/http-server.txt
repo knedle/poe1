@@ -1,13 +1,13 @@
 Lokalni spusteni (stranka nacita JSON pres fetch, proto ne pres file://):
 
-cd E:\docker\githubpages\poe-heist
+cd E:\docker\githubpages\poe1
 python -m http.server 8080
 
 nebo (Node):
-npx http-server -p 8080 E:\docker\githubpages\poe-heist
+npx http-server -p 8080 E:\docker\githubpages\poe1
 
 najdu pak na:
 
-http://127.0.0.1:8080/
+http://127.0.0.1:8080/heist/
 
-Ostra verze: https://knedle.github.io/poe-heist/
+Ostra verze: https://knedle.github.io/poe1/heist/

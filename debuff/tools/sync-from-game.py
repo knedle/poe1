@@ -6,8 +6,8 @@ Zdroj: lokalni instalace PoE1 (Bundles2):
   art/uiimages1.txt            - rameccky a ikony nepritele v atlasech UI
 Layout sloupcu: tools/schema-buffs.json (vyrez z poe-tool-dev/dat-schema).
 
-Pouziti (z korene repa, potrebuje `pip install pyooz pillow`):
-  python tools/poeindex.py tools "<PoE>/Bundles2/_.index.bin" <tmp>/poe1-index.json
+Pouziti (ze slozky debuff/, potrebuje `pip install pyooz pillow`):
+  python ../tools/poeindex.py ../tools "<PoE>/Bundles2/_.index.bin" <tmp>/poe1-index.json   (z heist/ nebo debuff/)
   python tools/sync-from-game.py <tmp> "<PoE>/Bundles2"
 """
 import colorsys
@@ -22,7 +22,7 @@ from PIL import Image
 
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
-sys.path.insert(0, str(TOOLS))
+sys.path.insert(0, str(ROOT.parent / "tools"))  # spolecne bundle.py, datc.py (poe1/tools)
 import bundle  # noqa: E402
 import datc  # noqa: E402
 

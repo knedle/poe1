@@ -7,3 +7,16 @@ defaults:
       path: ""
     values:
       layout: default
+
+# interni soubory pomucek se nepublikuji (Jekyll by .md vyrenderoval jako stranky)
+exclude:
+  - CLAUDE.md
+  - tools
+  - heist/CLAUDE.md
+  - heist/README.md
+  - heist/tools
+  - heist/http-server.txt
+  - debuff/CLAUDE.md
+  - debuff/README.md
+  - debuff/docs
+  - debuff/tools
