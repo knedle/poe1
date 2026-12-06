@@ -1,0 +1,4116 @@
+{
+ "cell": 64,
+ "cols": 16,
+ "debuffs": [
+  {
+   "icon": 0,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Abyssal Cry",
+     "desc": "Your movement speed is reduced."
+    }
+   ]
+  },
+  {
+   "icon": 1,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Abyssal Wasting",
+     "desc": "Your Damage with Hits is Unlucky"
+    }
+   ]
+  },
+  {
+   "icon": 2,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Accursed Prism",
+     "desc": "You have 25% reduced Mana Recovery Rate"
+    }
+   ]
+  },
+  {
+   "icon": 3,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Annihilating Light",
+     "desc": "You take more Fire damage from hits, less Cold damage from hits and have additional chance to be Ignited"
+    }
+   ]
+  },
+  {
+   "icon": 4,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Arc Trap",
+     "desc": "You are slowed"
+    },
+    {
+     "name": "Charged Net",
+     "desc": "You are being slowed by a charged net."
+    },
+    {
+     "name": "Void Snare",
+     "desc": "You have reduced Action Speed"
+    }
+   ]
+  },
+  {
+   "icon": 5,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Arcanist Brand",
+     "desc": "You are Branded."
+    }
+   ]
+  },
+  {
+   "icon": 6,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Armageddon Brand",
+     "desc": "You are Branded, causing fiery meteors to fall from the sky around you"
+    }
+   ]
+  },
+  {
+   "icon": 7,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Astral Chains",
+     "desc": "You are slowed by astral chains. Move to break the chains"
+    }
+   ]
+  },
+  {
+   "icon": 8,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Augury of Penitence",
+     "desc": "You take increased Elemental Damage and deal less Elemental Damage."
+    },
+    {
+     "name": "Augury of Penitence",
+     "desc": "You take increased Elemental Damage"
+    }
+   ]
+  },
+  {
+   "icon": 9,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Aukuna's Lasso",
+     "desc": "You are being slowed by Aukuna's Lasso and are losing flask charges! Run away to break the tether."
+    }
+   ]
+  },
+  {
+   "icon": 10,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Aul's Uprising",
+     "desc": "You recover slower from being stunned."
+    },
+    {
+     "name": "Aul's Uprising",
+     "desc": "You provide extra flask charges when killed."
+    },
+    {
+     "name": "Aul's Uprising",
+     "desc": "Enemies have increased Critical Strike chance against you."
+    },
+    {
+     "name": "Crown of the Tyrant",
+     "desc": "You have reduced Resistances."
+    }
+   ]
+  },
+  {
+   "icon": 11,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Aura of Death",
+     "desc": "You cannot recover Life or Energy Shield, and are taking every damage type over time. Run away!"
+    },
+    {
+     "name": "Mystic Miasma",
+     "desc": "You are taking Cold and Chaos Damage over time while standing in the Mystic Miasma."
+    },
+    {
+     "name": "Blackflame Aura",
+     "desc": "You are taking Chaos Damage while inside a Blackflame Aura."
+    }
+   ]
+  },
+  {
+   "icon": 12,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Bane",
+     "desc": "You are taking Chaos Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 13,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Barnacles",
+     "desc": "You have increased duration of Chill and Freeze on you and a percentage of your Physical Damage is being converted to Cold Damage per stack of Barnacles on you"
+    },
+    {
+     "name": "Drowning Domain",
+     "desc": "You are within the Drowning Domain, a percentage of Damage over Time taken while in the Drowning Domain will be lost as life when you leave the Domain"
+    }
+   ]
+  },
+  {
+   "icon": 14,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Bear Trap",
+     "desc": "You are held in place by a Bear Trap and will take increased damage from Traps and Mines."
+    },
+    {
+     "name": "Bear Trap",
+     "desc": "Your Movement Speed is lowered and you will take increased damage from Traps and Mines."
+    }
+   ]
+  },
+  {
+   "icon": 15,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Black Smoke",
+     "desc": "You have 80% reduced Light Radius"
+    }
+   ]
+  },
+  {
+   "icon": 16,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Blackfire",
+     "desc": "You are taking fire damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 17,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Blackfire Tornado",
+     "desc": "You are taking fire damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 18,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Bleeding",
+     "desc": "You are Bleeding, causing you to take Physical Damage over time. The Damage will be higher while you are moving."
+    },
+    {
+     "name": "Bleeding",
+     "desc": "You are Bleeding, causing you to take Physical Damage over time."
+    },
+    {
+     "name": "Blood Drained",
+     "desc": "You are taking physical damage and have reduced movement speed."
+    }
+   ]
+  },
+  {
+   "icon": 19,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Blight",
+     "desc": "You are taking Chaos Damage Over Time"
+    },
+    {
+     "name": "Darktongue's Kiss",
+     "desc": "You are taking Chaos Damage Over Time"
+    }
+   ]
+  },
+  {
+   "icon": 20,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Blinded",
+     "desc": "You are less accurate and less evasive"
+    }
+   ]
+  },
+  {
+   "icon": 21,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Bone Roil",
+     "desc": "You are taking Physical Damage over time from the Bone Roil"
+    }
+   ]
+  },
+  {
+   "icon": 22,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Branching Affliction",
+     "desc": "You are taking Physical and Chaos Damage while standing in the Branching Affliction."
+    }
+   ]
+  },
+  {
+   "icon": 23,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Brine Ground",
+     "desc": "You have reduced Armour and Evasion Rating and have increased effect of Lightning and Cold Ailments on you"
+    }
+   ]
+  },
+  {
+   "icon": 24,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Brittle",
+     "desc": "Hits against you have additional critical strike chance"
+    },
+    {
+     "name": "Brittle Ground",
+     "desc": "Hits against you have additional Critical Strike Chance while standing on brittle ground"
+    }
+   ]
+  },
+  {
+   "icon": 25,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Brutally Pinned",
+     "desc": "You cannot move"
+    }
+   ]
+  },
+  {
+   "icon": 26,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Burning Arrow",
+     "desc": "You are taking fire damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 27,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Burning Bond",
+     "desc": "You are taking Fire Damage over time"
+    },
+    {
+     "name": "Purging Flame",
+     "desc": "You cannot recover Life or Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 28,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Burning Ground",
+     "desc": "You are taking burning damage while standing on burning ground"
+    },
+    {
+     "name": "Sundered Ground",
+     "desc": "You are takings physical and fire damage and have reduced Life Recovery Rate"
+    },
+    {
+     "name": "Burning",
+     "desc": "You have been affected by an enemies Herald of Ash, dealing Fire Damage over time to you"
+    },
+    {
+     "name": "Flame Wall",
+     "desc": "You are taking Fire Damage while inside a Flame Wall."
+    },
+    {
+     "name": "Flame Wall",
+     "desc": "You are taking extra Fire Damage from a Flame Wall."
+    },
+    {
+     "name": "Burning",
+     "desc": "You are taking fire damage over time."
+    },
+    {
+     "name": "Conflagration Debuff",
+     "desc": "You are taking fire damage over time."
+    },
+    {
+     "name": "Blackflame Wall",
+     "desc": "You are taking Chaos Damage while inside a Blackflame Wall."
+    },
+    {
+     "name": "Pyre Flames",
+     "desc": "You are taking fire damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 29,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Cackling Doom",
+     "desc": "You have 1% reduced Life and Energy Shield Recovery Rate per Cackling Doom."
+    }
+   ]
+  },
+  {
+   "icon": 30,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Cackling Rune",
+     "desc": "You are taking Physical Damage and cannot recover Life or Energy Shield."
+    }
+   ]
+  },
+  {
+   "icon": 31,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Caustic Ground",
+     "desc": "You are taking Chaos Damage from standing in Caustic Ground"
+    },
+    {
+     "name": "Acid Pit",
+     "desc": "You are taking Chaos Damage"
+    },
+    {
+     "name": "Caustic Webbing",
+     "desc": "You are taking increased Chaos Damage"
+    }
+   ]
+  },
+  {
+   "icon": 32,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Caustic Strike",
+     "desc": "You are creating Caustic Ground around you. Keep moving to remove this Debuff."
+    }
+   ]
+  },
+  {
+   "icon": 33,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Chaos Sandstorm",
+     "desc": "You are taking chaos damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 34,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Chaotic Bond",
+     "desc": "You are taking Chaos Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 35,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Chilled",
+     "desc": "You are slowed"
+    },
+    {
+     "name": "Chilled Ground",
+     "desc": "Your actions are slowed while standing on chilled ground"
+    },
+    {
+     "name": "Cold Beam",
+     "desc": "You are slowed and taking Cold Damage from a Cold Beam skill"
+    },
+    {
+     "name": "Chilling Aura",
+     "desc": "Your actions are slowed while standing in the chilling aura"
+    },
+    {
+     "name": "Malachai Spores",
+     "desc": ""
+    },
+    {
+     "name": "Snowstorm",
+     "desc": "You are chilled and significantly less accurate while in the Snowstorm."
+    },
+    {
+     "name": "Fearful",
+     "desc": "You are taking Cold Damage over time for each manifestation of fear near you."
+    },
+    {
+     "name": "Layered Frost",
+     "desc": "You are taking Cold Damage over time for each layer of frost on you."
+    }
+   ]
+  },
+  {
+   "icon": 36,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Chilling Barrier",
+     "desc": "You Banish Ancestral Totems at a slower rate"
+    }
+   ]
+  },
+  {
+   "icon": 37,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Chilling Bond",
+     "desc": "You are taking Cold Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 38,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Chilling Vision",
+     "desc": "You have reduced movement speed and are taking Physical and Cold Damage over Time"
+    }
+   ]
+  },
+  {
+   "icon": 39,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Choking Miasma",
+     "desc": "You are taking Chaos Damage over time"
+    },
+    {
+     "name": "Inner Choking Miasma",
+     "desc": "You are taking significantly more Chaos Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 40,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Cinderflame",
+     "desc": "You are taking fire damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 41,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Coated in Azurite",
+     "desc": "You are taking Cold Damage over time and have reduced Movement Speed."
+    }
+   ]
+  },
+  {
+   "icon": 42,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Cold Exposure",
+     "desc": "You have lowered Cold Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 43,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Cold Snap",
+     "desc": "You are taking cold damage over time from a Cold Snap"
+    },
+    {
+     "name": "Vaal Cold Snap",
+     "desc": "You are taking cold damage over time from a Vaal Cold Snap"
+    }
+   ]
+  },
+  {
+   "icon": 44,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Cold Swarm",
+     "desc": "You are taking Cold Damage from a Cold Swarm"
+    }
+   ]
+  },
+  {
+   "icon": 45,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Consecrated Ground",
+     "desc": "You are on an enemy's Consecrated Ground."
+    }
+   ]
+  },
+  {
+   "icon": 46,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Converted",
+     "desc": "You have been temporarily converted to another team"
+    }
+   ]
+  },
+  {
+   "icon": 47,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Corpserot",
+     "desc": "You have reduced Life and Energy Shield Recovery Rate."
+    }
+   ]
+  },
+  {
+   "icon": 48,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Corrosive Hunger",
+     "desc": "You have -1% Physical Damage Reduction and -1% to Chance to Evade per Corrosive Hunger."
+    }
+   ]
+  },
+  {
+   "icon": 49,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Corrupted Blood",
+     "desc": "The Corrupted Blood on you is causing you to take Physical Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 50,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Corrupting Smoke",
+     "desc": "You are taking Physical Damage over time"
+    },
+    {
+     "name": "Devouring Darkness",
+     "desc": "You are taking Physical Damage over time."
+    },
+    {
+     "name": "Weight of Despair",
+     "desc": "You are taking Physical Damage over time and have reduced movement speed."
+    },
+    {
+     "name": "Vilenta's Beam",
+     "desc": "You are taking Physical Damage over Time"
+    },
+    {
+     "name": "Lich's Beam",
+     "desc": "You are taking Physical Damage over Time"
+    },
+    {
+     "name": "Death",
+     "desc": "You are dying from being outside of the active Royale combat zone. Follow the pointer underneath your character."
+    },
+    {
+     "name": "Boiling Blood",
+     "desc": "You are taking Physical Damage over time"
+    },
+    {
+     "name": "Boiling Blood",
+     "desc": "You are taking Fire Damage over time"
+    },
+    {
+     "name": "Omnitect's Thruster",
+     "desc": "You are taking more damage from the Omnitect's thruster the longer you stand underneath it."
+    },
+    {
+     "name": "Soulrend",
+     "desc": "You are taking Physical Damage over time"
+    },
+    {
+     "name": "Outer Deatomisation Storm",
+     "desc": "Your integral anatomical structure is being ripped apart until you die."
+    },
+    {
+     "name": "Inner Deatomisation Storm",
+     "desc": "Your integral anatomical structure is being ripped apart until you die."
+    },
+    {
+     "name": "Desolation of the Awakener",
+     "desc": "You are taking Fire Damage, Physical Damage, Chaos Damage, Lightning Damage, have reduced maximum Fire, Chaos, and Lightning Resistances, and cannot Recover Life or Energy Shield."
+    },
+    {
+     "name": "Putrefaction",
+     "desc": "You are taking Physical Damage over time"
+    },
+    {
+     "name": "Blood Ritual",
+     "desc": "You are taking physical damage over time from a Blood Ritual"
+    },
+    {
+     "name": "Blood Purge",
+     "desc": "You are taking physical damage over time from a Blood Purge"
+    },
+    {
+     "name": "Digestive Acid",
+     "desc": "You are taking Physical and Chaos damage over time, and have reduced Movement Speed"
+    },
+    {
+     "name": "Vomitous Ooze",
+     "desc": "You are taking Physical and Chaos damage over time, and have reduced Movement Speed"
+    },
+    {
+     "name": "Enervation",
+     "desc": "You are taking Physical Damage over time and your Resolve is being drained."
+    },
+    {
+     "name": "Fleshrend",
+     "desc": "You are taking Physical Damage over time, and increased Damage over Time from all sources."
+    }
+   ]
+  },
+  {
+   "icon": 51,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Coven's Flame",
+     "desc": "You cannot recover Life or Energy Shield and have lowered Physical Damage Reduction"
+    }
+   ]
+  },
+  {
+   "icon": 52,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Covered In Ash",
+     "desc": "You are slowed and you take Increased Fire Damage."
+    }
+   ]
+  },
+  {
+   "icon": 53,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Covered In Frost",
+     "desc": "You Critical Strike chance is lowered and you take Increased Cold Damage."
+    }
+   ]
+  },
+  {
+   "icon": 54,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Covered in Spiders",
+     "desc": "You are covered in spiders! Burn them off! You move faster but Attack and Cast slower and deal less Damage."
+    },
+    {
+     "name": "Covered in Webs",
+     "desc": "You have reduced movement speed while covered in webs."
+    }
+   ]
+  },
+  {
+   "icon": 55,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Craiceann's Torment",
+     "desc": "Craiceann's Roar reduces your damage, speed, and increases your damage taken."
+    }
+   ]
+  },
+  {
+   "icon": 56,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Creeping Agony",
+     "desc": "You are taking Burning Damage from a Creeping Agony"
+    }
+   ]
+  },
+  {
+   "icon": 57,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Creeping Frost",
+     "desc": "You are taking cold damage over time from Creeping Frost's chilling area"
+    }
+   ]
+  },
+  {
+   "icon": 58,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Creeping Ice",
+     "desc": "You are taking Cold Damage from Creeping Ice"
+    },
+    {
+     "name": "Frozen Ground",
+     "desc": "You are taking Cold Damage over Time"
+    }
+   ]
+  },
+  {
+   "icon": 59,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Crow Storm",
+     "desc": "You are taking Physical damage over time while standing in a Crow Storm."
+    }
+   ]
+  },
+  {
+   "icon": 60,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Crushing Darkness",
+     "desc": "You take more Cold damage from hits, less Fire damage from hits and have additional chance to be Frozen"
+    }
+   ]
+  },
+  {
+   "icon": 61,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Crystalised Fear",
+     "desc": "You cannot move."
+    },
+    {
+     "name": "Immobilised",
+     "desc": "You cannot move."
+    }
+   ]
+  },
+  {
+   "icon": 62,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Dancing Dervish",
+     "desc": "Your weapons are disabled."
+    }
+   ]
+  },
+  {
+   "icon": 63,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Dark Pit",
+     "desc": "You have 15% reduced Action Speed"
+    }
+   ]
+  },
+  {
+   "icon": 64,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Dark Vortex",
+     "desc": "You are taking damage from Lunaris's Dark Vortex"
+    }
+   ]
+  },
+  {
+   "icon": 65,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Darkness",
+     "desc": "The darkness is overwhelming, you are dying. Get to the light!"
+    }
+   ]
+  },
+  {
+   "icon": 66,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Death Draw",
+     "desc": "You cannot perform actions as a result of taking damage from hits while Banishing an Ancestral Totem."
+    }
+   ]
+  },
+  {
+   "icon": 67,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Death Geas",
+     "desc": "You take increased damage from Hits and Ailments, and die if hit while under 10% life"
+    },
+    {
+     "name": "Corrosion",
+     "desc": "You have -5000 to total Armour and -1000 to total Evasion Rating per Corrosion."
+    }
+   ]
+  },
+  {
+   "icon": 68,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Deathly Chill",
+     "desc": "You are taking Cold Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 69,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Debilitate",
+     "desc": "You are slowed and deal less Damage."
+    }
+   ]
+  },
+  {
+   "icon": 70,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Decay",
+     "desc": "You are taking Chaos Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 71,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Degeneration Aura",
+     "desc": "Enemies take Chaos Damage over time"
+    },
+    {
+     "name": "Death's Oath",
+     "desc": "You are taking Chaos Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 72,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Degeneration Aura",
+     "desc": "Enemies take Physical Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 73,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Degeneration Aura",
+     "desc": "Enemies take Lightning Damage over time"
+    },
+    {
+     "name": "Lightning Bond",
+     "desc": "You're taking Lightning Damage from Lightning Bond"
+    },
+    {
+     "name": "Lightning Beam",
+     "desc": "You are taking Lightning Damage from a Lightning Beam skill."
+    },
+    {
+     "name": "Piety Beam",
+     "desc": "You are taking Lightning Damage from a Lightning Beam skill."
+    },
+    {
+     "name": "Scientist's Beam",
+     "desc": "You are taking Lightning Damage over Time"
+    },
+    {
+     "name": "Thunderous Roar",
+     "desc": "You take increased Lightning Damage."
+    }
+   ]
+  },
+  {
+   "icon": 74,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Demonic Skull",
+     "desc": "You have 100% reduced Critical Strike Chance"
+    }
+   ]
+  },
+  {
+   "icon": 75,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Desecrated Ground",
+     "desc": "You are taking Chaos Damage while standing on Desecrated Ground"
+    }
+   ]
+  },
+  {
+   "icon": 76,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Diluting Touch",
+     "desc": "You are gaining less Flask Charges and your Flasks have reduced Effect. This debuff is removed when you stop being Delirious."
+    }
+   ]
+  },
+  {
+   "icon": 77,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Divine Beam",
+     "desc": "You are taking increased fire damage the longer you are in the beam."
+    },
+    {
+     "name": "Doryani's Conflagration",
+     "desc": "You are taking increased fire damage the longer you are in the beam."
+    }
+   ]
+  },
+  {
+   "icon": 78,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Divine Flare",
+     "desc": "You are taking Burning Damage from a Divine Flare"
+    },
+    {
+     "name": "Divine Flare",
+     "desc": "You are losing Resolve over time from a Divine Flare"
+    }
+   ]
+  },
+  {
+   "icon": 79,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Doomed",
+     "desc": "You are about to die."
+    }
+   ]
+  },
+  {
+   "icon": 80,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Drenched",
+     "desc": "You have been Drenched by a Water Sphere, and can be damaged by it's pulses."
+    }
+   ]
+  },
+  {
+   "icon": 81,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Drought",
+     "desc": "Your flask charges are being drained over time and you cannot gain flask charges"
+    },
+    {
+     "name": "Flask Drain",
+     "desc": "You are losing Flask Charges over time and you cannot gain Flask Charges."
+    }
+   ]
+  },
+  {
+   "icon": 82,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Drowning",
+     "desc": "You are being slowed and suffocated by grasping bile."
+    }
+   ]
+  },
+  {
+   "icon": 83,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Drowning",
+     "desc": "You are drowning and will die soon"
+    }
+   ]
+  },
+  {
+   "icon": 84,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Dying Breath",
+     "desc": "You have increased effect of Curses on you"
+    },
+    {
+     "name": "Ghostflame Graveyard",
+     "desc": "You are taking fire damage"
+    },
+    {
+     "name": "Blackflame Ignite",
+     "desc": "Move to the active cemetery to complete the ritual to nullify Catarina's power."
+    },
+    {
+     "name": "Blackflame Ignite",
+     "desc": "You are taking fire damage"
+    }
+   ]
+  },
+  {
+   "icon": 85,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Ebon Affliction",
+     "desc": "Shadow scarabs are swarming into your flesh. You will be banished from the Viridian Wildwood at 10 stacks."
+    }
+   ]
+  },
+  {
+   "icon": 86,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Effigy",
+     "desc": "You are bonded to a nearby Effigy. Damage from hits dealt to the Effigy is also reflected to you. Move away from the Effigy to break the bond"
+    }
+   ]
+  },
+  {
+   "icon": 87,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Eldritch Decay",
+     "desc": "You are taking Physical Damage while standing in Eldritch Decay"
+    }
+   ]
+  },
+  {
+   "icon": 88,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Electrifying Bond",
+     "desc": "You are taking Lightning Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 89,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Electrifying Sight",
+     "desc": "You are taking Physical and Lightning Damage over Time"
+    },
+    {
+     "name": "Electrifying Gaze",
+     "desc": "You have 30% less action speed."
+    }
+   ]
+  },
+  {
+   "icon": 90,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Emberstorm",
+     "desc": "Nearby Volatile Emberstorms are attracted to you"
+    }
+   ]
+  },
+  {
+   "icon": 91,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Endless Hazard",
+     "desc": "You take Physical Damage whenever you use a movement skill"
+    },
+    {
+     "name": "Grasping Vines",
+     "desc": "You are being slowed while stationary"
+    },
+    {
+     "name": "Grasping Vines",
+     "desc": "You are slowed by grasping vines. Move to break the vines"
+    },
+    {
+     "name": "Toxic Rain Spore Pod",
+     "desc": "You're slowed and are taking Chaos Damage over time."
+    },
+    {
+     "name": "Grasping Chains",
+     "desc": "You are slowed by grasping chains. Move to break the chains"
+    },
+    {
+     "name": "Ethereal Tendrils",
+     "desc": "You are slowed by ethereal tendrils. Move to break them."
+    },
+    {
+     "name": "Binding Chains",
+     "desc": "You are slowed by Binding Chains. Move to break the chains"
+    }
+   ]
+  },
+  {
+   "icon": 92,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Endless Pain",
+     "desc": "You are taking increased damage from all sources"
+    }
+   ]
+  },
+  {
+   "icon": 93,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Enervation",
+     "desc": "You have less Movement Speed, and cannot Recover Life or Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 94,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Eroding Touch",
+     "desc": "You are taking increased Damage. This debuff is removed when you stop being Delirious."
+    }
+   ]
+  },
+  {
+   "icon": 95,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Essence Drain",
+     "desc": "You are taking Chaos Damage Over Time"
+    }
+   ]
+  },
+  {
+   "icon": 96,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Essence of Anger",
+     "desc": "You have reduced Fire Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 97,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Essence of Hatred",
+     "desc": "You have reduced Cold Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 98,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Essence of Misery",
+     "desc": "You are taking Chaos Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 99,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Essence of Wrath",
+     "desc": "You have reduced Lightning Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 100,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Excommunicated",
+     "desc": "You cannot deal Chaos Damage"
+    }
+   ]
+  },
+  {
+   "icon": 101,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Executioner's Presence",
+     "desc": "Life and Energy Shield cannot recover above 50%"
+    }
+   ]
+  },
+  {
+   "icon": 102,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Explosive Retch",
+     "desc": "You are slowed for each stack of this Debuff."
+    }
+   ]
+  },
+  {
+   "icon": 103,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Exposed to Corruption",
+     "desc": "For each Stack:\r\nScourge Monsters deal 1% more Damage to you with Hits and Ailments\r\n2% more Quantity of Items found from Scourge Monsters\r\n2% more Rarity of Items found from Scourge Monsters\r\n0.5% more Corruption absorbed by items in your Blood Crucible"
+    }
+   ]
+  },
+  {
+   "icon": 104,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Exsanguinate",
+     "desc": "You are taking Physical Damage over time."
+    },
+    {
+     "name": "Exsanguinate",
+     "desc": "You are taking Fire Damage over time."
+    },
+    {
+     "name": "Cursed Flesh",
+     "desc": "You are taking Physical Damage over time"
+    },
+    {
+     "name": "Rat Tornado",
+     "desc": "You are taking Physical Damage over time while your Life and Energy Shield regeneration and recharge rate is reduced"
+    }
+   ]
+  },
+  {
+   "icon": 105,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Exterminating Flame",
+     "desc": "You are taking Fire Damage over time as Olroth attempts to purge you from existence"
+    },
+    {
+     "name": "Restless Ground",
+     "desc": "You cannot recover Life or Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 106,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Extinguish",
+     "desc": "You cannot inflict elemental ailments."
+    }
+   ]
+  },
+  {
+   "icon": 107,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Eye of Malice",
+     "desc": "You have increased Fire and Cold Resistances"
+    }
+   ]
+  },
+  {
+   "icon": 108,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Fading Flesh",
+     "desc": "You are taking Physical Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 109,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Fed Upon",
+     "desc": "You are taking Physical Damage over time."
+    },
+    {
+     "name": "Sprouting Madness",
+     "desc": "You are slower."
+    }
+   ]
+  },
+  {
+   "icon": 110,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Fire Exposure",
+     "desc": "You have lowered Fire Resistance."
+    },
+    {
+     "name": "Firebreather Mead",
+     "desc": "You have -10% to maximum Fire Resistance"
+    }
+   ]
+  },
+  {
+   "icon": 111,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Fire Resistance Loss",
+     "desc": "You have reduced Fire Resistance."
+    },
+    {
+     "name": "Cold Resistance Loss",
+     "desc": "You have reduced Cold Resistance."
+    },
+    {
+     "name": "Lightning Resistance Loss",
+     "desc": "You have reduced Lightning Resistance."
+    },
+    {
+     "name": "Chaos Resistance Loss",
+     "desc": "You have reduced Chaos Resistance."
+    },
+    {
+     "name": "Physical Damage Taken Increase",
+     "desc": "You take increased Physical Damage."
+    },
+    {
+     "name": "Elemental Damage Taken Increase",
+     "desc": "You take increased Elemental Damage."
+    }
+   ]
+  },
+  {
+   "icon": 112,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Fire Swarm",
+     "desc": "You are taking Fire Damage from a Fire Swarm"
+    }
+   ]
+  },
+  {
+   "icon": 113,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Flame of the Well",
+     "desc": "You are taking Fire Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 114,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Fragment of Past Trauma",
+     "desc": "You take increased Damage but have increased Movement Speed"
+    }
+   ]
+  },
+  {
+   "icon": 115,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Fragment of Renewed Pain",
+     "desc": "You take increased Damage and have reduced Movement Speed"
+    }
+   ]
+  },
+  {
+   "icon": 116,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Freeze Mine",
+     "desc": "You have lost Cold Resistance due to being Frozen by Freeze Mine"
+    }
+   ]
+  },
+  {
+   "icon": 117,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Fright Mask",
+     "desc": "You deal 50% reduced Damage"
+    }
+   ]
+  },
+  {
+   "icon": 118,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Frigid Roar",
+     "desc": "You take increased Cold Damage."
+    },
+    {
+     "name": "Terrified",
+     "desc": "You are Terrified. Enemy hits against you have additional Critical Strike Chance and Critical Strike Multiplier."
+    }
+   ]
+  },
+  {
+   "icon": 119,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Frost Bomb",
+     "desc": "You have reduced regeneration of life"
+    }
+   ]
+  },
+  {
+   "icon": 120,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Frozen",
+     "desc": "Frozen solid"
+    }
+   ]
+  },
+  {
+   "icon": 121,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Fungal Ground",
+     "desc": "You have lowered Resistances while on Fungal Ground."
+    }
+   ]
+  },
+  {
+   "icon": 122,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Galvanic Flare",
+     "desc": "You are taking Lightning Damage from a Galvanic Flare"
+    }
+   ]
+  },
+  {
+   "icon": 123,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Gambler's Greed",
+     "desc": "You have additional Item Rarity and increased item Quantity. You also take increased damage."
+    },
+    {
+     "name": "Gambler's Greed",
+     "desc": "You take increased damage and are slower as punishment for your greed"
+    }
+   ]
+  },
+  {
+   "icon": 124,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Garb of the Ephemeral",
+     "desc": "You cannot deal Critical Strikes"
+    }
+   ]
+  },
+  {
+   "icon": 125,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Ghastly Scythe",
+     "desc": "Enemies have 100% increased Critical Strike Chance against you"
+    }
+   ]
+  },
+  {
+   "icon": 126,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Glimpse of Infinity",
+     "desc": "You have reduced Action Speed"
+    },
+    {
+     "name": "Impedance",
+     "desc": "You have reduced Action Speed."
+    }
+   ]
+  },
+  {
+   "icon": 127,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Goreblossom",
+     "desc": "You are taking physical damage over time from a nearby Goreblossom Bloom."
+    }
+   ]
+  },
+  {
+   "icon": 128,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Grasping Hooks",
+     "desc": "You are being heavily slowed by Ghorr's hooked tentacles"
+    }
+   ]
+  },
+  {
+   "icon": 129,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Grasping Ornaments",
+     "desc": "Your attack speed, cast speed and movement speed are reduced from standing in Grasping Ornaments."
+    }
+   ]
+  },
+  {
+   "icon": 130,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Grasping Tentacles",
+     "desc": "Your attack speed, cast speed and movement speed are reduced from standing in Grasping Tentacles."
+    },
+    {
+     "name": "Grasping Pincers",
+     "desc": "Your attack speed, cast speed and movement speed are reduced from standing in Grasping Pincers."
+    }
+   ]
+  },
+  {
+   "icon": 131,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Gravity Well",
+     "desc": "You are slowed and taking Cold Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 132,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Green Effluent",
+     "desc": "You and your Minions are dealing 7% less damage for each stack of Green Effluent."
+    },
+    {
+     "name": "GREEN BUFF",
+     "desc": ""
+    },
+    {
+     "name": "Doedre's Withering",
+     "desc": "You and your Minions are dealing 5% less damage for each stack of Doedre's Withering."
+    }
+   ]
+  },
+  {
+   "icon": 133,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Ground Spores",
+     "desc": "You are taking Physical Damage while standing in Ground Spores"
+    }
+   ]
+  },
+  {
+   "icon": 134,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Gruesome Grafts",
+     "desc": "You take increased Damage from Graft Skills."
+    }
+   ]
+  },
+  {
+   "icon": 135,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Gruthkul's Despair",
+     "desc": "Gruthkul's Despair consumes you. You are slowed, take more damage and have reduced light radius."
+    }
+   ]
+  },
+  {
+   "icon": 136,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Haemolytic Aura",
+     "desc": "You are taking Physical Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 137,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Hallowing Flame",
+     "desc": "The next attack hit against you will gain a portion of physical damage as extra fire."
+    }
+   ]
+  },
+  {
+   "icon": 138,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Harmony of Purpose",
+     "desc": "You can't gain Charges"
+    }
+   ]
+  },
+  {
+   "icon": 139,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Harmony of Purpose",
+     "desc": "Your Elemental Resistances are lowered and you cannot inflict Elemental Ailments"
+    }
+   ]
+  },
+  {
+   "icon": 140,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Heat",
+     "desc": "You have reduced maximum Fire Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 141,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Her Blessing",
+     "desc": "You have Her Blessing, taking 33% of your Life and Energy Shield as Fire Damage per second."
+    }
+   ]
+  },
+  {
+   "icon": 142,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Heretical Flare",
+     "desc": "You are taking Physical Damage over time from a Heretical Flare"
+    },
+    {
+     "name": "Kitava's Thirst",
+     "desc": "You cannot Regenerate Life"
+    },
+    {
+     "name": "Blood Purge",
+     "desc": "You are taking Physical Damage over time from standing too close to the Altar"
+    }
+   ]
+  },
+  {
+   "icon": 143,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "High-Impact Mines",
+     "desc": "Nearby Enemy Mines are giving Hits against you a chance to deal Double Damage."
+    }
+   ]
+  },
+  {
+   "icon": 144,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Hinder",
+     "desc": "Your Movement Speed is reduced"
+    },
+    {
+     "name": "Singularity",
+     "desc": "You're in the grip of a Singularity"
+    }
+   ]
+  },
+  {
+   "icon": 145,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Hit by Explosive Arrow",
+     "desc": "You're going to go boom"
+    }
+   ]
+  },
+  {
+   "icon": 146,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Hoarfrost",
+     "desc": "If you are frozen, Hoarfrost on you will be removed to increase the freeze duration."
+    }
+   ]
+  },
+  {
+   "icon": 147,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Honed Claws",
+     "desc": "You take 20% increased Damage"
+    }
+   ]
+  },
+  {
+   "icon": 148,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Icicle Dart",
+     "desc": "You have been stuck with a chunk of enchanted ice. Further icicle darts will target your location."
+    }
+   ]
+  },
+  {
+   "icon": 149,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Icicle Mines",
+     "desc": "Nearby Enemy Mines are increasing the Critical Strike Chance of Hits against you."
+    }
+   ]
+  },
+  {
+   "icon": 150,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Ignited",
+     "desc": "You're on fire"
+    },
+    {
+     "name": "Righteous Fire",
+     "desc": "You are taking burning damage from being near an enemy using Righteous Fire"
+    },
+    {
+     "name": "Unrighteous Fire",
+     "desc": "You are taking burning damage from being near an enemy using Unrighteous Fire"
+    },
+    {
+     "name": "Searing Beam",
+     "desc": "You're taking Burning Damage from a Searing Bond skill"
+    },
+    {
+     "name": "Burning Aura",
+     "desc": "You are taking burning damage while standing in the burning aura"
+    },
+    {
+     "name": "Righteous Lightning",
+     "desc": "You are taking lightning damage from being near an enemy using Righteous Lightning"
+    },
+    {
+     "name": "Goddess Beam",
+     "desc": "You are taking Burning Damage"
+    },
+    {
+     "name": "Fire",
+     "desc": "You are burning spiders and taking Fire Damage over time"
+    },
+    {
+     "name": "Divine Beam",
+     "desc": "You are taking fire damage over time."
+    },
+    {
+     "name": "Vaal Righteous Fire",
+     "desc": "You are taking burning damage from being near an enemy using Vaal Righteous Fire"
+    },
+    {
+     "name": "Doryani's Conflagration",
+     "desc": "You are taking fire damage over time."
+    },
+    {
+     "name": "Orb Fire",
+     "desc": "You are taking fire damage over time from Maven's Orb"
+    },
+    {
+     "name": "Unholy Scalding",
+     "desc": "You are taking Fire Damage over time and losing Resolve over time."
+    },
+    {
+     "name": "Anger's Intensity",
+     "desc": "You are taking Fire Damage over Time while standing in the Flame"
+    },
+    {
+     "name": "Fireball of Radiation",
+     "desc": "You are taking Fire Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 151,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Impaled",
+     "desc": "You're impaled by a hit, and will take a portion of that reflected hit damage when you are hit again"
+    }
+   ]
+  },
+  {
+   "icon": 152,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Impotence",
+     "desc": "You and your Minions are dealing no damage."
+    }
+   ]
+  },
+  {
+   "icon": 153,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Imprisoned",
+     "desc": "Travel skills are disabled while in the Ice Prison"
+    }
+   ]
+  },
+  {
+   "icon": 154,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Impurity of Fire",
+     "desc": "Hits ignore your Fire Resistance"
+    }
+   ]
+  },
+  {
+   "icon": 155,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Impurity of Ice",
+     "desc": "Hits ignore your Cold Resistance"
+    }
+   ]
+  },
+  {
+   "icon": 156,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Impurity of Lightning",
+     "desc": "Hits ignore your Lightning Resistance"
+    }
+   ]
+  },
+  {
+   "icon": 157,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Indifference of the Cosmos",
+     "desc": "You have lowered Maximum Cold Resistance"
+    }
+   ]
+  },
+  {
+   "icon": 158,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Infernal Blow",
+     "desc": "You will explode if killed, dealing fire damage based on your maximum life. If this debuff has charges, it will deal attack damage in an area around you when it expires or has 6 charges."
+    }
+   ]
+  },
+  {
+   "icon": 159,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Infernal Cry",
+     "desc": "You will explode if you die with this debuff."
+    }
+   ]
+  },
+  {
+   "icon": 160,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Infested",
+     "desc": "Parasites burst from your body and drain your flask charges."
+    }
+   ]
+  },
+  {
+   "icon": 161,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Intimidated",
+     "desc": "You are Intimidated, increasing Attack Damage taken."
+    },
+    {
+     "name": "Crushed",
+     "desc": "You are Crushed, lowering Physical Damage Reduction by 15%"
+    }
+   ]
+  },
+  {
+   "icon": 162,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Iron Manacles",
+     "desc": "You have 20% reduced Cast Speed"
+    }
+   ]
+  },
+  {
+   "icon": 163,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Lightning Bomb",
+     "desc": "You have reduced resistances to lightning damage and life regeneration."
+    }
+   ]
+  },
+  {
+   "icon": 164,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Lightning Exposure",
+     "desc": "You have lowered Lightning Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 165,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Lightning Swarm",
+     "desc": "You are taking Lightning Damage from a Lightning Swarm"
+    }
+   ]
+  },
+  {
+   "icon": 166,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Lioneye's Arrows",
+     "desc": "You have been punctured by Lioneye's Arrows. It will cause Bleeding and Maim when he retracts them out of you."
+    }
+   ]
+  },
+  {
+   "icon": 167,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Livewire",
+     "desc": "You are taking Lightning Damage over time, but your Action Speed is increased"
+    },
+    {
+     "name": "Inescapable Doom",
+     "desc": "You take increased Damage."
+    }
+   ]
+  },
+  {
+   "icon": 168,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Magnetic Storm",
+     "desc": "You are slowed from the Magnetic Storm"
+    },
+    {
+     "name": "Thunder Web",
+     "desc": "You have reduced Action Speed and take Increased Damage"
+    }
+   ]
+  },
+  {
+   "icon": 169,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Maimed",
+     "desc": "You have reduced Movement Speed from being Maimed"
+    }
+   ]
+  },
+  {
+   "icon": 170,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Malediction",
+     "desc": "You are dealing reduced Damage and taking increased Damage"
+    }
+   ]
+  },
+  {
+   "icon": 171,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Malignant Madness",
+     "desc": "You are slower and deal reduced damage."
+    },
+    {
+     "name": "Malignant Madness",
+     "desc": "You are slower and deal reduced damage due to a nearby Tentacle Fiend."
+    }
+   ]
+  },
+  {
+   "icon": 172,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Mana Burn",
+     "desc": "You lose 1% of your maximum Mana per stack per second"
+    }
+   ]
+  },
+  {
+   "icon": 173,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Mana Rune",
+     "desc": "You are taking Lightning Damage and losing Mana."
+    }
+   ]
+  },
+  {
+   "icon": 174,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Mania",
+     "desc": "You are taking increased Damage, are Slowed and have reduced Life and Energy Shield Recovery Rate."
+    }
+   ]
+  },
+  {
+   "icon": 175,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Mark of Dominus",
+     "desc": "Sends Miscreations against you, causing them to chase you and explode"
+    }
+   ]
+  },
+  {
+   "icon": 176,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Mark of the Synthete",
+     "desc": "You have been marked. Filimites in the arena will fire projectiles at you as you move or charge up a larger projectile while you are stationary."
+    }
+   ]
+  },
+  {
+   "icon": 177,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Marked for Death",
+     "desc": "You are taking 50% increased Damage."
+    }
+   ]
+  },
+  {
+   "icon": 178,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Maven's Game",
+     "desc": "You are slowed and taking Fire, Cold and Lightning damage over time"
+    },
+    {
+     "name": "Maven's Punishment",
+     "desc": "Your maximum Elemental Resistances are lower and you cannot recover Life or Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 179,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Moon's Presence",
+     "desc": "You deal less damage, and take increased Fire and Physical damage while near a Chieftain's totems"
+    }
+   ]
+  },
+  {
+   "icon": 180,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Net Throw",
+     "desc": "Your movement speed is reduced while standing in a net"
+    }
+   ]
+  },
+  {
+   "icon": 181,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Noxious Fumes",
+     "desc": "You are slowed."
+    },
+    {
+     "name": "Bestial Roar",
+     "desc": "You are slowed."
+    }
+   ]
+  },
+  {
+   "icon": 182,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Offering Of Judgement",
+     "desc": "You are taking Burning Damage"
+    }
+   ]
+  },
+  {
+   "icon": 183,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Offering Of Judgement",
+     "desc": "You are taking Chaos Damage Over Time"
+    }
+   ]
+  },
+  {
+   "icon": 184,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "One Step Ahead",
+     "desc": "Your Action Speed is at most 90%."
+    }
+   ]
+  },
+  {
+   "icon": 185,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Oppression",
+     "desc": "You are slowed and deal 30% less Damage and take 30% increased Damage"
+    }
+   ]
+  },
+  {
+   "icon": 186,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Orb Fire",
+     "desc": "You are taking Fire Damage over time, Your maximum Elemental Resistances are lower and you cannot recover Life or Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 187,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Orb Rot",
+     "desc": "You are taking Physical Damage over time and you cannot recover Life or Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 188,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Outer Crowstorm",
+     "desc": "Your very being is being torn apart by the cruel magic of the Coven Queen."
+    },
+    {
+     "name": "Inner Crowstorm",
+     "desc": "Your very being is being torn apart by the cruel magic of the Coven Queen."
+    }
+   ]
+  },
+  {
+   "icon": 189,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Overpowered",
+     "desc": "Your chance to block attack and spell hits is lowered."
+    }
+   ]
+  },
+  {
+   "icon": 190,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Pacify",
+     "desc": "When 60% of curse duration has expired you will be Pacified."
+    },
+    {
+     "name": "Pacified",
+     "desc": "You cannot deal damage."
+    }
+   ]
+  },
+  {
+   "icon": 191,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Paralysing Touch",
+     "desc": "You are slowed. This debuff is removed when you stop being Delirious."
+    }
+   ]
+  },
+  {
+   "icon": 192,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Penance Brand",
+     "desc": "You are Branded. and will gain energy over time. When the brand is removed, the energy will explode."
+    },
+    {
+     "name": "Penance",
+     "desc": "You have been energised by a Penance Brand."
+    }
+   ]
+  },
+  {
+   "icon": 193,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Pestilent Strike",
+     "desc": "If you die under the effect of this buff, surrounding targets will take chaos damage over time based on the Poisons on you."
+    }
+   ]
+  },
+  {
+   "icon": 194,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Pestilent Strike Damage",
+     "desc": "You are taking chaos damage over time from Pestilent Strike."
+    }
+   ]
+  },
+  {
+   "icon": 195,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Petrified",
+     "desc": "You are Petrified"
+    },
+    {
+     "name": "Stone Gaze",
+     "desc": "You are becoming Petrified."
+    },
+    {
+     "name": "Petrification",
+     "desc": "You are becoming Petrified"
+    },
+    {
+     "name": "Encased in Jade",
+     "desc": "You take no damage from hits. This buff is removed after three hits"
+    }
+   ]
+  },
+  {
+   "icon": 196,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Phoenix Fire Bomb",
+     "desc": "You have reduced Fire Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 197,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Piercing Screech",
+     "desc": "You take Increased Physical Damage"
+    }
+   ]
+  },
+  {
+   "icon": 198,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Piety's Rage",
+     "desc": "You take increased damage for each stack of Piety's Rage"
+    }
+   ]
+  },
+  {
+   "icon": 199,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Pinned",
+     "desc": "You are held in place by arrows"
+    }
+   ]
+  },
+  {
+   "icon": 200,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Plague Bearer",
+     "desc": "You are taking damage from an enemy Infecting with Plague Bearer"
+    }
+   ]
+  },
+  {
+   "icon": 201,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Plaguebringer",
+     "desc": "You deal reduced Damage"
+    }
+   ]
+  },
+  {
+   "icon": 202,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Poisoned",
+     "desc": "You take chaos damage"
+    },
+    {
+     "name": "Hit by Viper Strike",
+     "desc": "You are taking Chaos Damage from Viper Strike"
+    }
+   ]
+  },
+  {
+   "icon": 203,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Poisoned Water",
+     "desc": "You have 25% reduced Life Recovery Rate"
+    }
+   ]
+  },
+  {
+   "icon": 204,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Pride",
+     "desc": "You will take more physical damage from all sources. This effect will become more powerful as you stay in this aura longer."
+    }
+   ]
+  },
+  {
+   "icon": 205,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Primal Malady",
+     "desc": "You take increased damage from Oshabi's Primal skills"
+    }
+   ]
+  },
+  {
+   "icon": 206,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Profane Ground",
+     "desc": "You are on an enemy's Profane Ground, increasing the effect of Curses on you and making you easier to critically hit."
+    }
+   ]
+  },
+  {
+   "icon": 207,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Purple Effluent",
+     "desc": "You are 7% slower for each stack of Purple Effluent."
+    },
+    {
+     "name": "PURPLE BUFF",
+     "desc": ""
+    },
+    {
+     "name": "Doedre's Suffering",
+     "desc": "Your action speed is 5% slower for each stack of Doedre's Suffering."
+    }
+   ]
+  },
+  {
+   "icon": 208,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Pyroclast Mines",
+     "desc": "Nearby Enemy Mines are adding Fire Damage to Hits against you."
+    }
+   ]
+  },
+  {
+   "icon": 209,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Reap",
+     "desc": "You are taking Physical Damage over time."
+    },
+    {
+     "name": "Reap",
+     "desc": "You are taking Fire Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 210,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Red Effluent",
+     "desc": "You are taking 10% increased damage for each stack of Red Effluent."
+    },
+    {
+     "name": "RED BUFF",
+     "desc": ""
+    },
+    {
+     "name": "Doedre's Torment",
+     "desc": "You are taking 6% increased damage for each stack of Doedre's Torment."
+    }
+   ]
+  },
+  {
+   "icon": 211,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Remnant of Corruption",
+     "desc": "You are slowed and taking Physical Damage over time"
+    },
+    {
+     "name": "Corruption of the Awakener",
+     "desc": "You take 10% increased Damage and are 6% slower for each stack."
+    }
+   ]
+  },
+  {
+   "icon": 212,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Resolve Weakness",
+     "desc": "Hits against you impact 50% more Resolve"
+    }
+   ]
+  },
+  {
+   "icon": 213,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Ritual of Dance",
+     "desc": "Keep moving or you will be imprisoned."
+    }
+   ]
+  },
+  {
+   "icon": 214,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Ritual of Meditation",
+     "desc": "Stop moving or you will be imprisoned."
+    }
+   ]
+  },
+  {
+   "icon": 215,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Rotting Flesh",
+     "desc": "Each stack increases your Damage taken by 5%"
+    }
+   ]
+  },
+  {
+   "icon": 216,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Ruin",
+     "desc": "You have Ruin. On reaching 7 Ruin, you will fail the Ultimatum"
+    },
+    {
+     "name": "Ruin",
+     "desc": "You have Ruin. On reaching 7 Ruin, you will no longer be able to claim the Reward"
+    },
+    {
+     "name": "Ruin",
+     "desc": "You have Ruin"
+    },
+    {
+     "name": "Ruin",
+     "desc": "You have Ruin. On reaching 7 Ruin, you will die"
+    }
+   ]
+  },
+  {
+   "icon": 217,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Ruinous Burning Bond",
+     "desc": "You are taking Fire Damage over time and periodically gaining Ruin"
+    },
+    {
+     "name": "Ruinous Chilling Bond",
+     "desc": "You are taking Cold Damage over time and periodically gaining Ruin"
+    },
+    {
+     "name": "Ruinous Electrifying Bond",
+     "desc": "You are taking Lightning Damage over time and periodically gaining Ruin"
+    },
+    {
+     "name": "Ruinous Chaotic Bond",
+     "desc": "You are taking Chaos Damage over time and periodically gaining Ruin"
+    }
+   ]
+  },
+  {
+   "icon": 218,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Rupture",
+     "desc": "Bleeding deals you more damage per second, but expires more quickly."
+    }
+   ]
+  },
+  {
+   "icon": 219,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Sacred Ashes",
+     "desc": "You are taking Physical and Fire Damage over time"
+    },
+    {
+     "name": "Sacred Suffering",
+     "desc": "You have reduced physical damage reduction and maximum resistances."
+    }
+   ]
+  },
+  {
+   "icon": 220,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Sandstorm",
+     "desc": "You are taking physical damage over time."
+    },
+    {
+     "name": "Garukhan's Sandstorm",
+     "desc": "You are taking Physical Damage over time."
+    },
+    {
+     "name": "Quicksand",
+     "desc": "You are being slowed by Quicksand."
+    },
+    {
+     "name": "Quicksand",
+     "desc": "You are being slowed by Quicksand"
+    }
+   ]
+  },
+  {
+   "icon": 221,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Sapped",
+     "desc": "You deal less damage."
+    },
+    {
+     "name": "Aukuna's Hunt",
+     "desc": "You are affected by Aukuna's Hunt. Aukuna will fire additional projectiles at you. Keep moving!"
+    },
+    {
+     "name": "Sapped Ground",
+     "desc": "You deal less damage while standing on sapped ground"
+    }
+   ]
+  },
+  {
+   "icon": 222,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Scorched",
+     "desc": "Your elemental resistances are lowered."
+    },
+    {
+     "name": "Warm Campfire",
+     "desc": "You are warming yourself by the fire."
+    },
+    {
+     "name": "Scorched Ground",
+     "desc": "Your elemental resistances are lowered while standing on Scorched Ground"
+    }
+   ]
+  },
+  {
+   "icon": 223,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Scorching Ray",
+     "desc": "You are burning, taking fire damage over time from a Scorching Ray."
+    },
+    {
+     "name": "Vilenta's Beam",
+     "desc": "You are taking Fire Damage over Time"
+    }
+   ]
+  },
+  {
+   "icon": 224,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Screech",
+     "desc": "You have reduced movement speed"
+    },
+    {
+     "name": "Omnitect's Paralysis",
+     "desc": "You have less Movement Speed and take increased Lightning Damage"
+    }
+   ]
+  },
+  {
+   "icon": 225,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Searing Rune",
+     "desc": "You are taking Fire Damage and cannot recover Life or Energy Shield."
+    },
+    {
+     "name": "Cauterised Flesh",
+     "desc": "You have lower maximum Fire Resistance and your Travel Skills have less Cooldown Recovery Speed"
+    }
+   ]
+  },
+  {
+   "icon": 226,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Serpent Extract",
+     "desc": "You feel empowered by the 100% pure Snake Extract."
+    }
+   ]
+  },
+  {
+   "icon": 227,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Sewage Toxins",
+     "desc": "You are taking Chaos Damage over time"
+    },
+    {
+     "name": "Contagion",
+     "desc": "You are taking Chaos Damage Over Time"
+    },
+    {
+     "name": "Plague",
+     "desc": "You are taking Chaos Damage Over Time"
+    }
+   ]
+  },
+  {
+   "icon": 228,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Shadow Surge",
+     "desc": "You are taking ever-increasing Physical Damage per stack of Shadow Surge."
+    }
+   ]
+  },
+  {
+   "icon": 229,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Shattered Shield",
+     "desc": "You have 50% reduced Defences"
+    }
+   ]
+  },
+  {
+   "icon": 230,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Shocked",
+     "desc": "You take up to 50% increased Damage"
+    },
+    {
+     "name": "Shocked Ground",
+     "desc": "You take increased damage while standing on shocked ground"
+    },
+    {
+     "name": "Vortex Mine",
+     "desc": ""
+    },
+    {
+     "name": "Shocking Aura",
+     "desc": "You take increased damage while standing in the shocking aura"
+    },
+    {
+     "name": "Borrowed Power",
+     "desc": ""
+    },
+    {
+     "name": "Shocked",
+     "desc": "You take up to 2% increased Damage from each Shock"
+    }
+   ]
+  },
+  {
+   "icon": 231,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Shrill Screech",
+     "desc": "Shocks on you have increased effect and duration, and can increase damage taken to a higher value than normal."
+    }
+   ]
+  },
+  {
+   "icon": 232,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Shrink",
+     "desc": "You have been shrunk! You're more vulnerable to damage, and deal less damage."
+    }
+   ]
+  },
+  {
+   "icon": 233,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Sigil of Power",
+     "desc": "You deal less damage."
+    }
+   ]
+  },
+  {
+   "icon": 234,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Signalled Prey",
+     "desc": "You have been signalled to be prey, causing an enemy's predator minions to target you."
+    }
+   ]
+  },
+  {
+   "icon": 235,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Siphoning Ring",
+     "desc": "You are taking Lightning Damage over time and having Mana drained. You cannot recover Mana"
+    },
+    {
+     "name": "Siphoning Well",
+     "desc": "You are taking Physical Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 236,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Siphoning Trap",
+     "desc": "You are taking Cold Damage over Time from a Siphoning Trap"
+    }
+   ]
+  },
+  {
+   "icon": 237,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Slow Aura",
+     "desc": "Enemies are Slowed"
+    },
+    {
+     "name": "Slow",
+     "desc": "You are slowed"
+    }
+   ]
+  },
+  {
+   "icon": 238,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Slow Aura",
+     "desc": "Enemies are Slowed"
+    }
+   ]
+  },
+  {
+   "icon": 239,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Smothered",
+     "desc": "You recover Life, Mana and Energy Shield more slowly."
+    }
+   ]
+  },
+  {
+   "icon": 240,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Snared",
+     "desc": "You are slowed by an Ensnaring Arrow. Move away from the arrow to break the Snare."
+    }
+   ]
+  },
+  {
+   "icon": 241,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Soulchill",
+     "desc": "You are taking Cold Damage over time"
+    }
+   ]
+  },
+  {
+   "icon": 242,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Soulfire",
+     "desc": "You are taking fire damage over time\r\n\r\nThe light of the dead\r\nBurns flesh from thy mortal frame\r\nOnly bones remain"
+    },
+    {
+     "name": "Engulfed by Ghostfire",
+     "desc": "You are taking fire damage over time"
+    },
+    {
+     "name": "Draugurflame Burn",
+     "desc": "You are taking Fire Damage over Time"
+    }
+   ]
+  },
+  {
+   "icon": 243,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Soulrend",
+     "desc": "You are taking Chaos Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 244,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Spider's Web",
+     "desc": "Damage you take is increased."
+    },
+    {
+     "name": "Hallucination",
+     "desc": "You are Hallucinating"
+    },
+    {
+     "name": "Webbed",
+     "desc": "You are slowed by Spider Web. Move away from the webs to break the webbing."
+    }
+   ]
+  },
+  {
+   "icon": 245,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Spirit Containment",
+     "desc": "Your revival is being stopped"
+    }
+   ]
+  },
+  {
+   "icon": 246,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Static Tether",
+     "desc": ""
+    }
+   ]
+  },
+  {
+   "icon": 247,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Storm Brand",
+     "desc": "You are Branded, firing beams which deal damage to you and those around you"
+    }
+   ]
+  },
+  {
+   "icon": 248,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Stormblast Mines",
+     "desc": "Nearby Enemy Mines are increasing the Damage you take"
+    }
+   ]
+  },
+  {
+   "icon": 249,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Sunscald",
+     "desc": "You have increased effect of Exposure on you."
+    }
+   ]
+  },
+  {
+   "icon": 250,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Suppressing Fire",
+     "desc": "Your spells and ranged attacks are suppressed, causing them to fire and cast at a slower rate"
+    }
+   ]
+  },
+  {
+   "icon": 251,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Tainted Endurance Charges",
+     "desc": "Your Power Charges have been Tainted"
+    }
+   ]
+  },
+  {
+   "icon": 252,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Tainted Frenzy Charges",
+     "desc": "Your Frenzy Charges have been Tainted"
+    }
+   ]
+  },
+  {
+   "icon": 253,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Tainted Power Charges",
+     "desc": "Your Endurance Charges have been Tainted"
+    }
+   ]
+  },
+  {
+   "icon": 254,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Tarred Ground",
+     "desc": "Your movement speed is reduced while standing in tar"
+    },
+    {
+     "name": "Liquid Gold",
+     "desc": "Your movement speed is reduced while standing in liquid gold"
+    },
+    {
+     "name": "Oiled Ground",
+     "desc": "Your movement speed is reduced while standing in oil"
+    }
+   ]
+  },
+  {
+   "icon": 255,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Taunted",
+     "desc": "You deal less damage to enemies which have not taunted you."
+    }
+   ]
+  },
+  {
+   "icon": 256,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Temporal Anomaly",
+     "desc": "You are being slowed by a temporal anomaly."
+    }
+   ]
+  },
+  {
+   "icon": 257,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Temporal Bubble",
+     "desc": "You have severely lowered action speed and your cooldowns take longer to recover. Negative effects on you take longer to expire"
+    }
+   ]
+  },
+  {
+   "icon": 258,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Temporal Interference",
+     "desc": "Pausing is disabled"
+    }
+   ]
+  },
+  {
+   "icon": 259,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "The Black Reaping",
+     "desc": "You are taking Physical Damage over Time from Vorana's most renowned ability"
+    },
+    {
+     "name": "Heretic's Ire",
+     "desc": "You are taking Chaos Damage over time."
+    },
+    {
+     "name": "Portent Vapors",
+     "desc": "You take increased damage for each stack of Portent Vapors"
+    }
+   ]
+  },
+  {
+   "icon": 260,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "Tidal Wave",
+     "desc": "You are caught in the tide, which slows you and deals cold damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 261,
+   "cat": "debuff",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Toxic Vines",
+     "desc": "You are slowed and taking chaos damage from vines. Move to break them."
+    },
+    {
+     "name": "Thorned Vines",
+     "desc": "You are slowed by thorned vines as well as taking Chaos Damage over time. Move to break the vines"
+    }
+   ]
+  },
+  {
+   "icon": 262,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Trialmaster's Tether",
+     "desc": "You are tethered by a chain. Moving too far will slow you, and eventually break the chain. Breaking the chain will cause damage and stun you."
+    }
+   ]
+  },
+  {
+   "icon": 263,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Unholy Urn",
+     "desc": "You have -20% to all Resistances"
+    }
+   ]
+  },
+  {
+   "icon": 264,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Unnerve",
+     "desc": "You are Unnerved, increasing Spell Damage taken."
+    }
+   ]
+  },
+  {
+   "icon": 265,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Vaal Temptation",
+     "desc": "You are taking Physical Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 266,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Venipuncture",
+     "desc": "You are taking Physical Damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 267,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Venomous Web",
+     "desc": "You are taking Chaos Damage over time and have reduced Movement Speed"
+    }
+   ]
+  },
+  {
+   "icon": 268,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Verdant Spores",
+     "desc": "You have 60% reduced Recovery rate of Life and Energy Shield"
+    }
+   ]
+  },
+  {
+   "icon": 269,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Viscous Swamp",
+     "desc": "Your movement speed is reduced while standing in the Viscous Swamp."
+    }
+   ]
+  },
+  {
+   "icon": 270,
+   "cat": "debuff",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Vivid Malady",
+     "desc": "You take increased damage from Oshabi's Vivid skills"
+    }
+   ]
+  },
+  {
+   "icon": 271,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Void Beacon",
+     "desc": "You have no Life Regeneration and reduced Cold and Chaos Resistance while near an Occultist"
+    },
+    {
+     "name": "No Chaos Resistance",
+     "desc": "You have no Chaos Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 272,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Void Gaze",
+     "desc": "You have reduced Chaos Damage Resistance"
+    }
+   ]
+  },
+  {
+   "icon": 273,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Void Lens",
+     "desc": "You are slowed and taking Cold Damage over time"
+    },
+    {
+     "name": "Decaying Memory",
+     "desc": "You are slowed while in the decayed area of the Memory. You will be removed from the Memory if you travel too far into the decayed area."
+    },
+    {
+     "name": "Void Snare",
+     "desc": "You have reduced Action Speed"
+    }
+   ]
+  },
+  {
+   "icon": 274,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Vortex",
+     "desc": "You are taking cold damage over time."
+    },
+    {
+     "name": "Vortex",
+     "desc": "You are taking damage from a Vortex"
+    },
+    {
+     "name": "WIP",
+     "desc": "WIP"
+    },
+    {
+     "name": "Redeemer's Storm",
+     "desc": "You are taking Cold Damage over Time"
+    },
+    {
+     "name": "Soaked to the Bone",
+     "desc": "You take increased damage for each stack of Soaked to the Bone"
+    }
+   ]
+  },
+  {
+   "icon": 275,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Vortex",
+     "desc": "You are taking damage from a Vortex"
+    }
+   ]
+  },
+  {
+   "icon": 276,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Wasting Touch",
+     "desc": "You have reduced Life and Energy Shield Recovery Rate. This debuff is removed when you stop being Delirious."
+    },
+    {
+     "name": "Eternal Scourge",
+     "desc": "You have reduced Life, Energy Shield and Mana Recovery Rate."
+    }
+   ]
+  },
+  {
+   "icon": 277,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Weeping Black",
+     "desc": "You are taking physical damage over time."
+    }
+   ]
+  },
+  {
+   "icon": 278,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Weeping Wounds",
+     "desc": "You lose 1% of your maximum Life per stack per second"
+    }
+   ]
+  },
+  {
+   "icon": 279,
+   "cat": "debuff",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Wickerlight Blackflame",
+     "desc": "You are taking fire damage over time while standing near a Wickerlight Effigy."
+    }
+   ]
+  },
+  {
+   "icon": 280,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Wild Malady",
+     "desc": "You take increased damage from Oshabi's Wild skills"
+    }
+   ]
+  },
+  {
+   "icon": 281,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Wintertide Brand",
+     "desc": "You are Branded."
+    },
+    {
+     "name": "Wintertide",
+     "desc": "You are taking cold damage over time from a Wintertide Brand."
+    },
+    {
+     "name": "Wintertide's End",
+     "desc": "You are taking cold damage over time from being near an ending Wintertide Brand effect."
+    }
+   ]
+  },
+  {
+   "icon": 282,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Withered",
+     "desc": "You are taking increased Chaos Damage"
+    }
+   ]
+  },
+  {
+   "icon": 283,
+   "cat": "debuff",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Worn Sandals",
+     "desc": "You have 20% reduced Movement Speed"
+    }
+   ]
+  },
+  {
+   "icon": 284,
+   "cat": "debuff",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Wrath of the Cosmos",
+     "desc": "You take 25% increased Damage from Enemies for each stack of Wrath of the Cosmos"
+    }
+   ]
+  },
+  {
+   "icon": 285,
+   "cat": "debuff",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Wrath of the Drowned",
+     "desc": "You feel the gaze of the drowned all around you"
+    }
+   ]
+  },
+  {
+   "icon": 286,
+   "cat": "debuff",
+   "color": "grey",
+   "entries": [
+    {
+     "name": "You Fell For It Fool",
+     "desc": "You deal less Damage and take increased Damage"
+    }
+   ]
+  },
+  {
+   "icon": 287,
+   "cat": "curse",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Conductivity",
+     "desc": "You are cursed. You take more Lightning damage and are more prone to being Shocked."
+    }
+   ]
+  },
+  {
+   "icon": 288,
+   "cat": "curse",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Despair",
+     "desc": "You are cursed. You have reduced Chaos Resistance."
+    }
+   ]
+  },
+  {
+   "icon": 289,
+   "cat": "curse",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Elemental Weakness",
+     "desc": "You are cursed. You take more Elemental damage."
+    }
+   ]
+  },
+  {
+   "icon": 290,
+   "cat": "curse",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Enfeeble",
+     "desc": "You are cursed. You deal less damage and have reduced accuracy."
+    }
+   ]
+  },
+  {
+   "icon": 291,
+   "cat": "curse",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Flammability",
+     "desc": "You are cursed. You take more Fire damage and are more prone to being Ignited."
+    }
+   ]
+  },
+  {
+   "icon": 292,
+   "cat": "curse",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Frostbite",
+     "desc": "You are cursed. You take more Cold damage and are more prone to being Frozen."
+    }
+   ]
+  },
+  {
+   "icon": 293,
+   "cat": "curse",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Punishment",
+     "desc": "You are cursed. You will take increased damage while on low life and be debilitated when you hit enemies."
+    }
+   ]
+  },
+  {
+   "icon": 294,
+   "cat": "curse",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Silence",
+     "desc": "You are cursed. You cannot speak the magic words to cast spells, or yell to use warcries."
+    },
+    {
+     "name": "Silence",
+     "desc": "You cannot Cast Spells"
+    }
+   ]
+  },
+  {
+   "icon": 295,
+   "cat": "curse",
+   "color": "purple",
+   "entries": [
+    {
+     "name": "Temporal Chains",
+     "desc": "You are cursed. Time passes more slowly for you."
+    }
+   ]
+  },
+  {
+   "icon": 296,
+   "cat": "curse",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Vulnerability",
+     "desc": "You are cursed. You take increased physical damage, and attacks against you have a chance to inflict Bleeding."
+    }
+   ]
+  },
+  {
+   "icon": 297,
+   "cat": "mark",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Alchemist's Mark",
+     "desc": "You are cursed. The enemy which cursed you gains flask charges by hitting you and creates burning and caustic ground by igniting and poisoning you."
+    }
+   ]
+  },
+  {
+   "icon": 298,
+   "cat": "mark",
+   "color": "blue",
+   "entries": [
+    {
+     "name": "Assassin's Mark",
+     "desc": "You are cursed. You are more likely to be critically hit, take more damage from critical hits, and will grant life, mana, and a power charge when killed."
+    }
+   ]
+  },
+  {
+   "icon": 299,
+   "cat": "mark",
+   "color": "red",
+   "entries": [
+    {
+     "name": "Penance Mark",
+     "desc": "You are cursed. A number of Shackled Phantasms will emerge around you when you are hit."
+    }
+   ]
+  },
+  {
+   "icon": 300,
+   "cat": "mark",
+   "color": "yellow",
+   "entries": [
+    {
+     "name": "Poacher's Mark",
+     "desc": "You are cursed. Hits against you deal added physical damage and your physical damage reduction is lowered. You grant life and mana to enemies that attack you, and grant a frenzy charge when killed"
+    }
+   ]
+  },
+  {
+   "icon": 301,
+   "cat": "mark",
+   "color": "green",
+   "entries": [
+    {
+     "name": "Sniper's Mark",
+     "desc": "You are cursed. You take increased damage from projectiles, and projectiles that hit you will split. You grant flask charges to the enemy who cursed you when hit."
+    }
+   ]
+  },
+  {
+   "icon": 302,
+   "cat": "mark",
+   "color": "orange",
+   "entries": [
+    {
+     "name": "Warlord's Mark",
+     "desc": "You are cursed. You will be Stunned for longer, grant Rage, Mana and Life Leech to enemies, and grant an Endurance charge when killed."
+    }
+   ]
+  }
+ ],
+ "enemy": [
+  {
+   "icon": 303,
+   "color": "grey",
+   "label": "Armour"
+  },
+  {
+   "icon": 304,
+   "color": "red",
+   "label": "Armour – weak"
+  },
+  {
+   "icon": 305,
+   "color": "orange",
+   "label": "Armour – strong"
+  },
+  {
+   "icon": 306,
+   "color": "grey",
+   "label": "Fire resistance"
+  },
+  {
+   "icon": 307,
+   "color": "red",
+   "label": "Fire resistance – weak"
+  },
+  {
+   "icon": 308,
+   "color": "orange",
+   "label": "Fire resistance – strong"
+  },
+  {
+   "icon": 309,
+   "color": "grey",
+   "label": "Cold resistance"
+  },
+  {
+   "icon": 310,
+   "color": "red",
+   "label": "Cold resistance – weak"
+  },
+  {
+   "icon": 311,
+   "color": "orange",
+   "label": "Cold resistance – strong"
+  },
+  {
+   "icon": 312,
+   "color": "grey",
+   "label": "Lightning resistance"
+  },
+  {
+   "icon": 313,
+   "color": "red",
+   "label": "Lightning resistance – weak"
+  },
+  {
+   "icon": 314,
+   "color": "orange",
+   "label": "Lightning resistance – strong"
+  },
+  {
+   "icon": 315,
+   "color": "grey",
+   "label": "Chaos resistance"
+  },
+  {
+   "icon": 316,
+   "color": "red",
+   "label": "Chaos resistance – weak"
+  },
+  {
+   "icon": 317,
+   "color": "orange",
+   "label": "Chaos resistance – strong"
+  }
+ ]
+}
