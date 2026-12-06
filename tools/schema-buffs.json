@@ -1,0 +1,390 @@
+{
+ "source": "https://github.com/poe-tool-dev/dat-schema (schema.min.json, 1795950938)",
+ "tables": [
+  {
+   "name": "BuffDefinitions",
+   "columns": [
+    {
+     "name": "Id",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "Description",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "Invisible",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "Removable",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "Name",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "StatsKeys",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": "CancelOnDeath",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "i32",
+     "array": false
+    },
+    {
+     "name": "ShowCount",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "Maximum_StatsKey",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": "Current_StatsKey",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "i32",
+     "array": false
+    },
+    {
+     "name": "BuffVisualsKey",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "BuffCategory",
+     "type": "i32",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "BuffLimit",
+     "type": "i32",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "Id2",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "IsRecovery",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "MinStat",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "UIStackMode",
+     "type": "i32",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "IsSkillBuff",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "i32",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "MultiPartAchievement",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "Stats2",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": "GrantedFlags",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": "GrantedStats",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": "ConditionStats",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "i32",
+     "array": true
+    },
+    {
+     "name": null,
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    }
+   ]
+  },
+  {
+   "name": "BuffVisuals",
+   "columns": [
+    {
+     "name": "Id",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "BuffDDSFile",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "EPKFiles1",
+     "type": "string",
+     "array": true
+    },
+    {
+     "name": "EPKFiles2",
+     "type": "string",
+     "array": true
+    },
+    {
+     "name": "PreloadGroups",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "BuffName",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "MiscAnimated1",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": "MiscAnimated2",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": "BuffDescription",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "EPKFile",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": "HasExtraArt",
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": "ExtraArt",
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "i32",
+     "array": true
+    },
+    {
+     "name": "EPKFiles",
+     "type": "string",
+     "array": true
+    },
+    {
+     "name": "BuffVisualOrbs",
+     "type": "foreignrow",
+     "array": true
+    },
+    {
+     "name": "MiscAnimated3",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": "WeaponEffect",
+     "type": "foreignrow",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "string",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "f32",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "f32",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "bool",
+     "array": false
+    },
+    {
+     "name": null,
+     "type": "string",
+     "array": true
+    }
+   ]
+  }
+ ]
+}
