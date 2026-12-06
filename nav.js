@@ -4,11 +4,12 @@
   const base = new URL('.', document.currentScript.src); // koren poe1/ (funguje i lokalne)
   const LINKS = [
     ['PoE1 tools', ''],
-    ['Heist brooch helper', 'heist/'],
     ['Debuff icons', 'debuff/'],
-    ['Vendor prices', 'vendor-prices.html'],
+    ['Heist brooch helper', 'heist/'],
     ['Armour list', 'armour/'],
+    ['Vendor prices', 'vendor-prices.html'],
     ['Heist item prices', 'https://poe1-heist-replica-prices.onrender.com/'],
+    ['Dust tracker', 'https://poe-dust.onrender.com/'],
   ];
   const here = location.pathname.replace(/index\.html$/, '');
   const nav = document.createElement('nav');

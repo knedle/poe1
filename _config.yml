@@ -11,6 +11,7 @@ defaults:
 # interni soubory pomucek se nepublikuji (Jekyll by .md vyrenderoval jako stranky)
 exclude:
   - CLAUDE.md
+  - README.md   # rozcestnik je index.html
   - tools
   - heist/CLAUDE.md
   - heist/README.md
