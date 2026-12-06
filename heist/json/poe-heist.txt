@@ -1,0 +1,8 @@
+Heist Chests have a #% chance to Duplicate contained Basic Currency
+Heist Chests have a #% chance to Duplicate contained Delirium Orbs and Splinters
+Heist Chests have a #% chance to Duplicate contained Divination Cards
+Heist Chests have a #% chance to Duplicate contained Essences
+Heist Chests have a #% chance to Duplicate contained Jewels
+Heist Chests have a #% chance to Duplicate contained Maps
+Heist Chests have a #% chance to Duplicate contained Oils
+Heist Chests have a #% chance to Duplicate contained Threads

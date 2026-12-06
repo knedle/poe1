@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Path of Exile - Heist - Brooch suffixes helper</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <style>
+    label {
+      display: inline-block;
+      margin-bottom: 10px;
+      cursor: pointer;
+      padding: 8px 16px;
+      background-color: #3498db;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+      margin-left: 0.5em;
+    }
+
+    label:hover {
+      background-color: #2980b9;
+    }
+
+    input[type="checkbox"] {
+      display: none; /* Hide the default checkbox */
+    }
+
+    input[type="checkbox"] + label {
+      position: relative;
+      margin-right: 10px;
+    }
+
+    input[type="checkbox"]:checked + label {
+      background-color: #2ecc71;
+    }
+
+    input[type="checkbox"].disabled + label {
+      background-color: #ccc;
+    }    
+
+    #header-links {
+      text-align: right;
+    }
+
+    #columns {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .column {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+
+    #containedSection {
+      margin-bottom: 20px;
+    }
+
+    .clear {
+      clear: both;
+    }
+
+    .skill.hidden, .rogue.hidden {
+      display: none;
+    }
+
+    .minimap_icon.currency {background-position-x:-640px;background-position-y:-2432px}
+    .minimap_icon.divination_card {background-position-x:-704px;background-position-y:-2496px}
+    .minimap_icon.maps {background-position-x:-832px;background-position-y:-2432px}
+    .minimap_icon.threads {background-position-x:-512px;background-position-y:-2496px}
+    .minimap_icon.gems {background-position-x:-768px;background-position-y:-2432px}
+    .minimap_icon.uniques {background-position-x:-704px;background-position-y:-2432px}
+    .minimap_icon.jewellery {background-position-x:-0px;background-position-y:-2496px}
+    .minimap_icon.armour {background-position-x:-64px;background-position-y:-2496px}
+    .minimap_icon.weapons {background-position-x:-128px;background-position-y:-2496px}
+    .minimap_icon.delirium {background-position-x:-64px;background-position-y:-2560px}
+    .minimap_icon.blight {background-position-x:-192px;background-position-y:-2560px}
+    .minimap_icon.essences {background-position-x:-448px;background-position-y:-2496px}
+    .minimap_icon.gold {background-position-x:-64px;background-position-y:-3072px}
+    .minimap_icon.random {background-position-x:-576px;background-position-y:-2432px}
+
+    .minimap_icon.minimap_64 {
+        background-size: 896px auto;
+    }
+    .minimap_64 {
+        width: 64px;
+        height: 64px;
+    }
+    .minimap_icon {
+        background-image: url(./img/Minimap_icons.png);
+        background-repeat: no-repeat;
+        background-position: top left;
+        display: inline-block;
+    }
+
+    .skill, .rogue {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 5px;
+      box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .skill:hover, .rogue:hover {
+      box-shadow: rgba(52, 152, 219, 0.4) 0px 0px 0px 2px;
+    }
+
+    #allChests .minimap_icon {
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    #allChests .minimap_icon:hover { box-shadow: rgba(52, 152, 219, 0.4) 0px 0px 0px 2px; }
+    #allChests .minimap_icon.selected { box-shadow: #3498db 0px 0px 0px 3px; }
+
+    #filterReset {
+      margin: 10px 0;
+      text-align: center;
+    }
+    #filterReset button {
+      padding: 12px 32px;
+      font-size: 1.1em;
+      background-color: #3498db;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #filterReset button:hover { background-color: #2980b9; }
+
+    .skill span.title,
+    .rogue span.title {
+      margin-right: auto;
+    }
+
+    img { max-height: 64px; }
+
+    #intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    #intro-text { flex: 1 1 320px; }
+    #rogue-progress {
+      flex: 0 1 auto;
+      padding: 12px 16px;
+      border-radius: 5px;
+      box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    }
+    #rogue-progress h3 { margin: 0 0 10px; }
+    .progress-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .progress-row:last-child { margin-bottom: 0; }
+    .progress-row span + span::before {
+      content: "\2192";
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="header-links">
+  <!-- <a href="https://poe-maps.3tecky.cz/">PoE maps</a> -->
+  <a href="https://poe-armour.3tecky.cz/">PoE armour</a> |
+  <a href="https://poe2-armour.3tecky.cz/">PoE2 armour</a> |
+  <a href="https://le-endgame.3tecky.cz/">LE endgame helper</a> |
+  <a href="https://poe1-heist-replica-prices.onrender.com/">PoE Heist item prices</a> |
+  <a href="https://knedle.github.io/poe1-debuff/">PoE debuff icons</a>
+</div>
+
+
+<h1>Path of Exile – Heist brooch helper: "Heist Chests have a #% chance to Duplicate contained…"</h1>
+
+<div id="intro">
+  <div id="intro-text">
+    <p>Helps you check whether a brooch has the ideal affix combination for one of your rogues.<br>
+    Best (Tier 1) affixes – value and required item level:</p>
+
+    <ul>
+      <li>prefix - #% increased Rogue's Marker value of primary Heist Target - 23-25 (ilvl 82)</li>
+      <li>prefix - #% increased Job speed - 18-20 (ilvl 81)</li>
+      <li>suffix - Heist Chests have a #% chance to Duplicate contained... - 13-15 (ilvl 83)</li>
+    </ul>
+    <details>
+      <summary>show all brooch affixes</summary>
+      <ul>
+        <li>prefix - #% increased Rarity of Items dropped in Heists - 19-20 (ilvl 82)</li>
+        <li>prefix - #% increased time before Lockdown - 9-10 (ilvl 81)</li>
+        <li>prefix - #% increased Damage - 45-50 (ilvl 81)</li>
+        <li>suffix - The Ring's Cut reduced by #% - 13-15 (ilvl 81)</li>
+        <li>suffix - #% reduced Hiring Fee - 13-15 (ilvl 81)</li>
+        <li>suffix - #% reduced Travel Fee - 13-15 (ilvl 81)</li>
+      </ul>
+    </details>
+      </div>
+
+  <div id="rogue-progress">
+    <h3>Progress</h3>
+    <div class="progress-row"><span>Tibbs</span><span>Tullina</span><span>Nenet</span></div>
+    <div class="progress-row"><span>Karst</span><span>Huck</span><span>Niles</span><span>Vinderi</span><span>Gianna</span></div>
+  </div>
+</div>
+
+<div id="containedSection">
+  <h2>Duplicate contained</h2>
+</div>
+
+<div id="notes">
+</div>
+
+<div id="columns">
+  <div class="column" id="skillColumn">
+    <h2>Job</h2>
+  </div>
+
+  <div class="column" id="rogueColumn">
+    <h2>Rogue</h2>
+  </div>
+</div>
+
+<div id="filterReset"></div>
+
+<hr>
+
+<h2>All Heist reward chests</h2>
+<p><small>Click a chest to show only the jobs that open it and the rogues who can do those jobs.</small></p>
+
+<div id="allChests">
+<span class="minimap_icon minimap_64 currency" title="Currency"></span>
+<span class="minimap_icon minimap_64 divination_card" title="Divination Cards"></span>
+<span class="minimap_icon minimap_64 maps" title="Maps"></span>
+<span class="minimap_icon minimap_64 threads" title="Threads"></span>
+<span class="minimap_icon minimap_64 gems" title="Gems"></span>
+<span class="minimap_icon minimap_64 uniques" title="Uniques"></span>
+<span class="minimap_icon minimap_64 jewellery" title="Accessories"></span>
+<span class="minimap_icon minimap_64 armour" title="Armour"></span>
+<span class="minimap_icon minimap_64 weapons" title="Weapons"></span>
+<span class="minimap_icon minimap_64 delirium" title="Delirium"></span>
+<span class="minimap_icon minimap_64 blight" title="Blight"></span>
+<span class="minimap_icon minimap_64 essences" title="Essences"></span>
+<span class="minimap_icon minimap_64 gold" title="Gold"></span>
+<span class="minimap_icon minimap_64 random" title="Generic"></span>
+</div>
+
+
+<script>
+
+  // Funkce pro načítání dat z JSON souboru
+  async function fetchData(url) {
+    const response = await fetch(url);
+    const data = await response.json();
+    return data;
+  }
+
+  // Function to create checkboxes dynamically
+  async function createCheckboxesAndRewards() {
+
+    // Získání dat pro checkboxy
+    const data = await fetchData('json/poe-heist.json');
+    // Získání dat pro odměny
+    const rewardData = await fetchData('json/poe-heist-reward.json');
+
+    const containedSection = document.getElementById('containedSection');
+    const skillColumn = document.getElementById('skillColumn');
+    const rogueColumn = document.getElementById('rogueColumn');
+
+
+    // Funkce pro vytvoření span elementu pro odměny
+    // Názvy typů reward truhel tak, jak je ukazuje hra.
+    const REWARD_NAMES = {"currency": "Currency", "divination_card": "Divination Cards", "maps": "Maps", "threads": "Threads", "gems": "Gems", "uniques": "Uniques", "jewellery": "Accessories", "armour": "Armour", "weapons": "Weapons", "delirium": "Delirium", "blight": "Blight", "essences": "Essences", "gold": "Gold", "random": "Generic"};
+
+    function createRewardSpan(reward) {
+      const spanElement = document.createElement('span');
+      spanElement.title = REWARD_NAMES[reward] || reward;
+      spanElement.classList.add('minimap_icon', 'minimap_64', reward);
+      return spanElement;
+    }
+
+    function createSpan(content, cssClass) {
+      const spanElement = document.createElement('span');
+      spanElement.classList.add(cssClass);
+      spanElement.textContent = content;
+      return spanElement;
+    }    
+
+    function createRogueImage(rogueName) {      
+      const nameBeforeComma = rogueName.split(',')[0].trim();
+      const imageName = "100px-" + nameBeforeComma + '_portrait.png';
+
+      // Vytvořit element img
+      const imgElement = document.createElement('img');
+      imgElement.src = './img/' + imageName;
+      imgElement.alt = rogueName; // Nastavit alt atribut pro přístupnost
+      imgElement.title = rogueName; // Nastavit title atribut pro tooltip
+
+      return imgElement;
+    }
+
+
+    data.forEach(entry => {
+      const checkbox = document.createElement('input');
+      checkbox.type = 'checkbox';
+      checkbox.name = 'contained';
+      checkbox.value = entry.contained;
+
+
+
+      const label = document.createElement('label');
+      label.textContent = entry.contained;
+      label.addEventListener('click', () => {
+
+          if (checkbox.disabled) return;
+          
+          checkbox.checked = !checkbox.checked;
+          filterSkillsAndRogues(data);
+
+           const allCheckboxes = document.querySelectorAll('input[name="contained"]');
+           const checkedCheckboxes = document.querySelectorAll('input[name="contained"]:checked');
+
+           if (checkedCheckboxes.length >= 2) {
+            
+            // Pro každý nezaškrtnutý checkbox přidej nebo odeber třídu disabled
+            allCheckboxes.forEach(cb => {
+              if (!cb.checked) {
+                cb.classList.add('disabled');
+                cb.disabled = true;
+              } 
+            });
+          } else {
+            allCheckboxes.forEach(cb => {
+              cb.classList.remove('disabled');
+              cb.disabled = false;
+            });
+        }
+      });
+
+
+      const rewards = entry.reward
+
+      if (rewards && rewards.length > 0) {
+          rewards.forEach(reward => {
+              label.appendChild(createRewardSpan(reward));
+          });
+      }
+
+      //label.appendChild(checkbox)
+
+      containedSection.appendChild(checkbox);
+      containedSection.appendChild(label);
+    });
+
+    const uniqueSkills = new Set();
+    const uniqueRogues = new Set();
+
+    data.forEach(entry => {
+      entry.skill.forEach(skill => uniqueSkills.add(skill));
+      entry.rogue.forEach(rogue => uniqueRogues.add(rogue));
+    });
+    // Všechny joby a rogue se zobrazí vždy, i když je žádný sufix nepoužívá.
+    rewardData.forEach(entry => {
+      uniqueSkills.add(entry.skill);
+      entry.rogue.forEach(rogue => uniqueRogues.add(rogue));
+    });
+
+    uniqueSkills.forEach(skill => {
+      const label = document.createElement('div');
+      label.classList.add('skill');
+//      label.textContent = skill;
+      label.appendChild(createSpan(skill, 'title'));
+
+      const rewardEntry = rewardData.find(entry => entry.skill === skill);
+
+      if (rewardEntry) {
+        const rewards = rewardEntry.reward;
+        rewards.forEach(reward => {
+          label.appendChild(createRewardSpan(reward));
+        });
+      }
+
+      // Klik na skill: nechá jen tento skill a omezí rogue na ty, kterých se týká.
+      label.addEventListener('click', () => {
+        skillColumn.querySelectorAll('.skill').forEach(div => {
+          div.classList.toggle('hidden', div !== label);
+        });
+        const allowed = rewardEntry ? rewardEntry.rogue : [];
+        rogueColumn.querySelectorAll('.rogue').forEach(div => {
+          const name = div.querySelector('.title').textContent;
+          div.classList.toggle('hidden', !allowed.includes(name));
+        });
+        renderResetButton();
+      });
+
+      skillColumn.appendChild(label);
+    });
+
+    // Vytvoř div pro každého lotra
+    uniqueRogues.forEach(rogue => {
+      const label = document.createElement('div');
+      label.classList.add('rogue');
+      label.appendChild(createRogueImage(rogue));
+      label.appendChild(createSpan(rogue, 'title'));
+
+      // Klik na rogue: nechá jen tohoto rogua a omezí skill na ty, které má.
+      label.addEventListener('click', () => {
+        rogueColumn.querySelectorAll('.rogue').forEach(div => {
+          div.classList.toggle('hidden', div !== label);
+        });
+        const allowed = rewardData
+          .filter(entry => entry.rogue.includes(rogue))
+          .map(entry => entry.skill);
+        skillColumn.querySelectorAll('.skill').forEach(div => {
+          const name = div.querySelector('.title').textContent;
+          div.classList.toggle('hidden', !allowed.includes(name));
+        });
+        renderResetButton();
+      });
+
+      // Seznam unikátních odměn pro daného lotra
+      const uniqueRewards = new Set();
+
+      // Projdi data a přidej odměny pro daného lotra
+      rewardData.forEach(entry => {
+        if (entry.rogue.includes(rogue)) {
+          entry.reward.forEach(reward => uniqueRewards.add(reward));
+        }
+      });
+
+      // Přidej odměny do labelu
+      uniqueRewards.forEach(reward => {
+        label.appendChild(createRewardSpan(reward));
+      });
+
+      rogueColumn.appendChild(label);
+    });
+
+    // Klik na truhlu v "All Heist reward chests": nechá jen joby, které ji otevírají, a jejich rogue.
+    document.querySelectorAll('#allChests .minimap_icon').forEach(span => {
+      span.addEventListener('click', () => {
+        const reward = [...span.classList].find(c => c !== 'minimap_icon' && c !== 'minimap_64' && c !== 'selected');
+        const jobs = rewardData.filter(entry => entry.reward.includes(reward));
+        const skills = jobs.map(entry => entry.skill);
+        const rogues = new Set(jobs.flatMap(entry => entry.rogue));
+        skillColumn.querySelectorAll('.skill').forEach(div => {
+          div.classList.toggle('hidden', !skills.includes(div.querySelector('.title').textContent));
+        });
+        rogueColumn.querySelectorAll('.rogue').forEach(div => {
+          div.classList.toggle('hidden', !rogues.has(div.querySelector('.title').textContent));
+        });
+        document.querySelectorAll('#allChests .minimap_icon').forEach(s => s.classList.toggle('selected', s === span));
+        renderResetButton();
+        document.getElementById('columns').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+  }
+
+
+// Zobrazí reset tlačítko pod vyfiltrovaným výpisem.
+function renderResetButton() {
+  const container = document.getElementById('filterReset');
+  if (container.querySelector('button')) return;
+  const btn = document.createElement('button');
+  btn.textContent = 'Reset';
+  btn.addEventListener('click', resetSkillRogueFilter);
+  container.appendChild(btn);
+}
+
+// Vrátí zobrazení skillů i rogueů do normálního stavu.
+function resetSkillRogueFilter() {
+  document.querySelectorAll('#skillColumn .skill, #rogueColumn .rogue')
+    .forEach(div => div.classList.remove('hidden'));
+  document.querySelectorAll('#allChests .selected').forEach(s => s.classList.remove('selected'));
+  document.getElementById('filterReset').innerHTML = '';
+}
+
+
+// Function to filter and display skills and rogues based on the selected checkboxes
+function filterSkillsAndRogues(data) {
+  const selectedCheckboxes = document.querySelectorAll('input[name="contained"]:checked');
+  const skillColumn = document.getElementById('skillColumn');
+  const rogueColumn = document.getElementById('rogueColumn');
+
+  // Show all skills and rogues
+  skillColumn.querySelectorAll('div').forEach(div => div.classList.remove('hidden'));
+  rogueColumn.querySelectorAll('div').forEach(div => div.classList.remove('hidden'));
+
+  if (selectedCheckboxes.length > 0) {
+    // If at least one checkbox is selected, hide all and then show the relevant ones
+    skillColumn.querySelectorAll('div').forEach(div => div.classList.add('hidden'));
+    rogueColumn.querySelectorAll('div').forEach(div => div.classList.add('hidden'));
+
+    // Create sets for skills and rogues for each selected checkbox
+    const skillSets = [];
+    const rogueSets = [];
+
+    selectedCheckboxes.forEach(selectedCheckbox => {
+      const selectedContained = selectedCheckbox.value;
+      const skillSet = new Set();
+      const rogueSet = new Set();
+
+      data.forEach(entry => {
+        if (entry.contained === selectedContained) {
+          entry.skill.forEach(skill => skillSet.add(skill));
+          entry.rogue.forEach(rogue => rogueSet.add(rogue));
+        }
+      });
+
+      skillSets.push(skillSet);
+      rogueSets.push(rogueSet);
+    });
+
+    // Calculate the intersection of skills and rogues for selected checkboxes
+    const commonSkills = intersectSets(skillSets);
+    const commonRogues = intersectSets(rogueSets);
+
+    // Show common skills and rogues
+    commonSkills.forEach(skill => showElementByTextContent(skillColumn, skill));
+    commonRogues.forEach(rogue => showElementByTextContent(rogueColumn, rogue));
+  }
+}
+
+// Custom function to calculate the intersection of sets
+function intersectSets(sets) {
+  if (sets.length === 0) return new Set();
+  return sets.reduce((intersection, set) => new Set([...intersection].filter(value => set.has(value))));
+}
+
+// Custom function to show elements by text content
+function showElementByTextContent(column, textContent) {
+  const elements = column.querySelectorAll('div');
+  for (const element of elements) {
+    if (element.textContent === textContent) {
+      element.classList.remove('hidden');
+      break;
+    }
+  }
+}
+
+
+
+
+
+
+  // Načtení dat a vytvoření checkboxů s odměnami
+  createCheckboxesAndRewards()
+    .catch(error => console.error('Error fetching or creating data:', error));
+</script>
+
+</body>
+</html>

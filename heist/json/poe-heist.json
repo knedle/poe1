@@ -1,0 +1,134 @@
+[
+  {
+    "contained": "Basic Currency",
+    "reward": [
+      "currency"
+    ],
+    "skill": [
+      "Lockpicking",
+      "Counter-Thaumaturgy",
+      "Agility"
+    ],
+    "rogue": [
+      "Karst, the Lockpick",
+      "Tullina, the Catburglar",
+      "Niles, the Interrogator",
+      "Nenet, the Scout",
+      "Gianna, the Master of Disguise",
+      "Huck, the Soldier"
+    ]
+  },
+  {
+    "contained": "Delirium Orbs and Splinters",
+    "reward": [
+      "delirium"
+    ],
+    "skill": [
+      "Demolition"
+    ],
+    "rogue": [
+      "Tibbs, the Giant",
+      "Vinderi, the Dismantler",
+      "Huck, the Soldier"
+    ]
+  },
+  {
+    "contained": "Divination Cards",
+    "reward": [
+      "divination_card"
+    ],
+    "skill": [
+      "Deception",
+      "Perception"
+    ],
+    "rogue": [
+      "Karst, the Lockpick",
+      "Niles, the Interrogator",
+      "Nenet, the Scout",
+      "Gianna, the Master of Disguise"
+    ]
+  },
+  {
+    "contained": "Essences",
+    "reward": [
+      "essences"
+    ],
+    "skill": [
+      "Engineering",
+      "Agility"
+    ],
+    "rogue": [
+      "Karst, the Lockpick",
+      "Isla, the Engineer",
+      "Tullina, the Catburglar",
+      "Vinderi, the Dismantler",
+      "Huck, the Soldier"
+    ]
+  },
+  {
+    "contained": "Jewels",
+    "reward": [
+      "jewellery"
+    ],
+    "skill": [
+      "Lockpicking",
+      "Perception",
+      "Counter-Thaumaturgy"
+    ],
+    "rogue": [
+      "Karst, the Lockpick",
+      "Tullina, the Catburglar",
+      "Niles, the Interrogator",
+      "Nenet, the Scout",
+      "Gianna, the Master of Disguise",
+      "Huck, the Soldier"
+    ]
+  },
+  {
+    "contained": "Maps",
+    "reward": [
+      "maps"
+    ],
+    "skill": [
+      "Engineering",
+      "Demolition"
+    ],
+    "rogue": [
+      "Isla, the Engineer",
+      "Vinderi, the Dismantler",
+      "Huck, the Soldier",
+      "Tibbs, the Giant"
+    ]
+  },
+  {
+    "contained": "Oils",
+    "reward": [
+      "blight"
+    ],
+    "skill": [
+      "Demolition"
+    ],
+    "rogue": [
+      "Tibbs, the Giant",
+      "Vinderi, the Dismantler",
+      "Huck, the Soldier"
+    ]
+  },
+  {
+    "contained": "Threads",
+    "note": "Threads drop from the Threads reward chest (in-game type Fragments)",
+    "reward": [
+      "threads"
+    ],
+    "skill": [
+      "Lockpicking",
+      "Brute Force"
+    ],
+    "rogue": [
+      "Karst, the Lockpick",
+      "Tibbs, the Giant",
+      "Tullina, the Catburglar",
+      "Huck, the Soldier"
+    ]
+  }
+]

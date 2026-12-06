@@ -1,0 +1,116 @@
+[
+  {
+    "skill": "Agility",
+    "rogue": [
+      "Karst, the Lockpick",
+      "Tullina, the Catburglar"
+    ],
+    "reward": [
+      "currency",
+      "armour",
+      "essences"
+    ]
+  },
+  {
+    "skill": "Brute Force",
+    "rogue": [
+      "Huck, the Soldier",
+      "Tibbs, the Giant"
+    ],
+    "reward": [
+      "uniques",
+      "weapons",
+      "threads"
+    ]
+  },
+  {
+    "skill": "Counter-Thaumaturgy",
+    "rogue": [
+      "Niles, the Interrogator",
+      "Nenet, the Scout",
+      "Gianna, the Master of Disguise"
+    ],
+    "reward": [
+      "currency",
+      "gems",
+      "jewellery"
+    ]
+  },
+  {
+    "skill": "Deception",
+    "rogue": [
+      "Niles, the Interrogator",
+      "Gianna, the Master of Disguise"
+    ],
+    "reward": [
+      "armour",
+      "gold",
+      "divination_card"
+    ]
+  },
+  {
+    "skill": "Demolition",
+    "rogue": [
+      "Huck, the Soldier",
+      "Tibbs, the Giant",
+      "Vinderi, the Dismantler"
+    ],
+    "reward": [
+      "maps",
+      "random",
+      "blight",
+      "delirium"
+    ]
+  },
+  {
+    "skill": "Engineering",
+    "rogue": [
+      "Huck, the Soldier",
+      "Vinderi, the Dismantler",
+      "Isla, the Engineer"
+    ],
+    "reward": [
+      "uniques",
+      "maps",
+      "essences"
+    ]
+  },
+  {
+    "skill": "Lockpicking",
+    "rogue": [
+      "Karst, the Lockpick",
+      "Huck, the Soldier",
+      "Tullina, the Catburglar"
+    ],
+    "reward": [
+      "currency",
+      "jewellery",
+      "threads"
+    ]
+  },
+  {
+    "skill": "Perception",
+    "rogue": [
+      "Karst, the Lockpick",
+      "Nenet, the Scout",
+      "Gianna, the Master of Disguise"
+    ],
+    "reward": [
+      "jewellery",
+      "divination_card"
+    ]
+  },
+  {
+    "skill": "Trap Disarmament",
+    "rogue": [
+      "Vinderi, the Dismantler",
+      "Tullina, the Catburglar",
+      "Isla, the Engineer"
+    ],
+    "reward": [
+      "armour",
+      "weapons",
+      "gold"
+    ]
+  }
+]
