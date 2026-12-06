@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <title>Path of Exile armour list (with filtering)</title>
+<style>
+  table {
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+    float: left;
+    margin-right: 20px;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+</style>
+</head>
+<body>
+
+  <script src="../nav.js" defer></script>
+
+  <h1>Path of Exile - armours list</h1>
+
+<div>
+  <label><input type="checkbox" id="filterBest" > Only best</label>
+  |
+  <label><input type="checkbox" id="filterAR"> Armour</label>
+  <label><input type="checkbox" id="filterEV"> Evasion</label>
+  <label><input type="checkbox" id="filterES"> Energy shield</label>
+  <label><input type="checkbox" id="filterWD"> Ward</label>
+</div>
+
+<table>
+  <caption>Gloves</caption>
+  <tr>
+    <th>Item</th>
+    <th>AR</th>
+    <th>EV</th>
+    <th>ES</th>
+    <th>WD</th>
+  </tr>
+  <tbody id="gaulets">
+    <!-- This is where the table content will be inserted -->
+  </tbody>
+</table>
+
+<table>
+  <caption>Boots</caption>
+  <tr>
+    <th>Item</th>
+    <th>AR</th>
+    <th>EV</th>
+    <th>ES</th>
+    <th>WD</th>
+  </tr>
+  <tbody id="boots">
+    <!-- This is where the table content will be inserted -->
+  </tbody>
+</table>
+
+<table>
+  <caption>Helmets</caption>
+  <tr>
+    <th>Item</th>
+    <th>AR</th>
+    <th>EV</th>
+    <th>ES</th>
+    <th>WD</th>
+  </tr>
+  <tbody id="helmets">
+    <!-- This is where the table content will be inserted -->
+  </tbody>
+</table>
+
+<table>
+  <caption>Body armour</caption>
+  <tr>
+    <th>Item</th>
+    <th>AR</th>
+    <th>EV</th>
+    <th>ES</th>
+    <th>WD</th>
+  </tr>
+  <tbody id="body-armour">
+    <!-- This is where the table content will be inserted -->
+  </tbody>
+</table>
+
+<hr style="clear: both; visibility: hidden;">
+
+<table>
+  <caption>Shields</caption>
+  <tr>
+    <th>Item</th>
+    <th>AR</th>
+    <th>EV</th>
+    <th>ES</th>    
+    <th>Block</th>
+  </tr>
+  <tbody id="shields">
+    <!-- This is where the table content will be inserted -->
+  </tbody>
+</table>
+
+<script>
+  const tableBodyGaulets = document.getElementById("gaulets");
+  const tableBodyBoots = document.getElementById("boots");
+  const tableBodyHelmets = document.getElementById("helmets");
+  const tableBodyBodyArmours = document.getElementById("body-armour");
+  const tableBodyShields = document.getElementById("shields");
+
+  const filterAR = document.getElementById("filterAR");
+  const filterEV = document.getElementById("filterEV");
+  const filterES = document.getElementById("filterES");
+  const filterWD = document.getElementById("filterWD");
+  const filterBest = document.getElementById("filterBest"); // Přidáno
+
+  const tables = [tableBodyGaulets, tableBodyBoots, tableBodyHelmets, tableBodyBodyArmours, tableBodyShields]
+
+  const filters = [filterAR, filterEV, filterES, filterWD, filterBest];
+
+  tables.forEach(tableBody => {
+    filters.forEach(filter => {
+      filter.addEventListener("change", updateFilters.bind(null, tableBody));
+    });
+  });
+
+  function updateFilters(tableBody) {
+    const rows = tableBody.querySelectorAll("tr");
+    rows.forEach(row => {
+      const arCell = row.querySelector("td:nth-child(2)");
+      const evCell = row.querySelector("td:nth-child(3)");
+      const esCell = row.querySelector("td:nth-child(4)");
+      const wdCell = row.querySelector("td:nth-child(5)");
+      const bestAttr = row.getAttribute("data-best");
+      applyFilter(row, arCell, evCell, esCell, wdCell, bestAttr);
+    });
+  }
+
+  function applyFilter(row, arCell, evCell, esCell, wdCell, bestAttr) {
+    if ((filterAR.checked && !arCell.textContent) ||
+        (filterEV.checked && !evCell.textContent) ||
+        (filterES.checked && !esCell.textContent) ||
+        (filterWD.checked && !wdCell.textContent) ||
+        (filterBest.checked && bestAttr !== "1")) {
+      row.style.display = "none";
+    } else {
+      row.style.display = "";
+    }
+  }  
+
+  function loadData(tableBody, jsonFile) {
+    fetch(jsonFile)
+      .then(response => response.json())
+      .then(jsonData => {
+        jsonData.forEach(category => {
+          for (const categoryName in category) {
+            const items = category[categoryName];
+            items.forEach(item => {            
+              const row = document.createElement("tr");
+              row.setAttribute("data-best", item.Best); // Uložení hodnoty "best" jako atributu
+              row.innerHTML = `
+                <td><span title="Required level: ${item["Required level"]}">${item.Item}</span> ${item.Stats != "N/A" ? `<span title="${item.Stats}">(i)</span>` : ''}</td>        
+                <td>${item.AR ? item.AR.replace(/\(|\)/g, "") : ''}</td>
+                <td>${item.EV ? item.EV.replace(/\(|\)/g, "") : ''}</td>
+                <td>${item.ES ? item.ES.replace(/\(|\)/g, "") : ''}</td>
+                <td>${(item.Block ? item.Block.replace(/\(|\)/g, "") : (item.WD ? item.WD.replace(/\(|\)/g, "") : ''))}</td>
+              `;
+              tableBody.appendChild(row);
+            });
+          }
+        });
+
+
+      })
+      .catch(error => {
+        console.error("Error loading JSON:", error);
+      });
+
+  }
+
+
+function init() {
+  loadData(tableBodyGaulets, "json/poe-gloves.json");
+  loadData(tableBodyBoots, "json/poe-boots.json");
+  loadData(tableBodyBodyArmours, "json/poe-body-armour.json");
+  loadData(tableBodyHelmets, "json/poe-helmets.json");
+  loadData(tableBodyShields, "json/poe-shields.json");
+
+  //filterBest.checked = true; // Zaškrtnout filtr "Only best" po načtení stránky  
+
+
+  runUpdateFilters();
+
+}    
+
+init();
+
+
+// function runUpdateFilters()  {
+//      tables.forEach(tableBody => {
+//          updateFilters(tableBody);
+//      });     
+// }    
+
+
+
+
+</script>
+
+</body>
+</html>

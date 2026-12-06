@@ -1,0 +1,130 @@
+[
+{
+  "Armour (Strength)": [
+    {"Item": "Iron Hat", "Required level": 1, "Str.": 9, "AR": "(9-13)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Cone Helmet", "Required level": 7, "Str.": 21, "AR": "(38-50)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Barbute Helmet", "Required level": 18, "Str.": 42, "AR": "(92-115)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Close Helmet", "Required level": 26, "Str.": 58, "AR": "(130-150)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Gladiator Helmet", "Required level": 35, "Str.": 75, "AR": "(174-195)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Reaver Helmet", "Required level": 40, "Str.": 85, "AR": "(198-233)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Siege Helmet", "Required level": 48, "Str.": 101, "AR": "(237-272)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Samnite Helmet", "Required level": 55, "Str.": 114, "AR": "(276-325)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ezomyte Burgonet", "Required level": 60, "Str.": 138, "AR": "(346-381)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Royal Burgonet", "Required level": 65, "Str.": 148, "AR": "(377-434)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Eternal Burgonet", "Required level": 69, "Str.": 138, "AR": "(373-429)", "Stats": "N/A", "Best" : 0},
+    {"Item": "General's Helmet", "Required level": 73, "Str.": 170, "AR": "(431-496)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Conqueror's Helmet", "Required level": 78, "Str.": 194, "AR": "(501-576)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Giantslayer Helmet", "Required level": 84, "Str.": 224, "AR": "(582-669)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Evasion (Dexterity)": [
+    {"Item": "Leather Cap", "Required level": 1, "Dex.": 13, "EV": "(19-27)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Tricorne", "Required level": 10, "Dex.": 27, "EV": "(53-69)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Leather Hood", "Required level": 20, "Dex.": 46, "EV": "(101-127)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Wolf Pelt", "Required level": 30, "Dex.": 66, "EV": "(150-172)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Hunter Hood", "Required level": 41, "Dex.": 87, "EV": "(203-227)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Noble Tricorne", "Required level": 47, "Dex.": 99, "EV": "(232-266)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ursine Pelt", "Required level": 55, "Dex.": 114, "EV": "(276-325)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Silken Hood", "Required level": 60, "Dex.": 138, "EV": "(346-381)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sinner Tricorne", "Required level": 64, "Dex.": 138, "EV": "(369-425)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Lion Pelt", "Required level": 70, "Dex.": 150, "EV": "(380-437)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Dire Pelt", "Required level": 73, "Dex.": 170, "EV": "(431-496)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Grizzly Pelt", "Required level": 78, "Dex.": 194, "EV": "(501-576)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Majestic Pelt", "Required level": 84, "Dex.": 224, "EV": "(582-669)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Energy Shield (Intelligence)": [
+    {"Item": "Vine Circlet", "Required level": 1, "Int.": 13, "ES": "(7-10)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Iron Circlet", "Required level": 8, "Int.": 23, "ES": "(12-15)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Torture Cage", "Required level": 17, "Int.": 40, "ES": "(20-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Tribal Circlet", "Required level": 26, "Int.": 58, "ES": "(28-33)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Bone Circlet", "Required level": 34, "Int.": 73, "ES": "(36-40)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Lunaris Circlet", "Required level": 39, "Int.": 83, "ES": "(41-48)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Steel Circlet", "Required level": 48, "Int.": 101, "ES": "(49-55)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Necromancer Circlet", "Required level": 54, "Int.": 112, "ES": "(55-64)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Solaris Circlet", "Required level": 59, "Int.": 122, "ES": "(60-68)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Mind Cage", "Required level": 65, "Int.": 138, "ES": "(73-84)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Hubris Circlet", "Required level": 69, "Int.": 154, "ES": "(80-92)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Moonlit Circlet", "Required level": 73, "Int.": 170, "ES": "(87-100)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sunfire Circlet", "Required level": 78, "Int.": 194, "ES": "(101-116)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Lich's Circlet", "Required level": 84, "Int.": 224, "ES": "(117-134)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Armour/Evasion (Strength/Dexterity)": [
+    {"Item": "Battered Helm", "Required level": 1, "Str.": 8, "Dex.": 8, "AR": "(13-18)", "EV": "(13-18)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sallet", "Required level": 13, "Str.": 18, "Dex.": 18, "AR": "(37-48)", "EV": "(37-48)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sorrow Mask", "Required level": 15, "Str.": 20, "Dex.": 20, "AR": "(42-49)", "EV": "(42-49)", "Stats": "+(2-3) to maximum Fortification\nYou are Crushed\n-15% additional Physical Damage Reduction", "Best" : 0},
+    {"Item": "Visored Sallet", "Required level": 23, "Str.": 28, "Dex.": 28, "AR": "(64-80)", "EV": "(64-80)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Gilded Sallet", "Required level": 33, "Str.": 38, "Dex.": 38, "AR": "(90-97)", "EV": "(90-97)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Secutor Helm", "Required level": 36, "Str.": 42, "Dex.": 42, "AR": "(98-116)", "EV": "(98-116)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Fencer Helm", "Required level": 43, "Str.": 49, "Dex.": 49, "AR": "(117-134)", "EV": "(117-134)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Atonement Mask", "Required level": 45, "Str.": 51, "Dex.": 51, "AR": "(122-140)", "EV": "(122-140)", "Stats": "+(2-3) to maximum Fortification\nYou are Crushed\n-15% additional Physical Damage Reduction", "Best" : 1},
+    {"Item": "Lacquered Helmet", "Required level": 51, "Str.": 57, "Dex.": 57, "AR": "(138-155)", "EV": "(138-155)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Fluted Bascinet", "Required level": 58, "Str.": 64, "Dex.": 64, "AR": "(160-189)", "EV": "(160-189)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Pig-Faced Bascinet", "Required level": 63, "Str.": 85, "Dex.": 62, "AR": "(229-263)", "EV": "(159-183)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Nightmare Bascinet", "Required level": 67, "Str.": 62, "Dex.": 85, "AR": "(162-187)", "EV": "(233-268)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Knight Helm", "Required level": 73, "Str.": 101, "Dex.": 101, "AR": "(268-308)", "EV": "(268-308)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Penitent Mask", "Required level": 75, "Str.": 79, "Dex.": 79, "AR": "(185-212)", "EV": "(185-212)", "Stats": "+(2-3) to maximum Fortification\nYou are Crushed\n-15% additional Physical Damage Reduction", "Best" : 1},
+    {"Item": "Conquest Helmet", "Required level": 78, "Str.": 116, "Dex.": 116, "AR": "(308-355)", "EV": "(308-355)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Haunted Bascinet", "Required level": 84, "Str.": 132, "Dex.": 132, "AR": "(355-409)", "EV": "(355-409)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Armour/Energy Shield (Strength/Intelligence)": [
+    {"Item": "Rusted Coif", "Required level": 5, "Str.": 9, "Int.": 9, "AR": "(16-22)", "ES": "(5-7)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Soldier Helmet", "Required level": 12, "Str.": 16, "Int.": 16, "AR": "(34-45)", "ES": "(8-11)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Imp Crown", "Required level": 15, "Str.": 20, "Int.": 20, "AR": "(42-49)", "ES": "(10-12)", "Stats": "-10% to all Elemental Resistances\nSocketed Skills apply Fire, Cold and Lightning Exposure on Hit", "Best" : 0},
+    {"Item": "Great Helmet", "Required level": 22, "Str.": 27, "Int.": 27, "AR": "(61-76)", "ES": "(14-17)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Crusader Helmet", "Required level": 31, "Str.": 36, "Int.": 36, "AR": "(85-95)", "ES": "(18-20)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Aventail Helmet", "Required level": 37, "Str.": 42, "Int.": 42, "AR": "(101-119)", "ES": "(21-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Zealot Helmet", "Required level": 44, "Str.": 50, "Int.": 50, "AR": "(119-137)", "ES": "(25-29)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Demon Crown", "Required level": 45, "Str.": 51, "Int.": 51, "AR": "(122-140)", "ES": "(25-29)", "Stats": "-10% to all Elemental Resistances\nSocketed Skills apply Fire, Cold and Lightning Exposure on Hit", "Best" : 0},
+    {"Item": "Great Crown", "Required level": 53, "Str.": 59, "Int.": 59, "AR": "(143-161)", "ES": "(29-33)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Magistrate Crown", "Required level": 58, "Str.": 64, "Int.": 64, "AR": "(160-189)", "ES": "(33-39)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Prophet Crown", "Required level": 63, "Str.": 85, "Int.": 62, "AR": "(224-258)", "ES": "(32-37)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Praetor Crown", "Required level": 68, "Str.": 62, "Int.": 91, "AR": "(161-185)", "ES": "(51-58)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Bone Helmet", "Required level": 73, "Str.": 76, "Int.": 76, "AR": "(197-227)", "ES": "(40-46)", "Stats": "Minions deal (15-20)% increased Damage", "Best" : 1},
+    {"Item": "Faithful Helmet", "Required level": 73, "Str.": 101, "Int.": 101, "AR": "(268-308)", "ES": "(54-62)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Archdemon Crown", "Required level": 75, "Str.": 79, "Int.": 79, "AR": "(185-212)", "ES": "(38-43)", "Stats": "-10% to all Elemental Resistances\nSocketed Skills apply Fire, Cold and Lightning Exposure on Hit", "Best" : 1},
+    {"Item": "Paladin Crown", "Required level": 78, "Str.": 116, "Int.": 116, "AR": "(308-355)", "ES": "(62-71)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Divine Crown", "Required level": 84, "Str.": 132, "Int.": 132, "AR": "(355-409)", "ES": "(71-82)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Energy Shield/Evasion (Dexterity/Intelligence)": [
+    {"Item": "Scare Mask", "Required level": 1, "Dex.": 8, "Int.": 8, "EV": "(13-18)", "ES": "(4-6)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Plague Mask", "Required level": 10, "Dex.": 14, "Int.": 14, "EV": "(29-38)", "ES": "(7-10)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Gale Crown", "Required level": 15, "Dex.": 20, "Int.": 20, "EV": "(42-49)", "ES": "(10-12)", "Stats": "Adds (3-4) to (5-6) Cold Damage\nYour Hits treat Cold Resistance as 10% higher than actual value", "Best" : 0},
+    {"Item": "Iron Mask", "Required level": 17, "Dex.": 21, "Int.": 21, "EV": "(48-60)", "ES": "(11-14)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Festival Mask", "Required level": 28, "Dex.": 33, "Int.": 33, "EV": "(77-88)", "ES": "(17-19)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Golden Mask", "Required level": 35, "Dex.": 40, "Int.": 40, "EV": "(96-103)", "ES": "(20-22)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Raven Mask", "Required level": 38, "Dex.": 44, "Int.": 44, "EV": "(104-119)", "ES": "(22-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Callous Mask", "Required level": 45, "Dex.": 51, "Int.": 51, "EV": "(122-137)", "ES": "(25-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Winter Crown", "Required level": 45, "Dex.": 51, "Int.": 51, "EV": "(122-140)", "ES": "(25-29)", "Stats": "Adds (15-20) to (28-35) Cold Damage\nYour Hits treat Cold Resistance as 10% higher than actual value", "Best" : 0},
+    {"Item": "Regicide Mask", "Required level": 52, "Dex.": 58, "Int.": 58, "EV": "(141-158)", "ES": "(29-32)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Harlequin Mask", "Required level": 57, "Dex.": 64, "Int.": 64, "EV": "(157-185)", "ES": "(32-38)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Vaal Mask", "Required level": 62, "Dex.": 79, "Int.": 72, "EV": "(207-239)", "ES": "(37-43)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Deicide Mask", "Required level": 67, "Dex.": 73, "Int.": 88, "EV": "(190-219)", "ES": "(47-54)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Jester Mask", "Required level": 73, "Dex.": 101, "Int.": 101, "EV": "(268-308)", "ES": "(54-62)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Blizzard Crown", "Required level": 75, "Dex.": 79, "Int.": 79, "EV": "(185-212)", "ES": "(38-43)", "Stats": "Adds (75-85) to (115-128) Cold Damage\nYour Hits treat Cold Resistance as 10% higher than actual value", "Best" : 1},
+    {"Item": "Ancient Mask", "Required level": 78, "Dex.": 116, "Int.": 116, "EV": "(308-355)", "ES": "(62-71)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Torturer's Mask", "Required level": 84, "Dex.": 132, "Int.": 132, "EV": "(355-409)", "ES": "(71-82)", "Stats": "N/A", "Best" : 0}
+  ]
+}
+,
+{
+  "Ward (Strength/Dexterity/Intelligence)": [
+    {"Item": "Runic Helm", "Required level": 25, "Str.": 30, "Dex.": 30, "Int.": 30, "WD": "(41-47)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Runic Crest", "Required level": 49, "Str.": 55, "Dex.": 55, "Int.": 55, "WD": "(97-112)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Runic Crown", "Required level": 68, "Str.": 66, "Dex.": 66, "Int.": 66, "WD": "(164-189)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+]

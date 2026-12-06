@@ -21,6 +21,13 @@ v inventáři. Řetěz jde od Scroll of Wisdom až po Orb of Alchemy.
 
 Data z [poewiki.net/wiki/Currency](https://www.poewiki.net/wiki/Currency), sekce *Vendor prices chart*.
 
+### [Armour List](armour/)
+
+Živě na **https://knedle.github.io/poe1/armour/**.
+
+Přehled základních typů armouru (rukavice, boty, body armour, helmy, štíty) s filtrem podle obrany
+(Armour / Evasion / Energy Shield / Ward) a přepínačem „jen nejlepší“. Dřív na `poe-armour.3tecky.cz`.
+
 ### [Heist Brooch Helper](heist/)
 
 Živě na **https://knedle.github.io/poe1/heist/**.

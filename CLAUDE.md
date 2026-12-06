@@ -8,6 +8,7 @@ Repo `knedle/poe1` = všechny statické pomůcky pro Path of Exile 1 na GitHub P
 |---|---|---|
 | `README.md` + `_layouts/default.html` | `/poe1/` | rozcestník (Jekyll vyrenderuje README) |
 | `vendor-prices.html` | `/poe1/vendor-prices.html` | přepočet měn přes vendor kurzy |
+| `armour/` | `/poe1/armour/` | seznam armour základů s filtrem, data v `armour/json/` (ručně udržovaná, dřív `poe-armour.3tecky.cz`, na 3tecky zůstává jen přesměrování) |
 | `heist/` | `/poe1/heist/` | Heist brooch helper, vlastní `heist/CLAUDE.md` |
 | `debuff/` | `/poe1/debuff/` | ikonkový přehled debuffů, vlastní `debuff/CLAUDE.md` |
 | `nav.js` | – | společná lišta odkazů nahoře na všech stránkách (pole `LINKS`) |

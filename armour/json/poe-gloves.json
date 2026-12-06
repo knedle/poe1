@@ -1,0 +1,120 @@
+[
+{
+  "Armour (Strength)": [
+    {"Item": "Iron Gauntlets", "Required level": 1, "Str.": 6, "AR": "(6-9)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Taxing Gauntlets", "Required level": 10, "Str.": 18, "AR": "(35-41)", "Stats": "Exerted Attacks deal (25-30)% increased Damage\nWarcry Skills have +2 seconds to Cooldown", "Best" : 0},
+    {"Item": "Plated Gauntlets", "Required level": 11, "Str.": 20, "AR": "(39-50)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Bronze Gauntlets", "Required level": 23, "Str.": 36, "AR": "(77-96)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Steel Gauntlets", "Required level": 35, "Str.": 52, "AR": "(116-127)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Antique Gauntlets", "Required level": 39, "Str.": 58, "AR": "(129-154)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Gruelling Gauntlets", "Required level": 40, "Str.": 59, "AR": "(132-152)", "Stats": "Exerted Attacks deal (30-40)% increased Damage\nWarcry Skills have +2 seconds to Cooldown", "Best" : 0},
+    {"Item": "Ancient Gauntlets", "Required level": 47, "Str.": 68, "AR": "(154-173)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Goliath Gauntlets", "Required level": 53, "Str.": 77, "AR": "(174-200)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Vaal Gauntlets", "Required level": 63, "Str.": 100, "AR": "(232-266)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Titan Gauntlets", "Required level": 69, "Str.": 98, "AR": "(242-278)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Spiked Gloves", "Required level": 70, "Str.": 95, "AR": "(220-253)", "Stats": "(16-20)% increased Melee Damage", "Best" : 1},
+    {"Item": "Thwarting Gauntlets", "Required level": 70, "Str.": 101,  "AR": "(236-271)", "Stats": "+(5-6)% Chance to Block Attack Damage, You take 10% of Damage from Blocked Hits", "Best": 1},
+    {"Item": "Precursor Gauntlets", "Required level": 78, "Str.": 125, "AR": "(307-353)",  "Stats": "N/A", "Best": 0},
+    {"Item": "Leviathan Gauntlets", "Required level": 84, "Str.": 144,  "AR": "(359-413)",  "Stats": "N/A", "Best": 1}
+  ]
+}
+,
+{
+  "Evasion (Dexterity)": [
+    {"Item": "Rawhide Gloves", "Required level": 1, "Dex.": 9, "EV": "(13-18)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Goathide Gloves", "Required level": 9, "Dex.": 17, "EV": "(32-42)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Gauche Gloves", "Required level": 10, "Dex.": 18, "EV": "(35-41)", "Stats": "25% reduced Attack Damage with Main Hand\n(40-50)% increased Attack Damage with Off Hand", "Best" : 0},
+    {"Item": "Deerskin Gloves", "Required level": 21, "Dex.": 33, "EV": "(71-88)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Nubuck Gloves", "Required level": 33, "Dex.": 50, "EV": "(109-122)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Eelskin Gloves", "Required level": 38, "Dex.": 56, "EV": "(125-148)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Southswing Gloves", "Required level": 40, "Dex.": 59, "EV": "(132-152)", "Stats": "25% reduced Attack Damage with Main Hand\n(40-50)% increased Attack Damage with Off Hand", "Best" : 0},
+    {"Item": "Sharkskin Gloves", "Required level": 45, "Dex.": 66, "EV": "(148-163)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Shagreen Gloves", "Required level": 54, "Dex.": 78, "EV": "(177-212)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Stealth Gloves", "Required level": 62, "Dex.": 97, "EV": "(231-265)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Gripped Gloves", "Required level": 70, "Dex.": 95, "EV": "(220-253)", "Stats": "(14-18)% increased Projectile Attack Damage", "Best" : 1},
+    {"Item": "Sinistral Gloves", "Required level": 70, "Dex.": 101, "EV": "(236-271)", "Stats": "25% reduced Attack Damage with Main Hand\n(40-50)% increased Attack Damage with Off Hand", "Best" : 1},
+    {"Item": "Slink Gloves", "Required level": 70, "Dex.": 95, "EV": "(242-278)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Trapsetter Gloves", "Required level": 70, "Dex.": 101, "EV": "(236-271)", "Stats": "Trap Skills have (20-25)% increased Skill Effect Duration, 30% reduced Cooldown Recovery Rate for throwing Traps", "Best": 0},
+    {"Item": "Harpyskin Gloves", "Required level": 78, "Dex.": 125, "EV": "(307-353)", "Stats": "N/A", "Best": 0},
+    {"Item": "Velour Gloves", "Required level": 84, "Dex.": 144, "EV": "(359-413)", "Stats": "N/A", "Best": 1}
+  ]
+}
+,
+{
+  "Energy Shield (Intelligence)": [
+    {"Item": "Wool Gloves", "Required level": 1, "Int.": 9, "ES": "(5-7)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Leyline Gloves", "Required level": 10, "Int.": 18, "ES": "(9-10)", "Stats": "(25-30)% chance when you pay a Skill's Cost to gain that much Mana\n30% reduced maximum Mana", "Best" : 0},
+    {"Item": "Velvet Gloves", "Required level": 12, "Int.": 21, "ES": "(10-13)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Silk Gloves", "Required level": 25, "Int.": 39, "ES": "(18-23)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Embroidered Gloves", "Required level": 36, "Int.": 54, "ES": "(25-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Aetherwind Gloves", "Required level": 40, "Int.": 59, "ES": "(28-32)", "Stats": "(25-30)% chance when you pay a Skill's Cost to gain that much Mana\n30% reduced maximum Mana", "Best" : 0},
+    {"Item": "Satin Gloves", "Required level": 41, "Int.": 60, "ES": "(28-33)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Samite Gloves", "Required level": 47, "Int.": 68, "ES": "(32-37)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Conjurer Gloves", "Required level": 55, "Int.": 79, "ES": "(37-44)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Arcanist Gloves", "Required level": 60, "Int.": 95, "ES": "(45-52)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sorcerer Gloves", "Required level": 69, "Int.": 97, "ES": "(49-57)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Fingerless Silk Gloves", "Required level": 70, "Int.": 95, "ES": "(45-52)", "Stats": "(12-16)% increased Spell Damage", "Best" : 1},
+    {"Item": "Nexus Gloves", "Required level": 70, "Int.": 101, "ES": "(47-54)", "Stats": "(25-30)% chance when you pay a Skill's Cost to gain that much Mana\n30% reduced maximum Mana", "Best" : 1},
+    {"Item": "Sage Gloves", "Required level": 78, "Dex.": 125, "ES": "(62-71)", "Stats": "N/A", "Best": 0},
+    {"Item": "Warlock Gloves", "Required level": 84, "Dex.": 144, "ES": "(72-83)", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Armour/Evasion (Strength/Dexterity)": [
+    {"Item": "Fishscale Gauntlets", "Required level": 1, "Str.": 5, "Dex.": 5, "AR": "(9-12)", "EV": "(9-12)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ironscale Gauntlets", "Required level": 15, "Str.": 14, "Dex.": 14, "AR": "(28-37)", "EV": "(28-37)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Bronzescale Gauntlets", "Required level": 27, "Str.": 22, "Dex.": 22, "AR": "(50-62)", "EV": "(50-62)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Steelscale Gauntlets", "Required level": 36, "Str.": 29, "Dex.": 29, "AR": "(65-75)", "EV": "(65-75)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Serpentscale Gauntlets", "Required level": 43, "Str.": 34, "Dex.": 34, "AR": "(78-87)", "EV": "(78-87)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Wyrmscale Gauntlets", "Required level": 49, "Str.": 38, "Dex.": 38, "AR": "(88-104)", "EV": "(88-104)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Hydrascale Gauntlets", "Required level": 59, "Str.": 45, "Dex.": 45, "AR": "(106-122)", "EV": "(106-122)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Dragonscale Gauntlets", "Required level": 67, "Str.": 51, "Dex.": 51, "AR": "(121-139)", "EV": "(121-139)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Chimerascale Gauntlets", "Required level": 78, "Str.": 70, "Int.": 70, "AR": "176", "ES": "176", "Stats": "N/A", "Best": 0},
+    {"Item": "Wyvernscale Gauntlets", "Required level": 84, "Str.": 80, "Int.": 80, "AR": "205", "ES": "205", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Armour/Energy Shield (Strength/Intelligence)": [
+    {"Item": "Chain Gloves", "Required level": 7, "Str.": 8, "Int.": 8, "AR": "(14-20)", "ES": "(4-6)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ringmail Gloves", "Required level": 19, "Str.": 16, "Int.": 16, "AR": "(35-46)", "ES": "(8-10)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Mesh Gloves", "Required level": 32, "Str.": 26, "Int.": 26, "AR": "(58-67)", "ES": "(12-14)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Riveted Gloves", "Required level": 37, "Str.": 29, "Int.": 29, "AR": "(67-77)", "ES": "(14-16)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Zealot Gloves", "Required level": 43, "Str.": 34, "Int.": 34, "AR": "(78-92)", "ES": "(16-19)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Soldier Gloves", "Required level": 51, "Str.": 40, "Int.": 40, "AR": "(92-103)", "ES": "(19-21)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Legion Gloves", "Required level": 57, "Str.": 44, "Int.": 44, "AR": "(103-121)", "ES": "(21-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Crusader Gloves", "Required level": 66, "Str.": 51, "Int.": 51, "AR": "(121-139)", "ES": "(25-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Apothecary's Gloves", "Required level": 70, "Str.": 46, "Int.": 59, "AR": "(108-124)", "ES": "(29-33)", "Stats": "(14-18)% increased Damage over Time", "Best" : 1},
+    {"Item": "Martyr Gloves", "Required level": 78, "Str.": 70, "Int.": 70, "AR": "(176-203)", "ES": "(35-41)", "Stats": "N/A", "Best": 0},
+    {"Item": "Paladin Gloves", "Required level": 84, "Str.": 80, "Int.": 80, "AR": "(205-236)", "ES": "(41-47)", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Energy Shield/Evasion (Dexterity/Intelligence)": [
+    {"Item": "Wrapped Mitts", "Required level": 5, "Dex.": 6, "Int.": 6, "EV": "(11-15)", "ES": "(3-5)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Strapped Mitts", "Required level": 16, "Dex.": 14, "Int.": 14, "EV": "(30-39)", "ES": "(7-9)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Clasped Mitts", "Required level": 31, "Dex.": 25, "Int.": 25, "EV": "(57-65)", "ES": "(12-14)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Trapper Mitts", "Required level": 36, "Dex.": 29, "Int.": 29, "EV": "(65-77)", "ES": "(14-16)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ambush Mitts", "Required level": 45, "Dex.": 35, "Int.": 35, "EV": "(81-91)", "ES": "(17-19)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Carnal Mitts", "Required level": 50, "Dex.": 39, "Int.": 39, "EV": "(90-101)", "ES": "(19-21)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Assassin's Mitts", "Required level": 58, "Dex.": 45, "Int.": 45, "EV": "(104-123)", "ES": "(21-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Murder Mitts", "Required level": 67, "Dex.": 51, "Int.": 51, "EV": "(121-139)", "ES": "(25-28)", "Stats": "N/A", "Best" : 0},
+{"Item": "Infiltrator Mitts", "Required level": 78, "Dex.": 70, "Int.": 70, "EV": "(176-203)", "ES": "(35-41)", "Stats": "N/A", "Best": 0},
+{"Item": "Phantom Mitts", "Required level": 84, "Dex.": 80, "Int.": 80, "EV": "(205-236)", "ES": "(41-47)", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Ward (Strength/Dexterity/Intelligence)": [
+    {"Item": "Runic Gloves", "Required level": 24, "Str.": 16, "Dex.": 16, "Int.": 16, "WD": "(24-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Runic Gages", "Required level": 48, "Str.": 31, "Dex.": 31, "Int.": 31, "WD": "(62-71)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Runic Gauntlets", "Required level": 69, "Str.": 38, "Dex.": 38, "Int.": 38, "WD": "(102-117)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+]

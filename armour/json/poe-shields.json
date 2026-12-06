@@ -1,0 +1,125 @@
+[
+{
+  "Armour (Strength)": [
+    {"Item": "Splintered Tower Shield", "Required level": 1, "Str.": 11, "AR": "(9-12)", "Block": "24%", "Stats": "N/A", "Best": 0},
+    {"Item": "Corroded Tower Shield", "Required level": 5, "Str.": 20, "AR": "(36-47)", "Block": "23%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Rawhide Tower Shield", "Required level": 11, "Str.": 33, "AR": "(53-66)", "Block": "26%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Cedar Tower Shield", "Required level": 17, "Str.": 47, "AR": "(94-113)", "Block": "25%", "Stats": "+(20-30) to maximum Life", "Best": 0},
+    {"Item": "Copper Tower Shield", "Required level": 24, "Str.": 62, "AR": "(151-173)", "Block": "24%", "Stats": "+(30-40) to maximum Life", "Best": 0},
+    {"Item": "Reinforced Tower Shield", "Required level": 30, "Str.": 76, "AR": "(237-260)", "Block": "23%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Painted Tower Shield", "Required level": 35, "Str.": 87, "AR": "(188-216)", "Block": "25%", "Stats": "+(20-30) to maximum Life", "Best": 0},
+    {"Item": "Buckskin Tower Shield", "Required level": 39, "Str.": 96, "AR": "(177-209)", "Block": "26%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Mahogany Tower Shield", "Required level": 43, "Str.": 105, "AR": "(230-265)", "Block": "25%", "Stats": "+(20-30) to maximum Life", "Best": 0},
+    {"Item": "Bronze Tower Shield", "Required level": 47, "Str.": 114, "AR": "(290-324)", "Block": "24%", "Stats": "+(30-40) to maximum Life", "Best": 0},
+    {"Item": "Magmatic Tower Shield", "Required level": 50, "Str.": 121, "AR": "(144-165)", "Block": "27%", "Stats": "Scorch Enemies when you Block their Damage", "Best": 0},
+    {"Item": "Girded Tower Shield", "Required level": 51, "Str.": 123, "AR": "(397-437)", "Block": "23%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Crested Tower Shield", "Required level": 55, "Str.": 132, "AR": "(293-337)", "Block": "25%", "Stats": "+(20-30) to maximum Life", "Best": 0},
+    {"Item": "Shagreen Tower Shield", "Required level": 58, "Str.": 139, "AR": "(261-308)", "Block": "26%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Ebony Tower Shield", "Required level": 61, "Str.": 159, "AR": "(357-411)", "Block": "25%", "Stats": "+(20-30) to maximum Life", "Best": 0},
+    {"Item": "Ezomyte Tower Shield", "Required level": 64, "Str.": 159, "AR": "(412-474)", "Block": "24%", "Stats": "+(30-40) to maximum Life", "Best": 0},
+    {"Item": "Colossal Tower Shield", "Required level": 67, "Str.": 159, "AR": "(522-601)", "Block": "23%", "Stats": "+(10-20) to maximum Life", "Best": 0},
+    {"Item": "Heat-attuned Tower Shield", "Required level": 70, "Str.": 159, "AR": "(220-253)", "Block": "29%", "Stats": "Scorch Enemies when you Block their Damage", "Best": 1},
+    {"Item": "Pinnacle Tower Shield", "Required level": 70, "Str.": 159, "AR": "(467-537)", "Block": "25%", "Stats": "+(20-30) to maximum Life", "Best": 1}
+  ]
+}
+,
+{
+  "Evasion (Dexterity)": [
+    {"Item": "Goathide Buckler", "Required level": 1, "Dex.": 13, "EV": "(14-20)", "Block": "25%", "Stats": "3% increased Movement Speed", "Best" : 0},
+    {"Item": "Pine Buckler", "Required level": 8, "Dex.": 26, "EV": "(51-66)", "Block": "26%", "Stats": "3% increased Movement Speed", "Best" : 0},
+    {"Item": "Painted Buckler", "Required level": 16, "Dex.": 44, "EV": "(123-154)", "Block": "24%", "Stats": "6% increased Movement Speed", "Best" : 0},
+    {"Item": "Hammered Buckler", "Required level": 23, "Dex.": 60, "EV": "(116-139)", "Block": "27%", "Stats": "3% increased Movement Speed", "Best" : 0},
+    {"Item": "War Buckler", "Required level": 29, "Dex.": 74, "EV": "(169-194)", "Block": "26%", "Stats": "9% increased Movement Speed", "Best" : 0},
+    {"Item": "Gilded Buckler", "Required level": 34, "Dex.": 85, "EV": "(225-259)", "Block": "25%", "Stats": "6% increased Movement Speed", "Best" : 0},
+    {"Item": "Oak Buckler", "Required level": 38, "Dex.": 94, "EV": "(220-259)", "Block": "26%", "Stats": "3% increased Movement Speed", "Best" : 0},
+    {"Item": "Enameled Buckler", "Required level": 42, "Dex.": 103, "EV": "(311-349)", "Block": "24%", "Stats": "6% increased Movement Speed", "Best" : 0},
+    {"Item": "Corrugated Buckler", "Required level": 46, "Dex.": 112, "EV": "(227-272)", "Block": "27%", "Stats": "3% increased Movement Speed", "Best" : 0},
+    {"Item": "Battle Buckler", "Required level": 50, "Dex.": 121, "EV": "(287-330)", "Block": "26%", "Stats": "9% increased Movement Speed", "Best" : 0},
+    {"Item": "Polar Buckler", "Required level": 50, "Dex.": 121, "EV": "(185-212)", "Block": "22%", "Stats": "Inflict Brittle on Enemies when you Block their Damage", "Best" : 0},
+    {"Item": "Golden Buckler", "Required level": 54, "Dex.": 130, "EV": "(354-407)", "Block": "25%", "Stats": "6% increased Movement Speed", "Best" : 0},
+    {"Item": "Ironwood Buckler", "Required level": 57, "Dex.": 137, "EV": "(327-385)", "Block": "26%", "Stats": "3% increased Movement Speed", "Best" : 0},
+    {"Item": "Lacquered Buckler", "Required level": 60, "Dex.": 154, "EV": "(477-549)", "Block": "24%", "Stats": "6% increased Movement Speed", "Best" : 1},
+    {"Item": "Vaal Buckler", "Required level": 63, "Dex.": 159, "EV": "(330-379)", "Block": "27%", "Stats": "3% increased Movement Speed", "Best" : 1},
+    {"Item": "Crusader Buckler", "Required level": 66, "Dex.": 159, "EV": "(385-442)", "Block": "26%", "Stats": "9% increased Movement Speed", "Best" : 1},
+    {"Item": "Imperial Buckler", "Required level": 69, "Dex.": 159, "EV": "(440-506)", "Block": "25%", "Stats": "6% increased Movement Speed", "Best" : 1},
+    {"Item": "Cold-attuned Buckler", "Required level": 70, "Dex.": 159, "EV": "(302-348)", "Block": "22%", "Stats": "Inflict Brittle on Enemies when you Block their Damage", "Best" : 1}
+  ]
+}
+,
+{
+  "Energy Shield (Intelligence)": [
+    {"Item": "Twig Spirit Shield", "Required level": 1, "Int.": 15, "ES": "(6-8)", "Block": "22%", "Stats": "(10-15)% increased Spell Damage", "Best" : 0},
+    {"Item": "Yew Spirit Shield", "Required level": 9, "Int.": 29, "ES": "(11-14)", "Block": "24%", "Stats": "(5-10)% increased Spell Damage", "Best" : 0},
+    {"Item": "Bone Spirit Shield", "Required level": 15, "Int.": 42, "ES": "(15-19)", "Block": "22%", "Stats": "Minions deal (5-10)% increased Damage", "Best" : 0},
+    {"Item": "Tarnished Spirit Shield", "Required level": 23, "Int.": 60, "ES": "(21-25)", "Block": "24%", "Stats": "(5-10)% increased Spell Damage", "Best" : 0},
+    {"Item": "Jingling Spirit Shield", "Required level": 28, "Int.": 71, "ES": "(25-29)", "Block": "23%", "Stats": "(10-15)% increased Spell Damage", "Best" : 0},
+    {"Item": "Brass Spirit Shield", "Required level": 33, "Int.": 83, "ES": "(35-40)", "Block": "25%", "Stats": "N/A", "Best" : 0},
+    {"Item": "Walnut Spirit Shield", "Required level": 37, "Int.": 92, "ES": "(32-38)", "Block": "24%", "Stats": "(5-10)% increased Spell Damage", "Best" : 0},
+    {"Item": "Ivory Spirit Shield", "Required level": 41, "Int.": 101, "ES": "(35-40)", "Block": "22%", "Stats": "Minions deal (5-10)% increased Damage", "Best" : 0},
+    {"Item": "Ancient Spirit Shield", "Required level": 45, "Int.": 110, "ES": "(38-45)", "Block": "24%", "Stats": "(5-10)% increased Spell Damage", "Best" : 0},
+    {"Item": "Chiming Spirit Shield", "Required level": 49, "Int.": 119, "ES": "(42-48)", "Block": "23%", "Stats": "(10-15)% increased Spell Damage", "Best" : 0},
+    {"Item": "Subsuming Spirit Shield", "Required level": 50, "Int.": 121, "ES": "(38-44)", "Block": "20%", "Stats": "Sap Enemies when you Block their Damage", "Best" : 0},
+    {"Item": "Thorium Spirit Shield", "Required level": 53, "Int.": 128, "ES": "(54-62)", "Block": "25%", "Stats": "N/A", "Best" : 0},
+    {"Item": "Lacewood Spirit Shield", "Required level": 56, "Int.": 134, "ES": "(47-55)", "Block": "24%", "Stats": "(5-10)% increased Spell Damage", "Best" : 0},
+    {"Item": "Fossilised Spirit Shield", "Required level": 59, "Int.": 141, "ES": "(49-55)", "Block": "22%", "Stats": "Minions deal (5-10)% increased Damage", "Best" : 1},
+    {"Item": "Vaal Spirit Shield", "Required level": 62, "Int.": 159, "ES": "(56-64)", "Block": "24%", "Stats": "(5-10)% increased Spell Damage", "Best" : 1},
+    {"Item": "Harmonic Spirit Shield", "Required level": 65, "Int.": 159, "ES": "(58-66)", "Block": "23%", "Stats": "(10-15)% increased Spell Damage", "Best" : 1},
+    {"Item": "Titanium Spirit Shield", "Required level": 68, "Int.": 159, "ES": "(67-77)", "Block": "25%", "Stats": "N/A", "Best" : 1},
+    {"Item": "Transfer-attuned Spirit Shield", "Required level": 70, "Int.": 159, "ES": "(56-64)", "Block": "20%", "Stats": "Sap Enemies when you Block their Damage", "Best" : 1}
+  ]
+}
+,
+{
+  "Armour/Evasion (Strength/Dexterity)": [
+    {"Item": "Rotted Round Shield", "Required level": 5, "Str.": 11, "Dex.": 11, "AR": "(13-18)", "EV": "(13-18)", "Block": "24%", "Stats": "60% increased Block Recovery", "Best" : 0},
+    {"Item": "Fir Round Shield", "Required level": 12, "Str.": 19, "Dex.": 19, "AR": "(29-37)", "EV": "(29-37)", "Block": "24%", "Stats": "180% increased Block Recovery", "Best" : 0},
+    {"Item": "Studded Round Shield", "Required level": 20, "Str.": 29, "Dex.": 29, "AR": "(46-58)", "EV": "(46-58)", "Block": "27%", "Stats": "60% increased Block Recovery", "Best" : 0},
+    {"Item": "Scarlet Round Shield", "Required level": 27, "Str.": 37, "Dex.": 37, "AR": "(87-100)", "EV": "(87-100)", "Block": "26%", "Stats": "N/A", "Best" : 0},
+    {"Item": "Splendid Round Shield", "Required level": 33, "Str.": 44, "Dex.": 44, "AR": "(75-86)", "EV": "(75-86)", "Block": "25%", "Stats": "120% increased Block Recovery", "Best" : 0},
+    {"Item": "Maple Round Shield", "Required level": 39, "Str.": 52, "Dex.": 52, "AR": "(88-99)", "EV": "(88-99)", "Block": "24%", "Stats": "180% increased Block Recovery", "Best" : 0},
+    {"Item": "Spiked Round Shield", "Required level": 45, "Str.": 59, "Dex.": 59, "AR": "(102-120)", "EV": "(102-120)", "Block": "27%", "Stats": "60% increased Block Recovery", "Best" : 0},
+    {"Item": "Crimson Round Shield", "Required level": 49, "Str.": 64, "Dex.": 64, "AR": "(155-178)", "EV": "(155-178)", "Block": "26%", "Stats": "N/A", "Best" : 0},
+    {"Item": "Baroque Round Shield", "Required level": 54, "Str.": 70, "Dex.": 70, "AR": "(122-140)", "EV": "(122-140)", "Block": "25%", "Stats": "120% increased Block Recovery", "Best" : 0},
+    {"Item": "Teak Round Shield", "Required level": 58, "Str.": 74, "Dex.": 74, "AR": "(131-146)", "EV": "(131-146)", "Block": "24%", "Stats": "180% increased Block Recovery", "Best" : 1},
+    {"Item": "Spiny Round Shield", "Required level": 62, "Str.": 85, "Dex.": 85, "AR": "(154-177)", "EV": "(154-177)", "Block": "27%", "Stats": "60% increased Block Recovery", "Best" : 1},
+    {"Item": "Cardinal Round Shield", "Required level": 66, "Str.": 85, "Dex.": 85, "AR": "(209-240)", "EV": "(209-240)", "Block": "26%", "Stats": "N/A", "Best" : 1},
+    {"Item": "Elegant Round Shield", "Required level": 70, "Str.": 85, "Dex.": 85, "AR": "(148-170)", "EV": "(148-170)", "Block": "25%", "Stats": "120% increased Block Recovery", "Best" : 1}
+  ]
+}
+,
+{
+  "Armour/Energy Shield (Strength/Intelligence)": [
+    {"Item": "Plank Kite Shield", "Required level": 7, "Str.": 13, "Int.": 13, "AR": "(18-25)", "ES": "(5-7)", "Block": "22%", "Stats": "+4% to all Elemental Resistances", "Best" : 0},
+    {"Item": "Linden Kite Shield", "Required level": 13, "Str.": 20, "Int.": 20, "AR": "(43-56)", "ES": "(11-14)", "Block": "24%", "Stats": "+4% to all Elemental Resistances", "Best" : 0},
+    {"Item": "Reinforced Kite Shield", "Required level": 20, "Str.": 29, "Int.": 29, "AR": "(65-81)", "ES": "(15-18)", "Block": "26%", "Stats": "N/A", "Best" : 0},
+    {"Item": "Layered Kite Shield", "Required level": 27, "Str.": 37, "Int.": 37, "AR": "(62-73)", "ES": "(13-16)", "Block": "24%", "Stats": "+8% to all Elemental Resistances", "Best" : 0},
+    {"Item": "Ceremonial Kite Shield", "Required level": 34, "Str.": 46, "Int.": 46, "AR": "(77-89)", "ES": "(16-19)", "Block": "22%", "Stats": "+12% to all Elemental Resistances", "Best" : 0},
+    {"Item": "Etched Kite Shield", "Required level": 40, "Str.": 53, "Int.": 53, "AR": "(127-142)", "ES": "(27-30)", "Block": "24%", "Stats": "+4% to all Elemental Resistances", "Best" : 0},
+    {"Item": "Steel Kite Shield", "Required level": 46, "Str.": 60, "Int.": 60, "AR": "(146-167)", "ES": "(30-35)", "Block": "26%", "Stats": "N/A", "Best" : 1},
+    {"Item": "Laminated Kite Shield", "Required level": 50, "Str.": 65, "Int.": 65, "AR": "(113-133)", "ES": "(23-27)", "Block": "24%", "Stats": "+8% to all Elemental Resistances", "Best" : 0},
+    {"Item": "Angelic Kite Shield", "Required level": 55, "Str.": 71, "Int.": 71, "AR": "(124-142)", "ES": "(25-29)", "Block": "22%", "Stats": "+12% to all Elemental Resistances", "Best" : 1},
+    {"Item": "Branded Kite Shield", "Required level": 59, "Str.": 76, "Int.": 76, "AR": "(186-208)", "ES": "(38-43)", "Block": "24%", "Stats": "+4% to all Elemental Resistances", "Best" : 1},
+    {"Item": "Champion Kite Shield", "Required level": 62, "Str.": 85, "Int.": 85, "AR": "(215-247)", "ES": "(44-50)", "Block": "26%", "Stats": "N/A", "Best" : 1},
+    {"Item": "Mosaic Kite Shield", "Required level": 65, "Str.": 85, "Int.": 85, "AR": "(147-169)", "ES": "(30-34)", "Block": "24%", "Stats": "+8% to all Elemental Resistances", "Best" : 1},
+    {"Item": "Archon Kite Shield", "Required level": 68, "Str.": 85, "Int.": 85, "AR": "(156-179)", "ES": "(32-37)", "Block": "22%", "Stats": "+12% to all Elemental Resistances", "Best" : 1}
+  ]
+}
+,
+{
+  "Energy Shield/Evasion (Dexterity/Intelligence)": [
+    {"Item": "Spiked Bundle", "Required level": 5, "Dex.": 11, "Int.": 11, "EV": "(13-18)", "ES": "(4-6)", "Block": "24%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Driftwood Spiked Shield", "Required level": 12, "Dex.": 19, "Int.": 19, "EV": "(46-60)", "ES": "(11-15)", "Block": "24%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Alloyed Spiked Shield", "Required level": 20, "Dex.": 29, "Int.": 29, "EV": "(56-70)", "ES": "(13-16)", "Block": "25%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Burnished Spiked Shield", "Required level": 27, "Dex.": 37, "Int.": 37, "EV": "(62-73)", "ES": "(13-16)", "Block": "26%", "Stats": "+5% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Ornate Spiked Shield", "Required level": 33, "Dex.": 44, "Int.": 44, "EV": "(120-135)", "ES": "(26-29)", "Block": "24%", "Stats": "+5% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Redwood Spiked Shield", "Required level": 39, "Dex.": 52, "Int.": 52, "EV": "(142-163)", "ES": "(30-34)", "Block": "24%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Compound Spiked Shield", "Required level": 45, "Dex.": 59, "Int.": 59, "EV": "(122-144)", "ES": "(25-30)", "Block": "25%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Polished Spiked Shield", "Required level": 49, "Dex.": 64, "Int.": 64, "EV": "(111-131)", "ES": "(23-27)", "Block": "26%", "Stats": "+5% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Sovereign Spiked Shield", "Required level": 54, "Dex.": 70, "Int.": 70, "EV": "(195-218)", "ES": "(40-45)", "Block": "24%", "Stats": "+5% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Alder Spiked Shield", "Required level": 58, "Dex.": 74, "Int.": 74, "EV": "(209-240)", "ES": "(43-49)", "Block": "24%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Ezomyte Spiked Shield", "Required level": 62, "Dex.": 85, "Int.": 85, "EV": "(181-209)", "ES": "(37-43)", "Block": "25%", "Stats": "+3% chance to Suppress Spell Damage", "Best" : 0},
+    {"Item": "Mirrored Spiked Shield", "Required level": 66, "Dex.": 85, "Int.": 85, "EV": "(151-174)", "ES": "(31-35)", "Block": "26%", "Stats": "+5% chance to Suppress Spell Damage", "Best" : 1},
+    {"Item": "Supreme Spiked Shield", "Required level": 70, "Dex.": 85, "Int.": 85, "EV": "(242-278)", "ES": "(49-57)", "Block": "24%", "Stats": "+5% chance to Suppress Spell Damage", "Best" : 1}
+  ]
+}
+]

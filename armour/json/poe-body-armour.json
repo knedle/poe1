@@ -1,0 +1,153 @@
+[
+{
+  "Armour (Strength)": [
+    {"Item": "Plate Vest", "Required level": 1, "Str.": 12, "AR": "(19-27)", "Stats": "N/A", "Best": 0},
+    {"Item": "Chestplate", "Required level": 6, "Str.": 25, "AR": "(68-89)", "Stats": "N/A", "Best": 0},
+    {"Item": "Copper Plate", "Required level": 17, "Str.": 53, "AR": "(176-221)", "Stats": "N/A", "Best": 0},
+    {"Item": "War Plate", "Required level": 21, "Str.": 63, "AR": "(216-248)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Plate", "Required level": 28, "Str.": 81, "AR": "(284-319)", "Stats": "N/A", "Best": 0},
+    {"Item": "Arena Plate", "Required level": 32, "Str.": 91, "AR": "(324-389)", "Stats": "N/A", "Best": 0},
+    {"Item": "Lordly Plate", "Required level": 35, "Str.": 99, "AR": "(353-417)", "Stats": "N/A", "Best": 0},
+    {"Item": "Bronze Plate", "Required level": 37, "Str.": 104, "AR": "(373-429)", "Stats": "N/A", "Best": 0},
+    {"Item": "Battle Plate", "Required level": 41, "Str.": 114, "AR": "(412-474)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sun Plate", "Required level": 45, "Str.": 124, "AR": "(451-506)", "Stats": "N/A", "Best": 0},
+    {"Item": "Colosseum Plate", "Required level": 49, "Str.": 134, "AR": "(491-589)", "Stats": "N/A", "Best": 0},
+    {"Item": "Majestic Plate", "Required level": 53, "Str.": 145, "AR": "(530-625)", "Stats": "N/A", "Best": 0},
+    {"Item": "Golden Plate", "Required level": 56, "Str.": 152, "AR": "(559-643)", "Stats": "N/A", "Best": 0},
+    {"Item": "Crusader Plate", "Required level": 59, "Str.": 160, "AR": "(601-691)", "Stats": "N/A", "Best": 0},
+    {"Item": "Astral Plate", "Required level": 62, "Str.": 180, "AR": "(711-782)", "Stats": "+(8-12)% to all Elemental Resistances", "Best": 1},
+    {"Item": "Gladiator Plate", "Required level": 65, "Str.": 177, "AR": "(738-848)", "Stats": "N/A", "Best": 0},
+    {"Item": "Glorious Plate", "Required level": 68, "Str.": 191, "AR": "(776-892)", "Stats": "N/A", "Best": 0},
+    {"Item": "Titan Plate", "Required level": 73, "Str.": 222, "AR": "(877-1009)", "Stats": "N/A", "Best": 0},
+    {"Item": "Legion Plate", "Required level": 78, "Str.": 254, "AR": "(1018-1171)", "Stats": "N/A", "Best": 0},
+    {"Item": "Royal Plate", "Required level": 84, "Str.": 293, "AR": "(1183-1360)", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Evasion (Dexterity)": [
+    {"Item": "Shabby Jerkin", "Required level": 1, "Dex.": 14, "EV": "(29-41)", "Stats": "N/A", "Best": 0},
+    {"Item": "Strapped Leather", "Required level": 9, "Dex.": 32, "EV": "(98-127)", "Stats": "N/A", "Best": 0},
+    {"Item": "Buckskin Tunic", "Required level": 17, "Dex.": 53, "EV": "(176-221)", "Stats": "N/A", "Best": 0},
+    {"Item": "Wild Leather", "Required level": 25, "Dex.": 73, "EV": "(255-306)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Leather", "Required level": 28, "Dex.": 81, "EV": "(284-327)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sun Leather", "Required level": 32, "Dex.": 91, "EV": "(324-382)", "Stats": "N/A", "Best": 0},
+    {"Item": "Thief's Garb", "Required level": 35, "Dex.": 99, "EV": "(353-396)", "Stats": "N/A", "Best": 0},
+    {"Item": "Eelskin Tunic", "Required level": 37, "Dex.": 104, "EV": "(373-429)", "Stats": "N/A", "Best": 0},
+    {"Item": "Frontier Leather", "Required level": 41, "Dex.": 114, "EV": "(412-495)", "Stats": "N/A", "Best": 0},
+    {"Item": "Glorious Leather", "Required level": 45, "Dex.": 124, "EV": "(451-519)", "Stats": "N/A", "Best": 0},
+    {"Item": "Coronal Leather", "Required level": 49, "Dex.": 134, "EV": "(491-579)", "Stats": "N/A", "Best": 0},
+    {"Item": "Cutthroat's Garb", "Required level": 53, "Dex.": 145, "EV": "(530-594)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sharkskin Tunic", "Required level": 56, "Dex.": 152, "EV": "(559-643)", "Stats": "N/A", "Best": 0},
+    {"Item": "Destiny Leather", "Required level": 59, "Dex.": 160, "EV": "(601-721)", "Stats": "N/A", "Best": 0},
+    {"Item": "Exquisite Leather", "Required level": 62, "Dex.": 170, "EV": "(704-810)", "Stats": "N/A", "Best": 0},
+    {"Item": "Zodiac Leather", "Required level": 65, "Dex.": 197, "EV": "(854-982)", "Stats": "N/A", "Best": 0},
+    {"Item": "Assassin's Garb", "Required level": 68, "Dex.": 183, "EV": "(737-811)", "Stats": "3% increased Movement Speed", "Best": 1},
+    {"Item": "Supreme Leather", "Required level": 73, "Dex.": 222, "EV": "(894-1028)", "Stats": "N/A", "Best": 0},
+    {"Item": "Astral Leather", "Required level": 78, "Dex.": 254, "EV": "(1037-1193)", "Stats": "N/A", "Best": 0},
+    {"Item": "Syndicate's Garb", "Required level": 84, "Dex.": 293, "EV": "(1205-1386)", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Energy Shield (Intelligence)": [
+    {"Item": "Simple Robe", "Required level": 1, "Int.": 17, "ES": "(14-20)", "Stats": "N/A", "Best": 0},
+    {"Item": "Silken Vest", "Required level": 11, "Int.": 37, "ES": "(30-38)", "Stats": "N/A", "Best": 0},
+    {"Item": "Scholar's Robe", "Required level": 18, "Int.": 55, "ES": "(43-53)", "Stats": "N/A", "Best": 0},
+    {"Item": "Silken Garb", "Required level": 25, "Int.": 73, "ES": "(56-64)", "Stats": "N/A", "Best": 0},
+    {"Item": "Mage's Vestment", "Required level": 28, "Int.": 81, "ES": "(62-69)", "Stats": "N/A", "Best": 0},
+    {"Item": "Silk Robe", "Required level": 32, "Int.": 91, "ES": "(69-80)", "Stats": "N/A", "Best": 0},
+    {"Item": "Cabalist Regalia", "Required level": 35, "Int.": 99, "ES": "(75-88)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sage's Robe", "Required level": 37, "Int.": 104, "ES": "(79-90)", "Stats": "N/A", "Best": 0},
+    {"Item": "Silken Wrap", "Required level": 41, "Int.": 114, "ES": "(86-104)", "Stats": "N/A", "Best": 0},
+    {"Item": "Conjurer's Vestment", "Required level": 45, "Int.": 124, "ES": "(94-105)", "Stats": "N/A", "Best": 0},
+    {"Item": "Spidersilk Robe", "Required level": 49, "Int.": 134, "ES": "(101-117)", "Stats": "N/A", "Best": 0},
+    {"Item": "Destroyer Regalia", "Required level": 53, "Int.": 145, "ES": "(109-129)", "Stats": "N/A", "Best": 0},
+    {"Item": "Savant's Robe", "Required level": 56, "Int.": 152, "ES": "(115-132)", "Stats": "N/A", "Best": 0},
+    {"Item": "Necromancer Silks", "Required level": 59, "Int.": 160, "ES": "(123-147)", "Stats": "N/A", "Best": 0},
+    {"Item": "Occultist's Vestment", "Required level": 62, "Int.": 180, "ES": "(137-151)", "Stats": "(3-10)% increased Spell Damage", "Best": 1},
+    {"Item": "Widowsilk Robe", "Required level": 65, "Int.": 187, "ES": "(157-181)", "Stats": "N/A", "Best": 0},
+    {"Item": "Vaal Regalia", "Required level": 68, "Int.": 194, "ES": "(171-197)", "Stats": "N/A", "Best": 0},
+    {"Item": "Arcane Vestment", "Required level": 73, "Int.": 222, "ES": "(196-225)", "Stats": "N/A", "Best": 0},
+    {"Item": "Nightweave Robe", "Required level": 78, "Int.": 254, "ES": "(227-260)", "Stats": "N/A", "Best": 0},
+    {"Item": "Twilight Regalia", "Required level": 84, "Int.": 293, "ES": "(262-302)", "Stats": "N/A", "Best": 1}
+  ]
+}
+,
+{
+  "Armour/Evasion (Strength/Dexterity)": [
+    {"Item": "Scale Vest", "Required level": 1, "Str.": 10, "Dex.": 10, "AR": "(27-38)", "EV": "(27-38)", "Stats": "N/A", "Best": 0},
+    {"Item": "Light Brigandine", "Required level": 8, "Str.": 16, "Dex.": 16, "AR": "(48-63)", "EV": "(48-63)", "Stats": "N/A", "Best": 0},
+    {"Item": "Scale Doublet", "Required level": 17, "Str.": 28, "Dex.": 28, "AR": "(97-121)", "EV": "(97-121)", "Stats": "N/A", "Best": 0},
+    {"Item": "Infantry Brigandine", "Required level": 21, "Str.": 34, "Dex.": 34, "AR": "(119-142)", "EV": "(119-142)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Scale Armour", "Required level": 28, "Str.": 43, "Dex.": 43, "AR": "(156-180)", "EV": "(156-180)", "Stats": "N/A", "Best": 0},
+    {"Item": "Soldier's Brigandine", "Required level": 32, "Str.": 48, "Dex.": 48, "AR": "(178-210)", "EV": "(178-210)", "Stats": "N/A", "Best": 0},
+    {"Item": "Field Lamellar", "Required level": 35, "Str.": 53, "Dex.": 53, "AR": "(194-223)", "EV": "(194-223)", "Stats": "N/A", "Best": 0},
+    {"Item": "Wyrmscale Doublet", "Required level": 38, "Str.": 57, "Dex.": 57, "AR": "(210-236)", "EV": "(210-236)", "Stats": "N/A", "Best": 0},
+    {"Item": "Hussar Brigandine", "Required level": 42, "Str.": 62, "Dex.": 62, "AR": "(232-278)", "EV": "(232-278)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Wyrmscale", "Required level": 46, "Str.": 68, "Dex.": 68, "AR": "(254-292)", "EV": "(254-292)", "Stats": "N/A", "Best": 0},
+    {"Item": "Commander's Brigandine", "Required level": 50, "Str.": 73, "Dex.": 73, "AR": "(275-325)", "EV": "(275-325)", "Stats": "N/A", "Best": 0},
+    {"Item": "Dragonscale Doublet", "Required level": 57, "Str.": 83, "Dex.": 83, "AR": "(313-351)", "EV": "(313-351)", "Stats": "N/A", "Best": 0},
+    {"Item": "Desert Brigandine", "Required level": 60, "Str.": 96, "Dex.": 96, "AR": "(376-451)", "EV": "(376-451)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Dragonscale", "Required level": 63, "Str.": 115, "Dex.": 94, "AR": "(470-541)", "EV": "(373-429)", "Stats": "N/A", "Best": 0},
+    {"Item": "General's Brigandine", "Required level": 66, "Str.": 103, "Dex.": 103, "AR": "(415-465)", "EV": "(415-465)", "Stats": "N/A", "Best": 0},
+    {"Item": "Triumphant Lamellar", "Required level": 69, "Str.": 95, "Dex.": 116, "AR": "(380-437)", "EV": "(477-549)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Wyvernscale", "Required level": 73, "Str.": 133, "Dex.": 133, "AR": "(545-627)", "EV": "(545-627)", "Stats": "N/A", "Best": 0},
+    {"Item": "Marshall's Brigandine", "Required level": 78, "Str.": 151, "Dex.": 151, "AR": "(627-721)", "EV": "(627-721)", "Stats": "N/A", "Best": 0},
+    {"Item": "Conquest Lamellar", "Required level": 84, "Str.": 173, "Dex.": 173, "AR": "(723-831)", "EV": "(723-831)", "Stats": "N/A", "Best": 1}
+  ]
+}
+,
+{
+  "Armour/Energy Shield (Strength/Intelligence)": [
+    {"Item": "Chainmail Vest", "Required level": 1, "Str.": 10, "Int.": 10, "AR": "(27-38)", "ES": "(9-13)", "Stats": "N/A", "Best": 0},
+    {"Item": "Chainmail Tunic", "Required level": 8, "Str.": 16, "Int.": 16, "AR": "(48-63)", "ES": "(13-17)", "Stats": "N/A", "Best": 0},
+    {"Item": "Ringmail Coat", "Required level": 17, "Str.": 28, "Int.": 28, "AR": "(97-121)", "ES": "(22-28)", "Stats": "N/A", "Best": 0},
+    {"Item": "Chainmail Doublet", "Required level": 21, "Str.": 34, "Int.": 34, "AR": "(119-140)", "ES": "(27-31)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Ringmail", "Required level": 28, "Str.": 43, "Int.": 43, "AR": "(156-180)", "ES": "(34-39)", "Stats": "N/A", "Best": 0},
+    {"Item": "Full Chainmail", "Required level": 32, "Str.": 48, "Int.": 48, "AR": "(178-199)", "ES": "(38-43)", "Stats": "N/A", "Best": 0},
+    {"Item": "Holy Chainmail", "Required level": 35, "Str.": 53, "Int.": 53, "AR": "(194-233)", "ES": "(41-49)", "Stats": "N/A", "Best": 0},
+    {"Item": "Latticed Ringmail", "Required level": 39, "Str.": 59, "Int.": 59, "AR": "(216-248)", "ES": "(45-52)", "Stats": "N/A", "Best": 0},
+    {"Item": "Crusader Chainmail", "Required level": 43, "Str.": 64, "Int.": 64, "AR": "(237-266)", "ES": "(50-55)", "Stats": "N/A", "Best": 0},
+    {"Item": "Ornate Ringmail", "Required level": 47, "Str.": 69, "Int.": 69, "AR": "(259-298)", "ES": "(54-62)", "Stats": "N/A", "Best": 0},
+    {"Item": "Chain Hauberk", "Required level": 51, "Str.": 75, "Int.": 75, "AR": "(281-314)", "ES": "(58-65)", "Stats": "N/A", "Best": 0},
+    {"Item": "Devout Chainmail", "Required level": 55, "Str.": 80, "Int.": 80, "AR": "(302-363)", "ES": "(62-74)", "Stats": "N/A", "Best": 0},
+    {"Item": "Loricated Ringmail", "Required level": 58, "Str.": 84, "Int.": 84, "AR": "(325-374)", "ES": "(66-76)", "Stats": "N/A", "Best": 0},
+    {"Item": "Conquest Chainmail", "Required level": 61, "Str.": 96, "Int.": 96, "AR": "(387-445)", "ES": "(79-91)", "Stats": "N/A", "Best": 0},
+    {"Item": "Elegant Ringmail", "Required level": 64, "Str.": 90, "Int.": 105, "AR": "(377-433)", "ES": "(92-105)", "Stats": "N/A", "Best": 0},
+    {"Item": "Saint's Hauberk", "Required level": 67, "Str.": 109, "Int.": 94, "AR": "(443-496)", "ES": "(76-85)", "Stats": "N/A", "Best": 0},
+    {"Item": "Saintly Chainmail", "Required level": 70, "Str.": 99, "Int.": 115, "AR": "(401-461)", "ES": "(96-110)", "Stats": "N/A", "Best": 0},
+    {"Item": "Grand Ringmail", "Required level": 73, "Str.": 133, "Int.": 133, "AR": "(545-627)", "ES": "(110-127)", "Stats": "N/A", "Best": 0},
+    {"Item": "Paladin's Hauberk", "Required level": 78, "Str.": 151, "Int.": 151, "AR": "(627-721)", "ES": "(126-145)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sacred Chainmail", "Required level": 84, "Str.": 173, "Int.": 173, "AR": "(723-831)", "ES": "(145-167)", "Stats": "N/A", "Best": 1}
+
+  ]
+}
+,
+{
+  "Energy Shield/Evasion (Dexterity/Intelligence)": [
+    {"Item": "Padded Vest", "Required level": 1, "Dex.": 10, "Int.": 10, "EV": "(27-38)", "ES": "(9-13)", "Stats": "N/A", "Best": 0},
+    {"Item": "Oiled Vest", "Required level": 9, "Dex.": 17, "Int.": 17, "EV": "(54-70)", "ES": "(14-18)", "Stats": "N/A", "Best": 0},
+    {"Item": "Padded Jacket", "Required level": 18, "Dex.": 30, "Int.": 30, "EV": "(102-128)", "ES": "(24-29)", "Stats": "N/A", "Best": 0},
+    {"Item": "Oiled Coat", "Required level": 22, "Dex.": 35, "Int.": 35, "EV": "(124-146)", "ES": "(28-33)", "Stats": "N/A", "Best": 0},
+    {"Item": "Scarlet Raiment", "Required level": 28, "Dex.": 43, "Int.": 43, "EV": "(156-180)", "ES": "(34-39)", "Stats": "N/A", "Best": 0},
+    {"Item": "Waxed Garb", "Required level": 32, "Dex.": 48, "Int.": 48, "EV": "(178-205)", "ES": "(38-44)", "Stats": "N/A", "Best": 0},
+    {"Item": "Bone Armour", "Required level": 35, "Dex.": 53, "Int.": 53, "EV": "(194-233)", "ES": "(41-49)", "Stats": "N/A", "Best": 0},
+    {"Item": "Quilted Jacket", "Required level": 40, "Dex.": 60, "Int.": 60, "EV": "(221-248)", "ES": "(46-52)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sleek Coat", "Required level": 44, "Dex.": 65, "Int.": 65, "EV": "(243-287)", "ES": "(51-60)", "Stats": "N/A", "Best": 0},
+    {"Item": "Crimson Raiment", "Required level": 48, "Dex.": 71, "Int.": 71, "EV": "(264-304)", "ES": "(55-63)", "Stats": "N/A", "Best": 0},
+    {"Item": "Lacquered Garb", "Required level": 52, "Dex.": 76, "Int.": 76, "EV": "(286-329)", "ES": "(59-68)", "Stats": "N/A", "Best": 0},
+    {"Item": "Crypt Armour", "Required level": 56, "Dex.": 82, "Int.": 82, "EV": "(308-369)", "ES": "(63-76)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sentinel Jacket", "Required level": 59, "Dex.": 86, "Int.": 86, "EV": "(330-370)", "ES": "(67-76)", "Stats": "N/A", "Best": 0},
+    {"Item": "Varnished Coat", "Required level": 62, "Dex.": 96, "Int.": 96, "EV": "(387-434)", "ES": "(79-89)", "Stats": "N/A", "Best": 0},
+    {"Item": "Blood Raiment", "Required level": 65, "Dex.": 107, "Int.": 90, "EV": "(436-501)", "ES": "(73-84)", "Stats": "N/A", "Best": 0},
+    {"Item": "Sadist Garb", "Required level": 68, "Dex.": 103, "Int.": 109, "EV": "(427-491)", "ES": "(93-107)", "Stats": "N/A", "Best": 0},
+    {"Item": "Carnal Armour", "Required level": 71, "Dex.": 88, "Int.": 122, "EV": "(353-388)", "ES": "(103-113)", "Stats": "+(20-25) to maximum Mana", "Best": 1},
+    {"Item": "Sanguine Raiment", "Required level": 73, "Dex.": 133, "Int.": 133, "EV": "(545-627)", "ES": "(110-127)", "Stats": "N/A", "Best": 0},
+    {"Item": "Torturer Garb", "Required level": 78, "Dex.": 151, "Int.": 151, "EV": "(627-721)", "ES": "(126-145)", "Stats": "N/A", "Best": 0},
+    {"Item": "Necrotic Armour", "Required level": 84, "Dex.": 173, "Int.": 173, "EV": "(723-831)", "ES": "(145-167)", "Stats": "N/A", "Best": 1}
+  ]
+}
+]

@@ -1,0 +1,116 @@
+[
+{
+  "Armour (Strength)": [
+    {"Item": "Iron Greaves", "Required level": 1, "Str.": 8, "AR": "(6-9)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Steel Greaves", "Required level": 9, "Str.": 21, "AR": "(32-42)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Basemetal Treads", "Required level": 20, "Str.": 39, "AR": "(68-78)", "Stats": "+(4-5)% Chance to Block Attack Damage\nYou take 20% of Damage from Blocked Hits", "Best" : 0},
+    {"Item": "Plated Greaves", "Required level": 23, "Str.": 44, "AR": "(77-96)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Reinforced Greaves", "Required level": 33, "Str.": 61, "AR": "(109-120)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Antique Greaves", "Required level": 37, "Str.": 67, "AR": "(122-144)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ancient Greaves", "Required level": 46, "Str.": 82, "AR": "(151-174)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Darksteel Treads", "Required level": 50, "Str.": 89, "AR": "(164-189)", "Stats": "+(4-5)% Chance to Block Attack Damage\nYou take 20% of Damage from Blocked Hits", "Best" : 0},
+    {"Item": "Goliath Greaves", "Required level": 54, "Str.": 95, "AR": "(177-209)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Vaal Greaves", "Required level": 62, "Str.": 117, "AR": "(220-253)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Titan Greaves", "Required level": 68, "Str.": 120, "AR": "(241-278)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Precursor Greaves", "Required level": 78, "Str.": 253, "AR": "(307-353)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Brimstone Treads", "Required level": 80, "Str.": 124, "AR": "(236-271)", "Stats": "+(4-5)% Chance to Block Attack Damage\nYou take 20% of Damage from Blocked Hits", "Best" : 1},
+    {"Item": "Leviathan Greaves", "Required level": 84, "Str.": 177, "AR": "(359-413)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Evasion (Dexterity)": [
+    {"Item": "Rawhide Boots", "Required level": 1, "Dex.": 11, "EV": "(13-18)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Goathide Boots", "Required level": 12, "Dex.": 26, "EV": "(42-54)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Cloudwhisper Boots", "Required level": 20, "Dex.": 39, "EV": "(68-78)", "Stats": "25% less Accuracy Rating\n1 to (5-6) Added Attack Lightning Damage per 200 Accuracy Rating", "Best" : 0},
+    {"Item": "Deerskin Boots", "Required level": 22, "Dex.": 42, "EV": "(74-92)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Nubuck Boots", "Required level": 34, "Dex.": 62, "EV": "(113-126)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Eelskin Boots", "Required level": 39, "Dex.": 70, "EV": "(129-148)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sharkskin Boots", "Required level": 44, "Dex.": 79, "EV": "(145-171)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Windbreak Boots", "Required level": 50, "Dex.": 89, "EV": "(164-189)", "Stats": "25% less Accuracy Rating\n1 to (5-6) Added Attack Lightning Damage per 200 Accuracy Rating", "Best" : 0},
+    {"Item": "Shagreen Boots", "Required level": 55, "Dex.": 97, "EV": "(180-216)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Stealth Boots", "Required level": 62, "Dex.": 117, "EV": "(220-253)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Slink Boots", "Required level": 69, "Dex.": 120, "EV": "(246-283)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Harpyskin Boots", "Required level": 78, "Dex.": 153, "EV": "(307-353)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Stormrider Boots", "Required level": 80, "Dex.": 124, "EV": "(236-271)", "Stats": "25% less Accuracy Rating\n1 to (5-6) Added Attack Lightning Damage per 200 Accuracy Rating", "Best" : 1},
+    {"Item": "Velour Boots", "Required level": 84, "Dex.": 177, "EV": "(359-413)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Energy Shield (Intelligence)": [
+    {"Item": "Wool Shoes", "Required level": 1, "Int.": 11, "ES": "(5-7)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Velvet Slippers", "Required level": 9, "Int.": 21, "ES": "(8-11)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Duskwalk Slippers", "Required level": 20, "Int.": 39, "ES": "(15-18)", "Stats": "(30-40)% increased Cooldown Recovery Rate of Movement Skills\n10% reduced Movement Speed", "Best" : 0},
+    {"Item": "Silk Slippers", "Required level": 22, "Int.": 42, "ES": "(17-21)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Scholar Boots", "Required level": 32, "Int.": 59, "ES": "(23-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Satin Slippers", "Required level": 38, "Int.": 69, "ES": "(26-30)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Samite Slippers", "Required level": 44, "Int.": 79, "ES": "(30-35)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Nightwind Slippers", "Required level": 50, "Int.": 89, "ES": "(34-39)", "Stats": "(30-40)% increased Cooldown Recovery Rate of Movement Skills\n10% reduced Movement Speed", "Best" : 0},
+    {"Item": "Conjurer Boots", "Required level": 53, "Int.": 94, "ES": "(36-42)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Arcanist Slippers", "Required level": 61, "Int.": 119, "ES": "(47-55)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sorcerer Boots", "Required level": 67, "Int.": 123, "ES": "(51-59)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Sage Slippers", "Required level": 78, "Int.": 153, "ES": "(62-71)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Dreamquest Slippers", "Required level": 80, "Int.": 124, "ES": "(50-57)", "Stats": "(30-40)% increased Cooldown Recovery Rate of Movement Skills\n10% reduced Movement Speed", "Best" : 1},
+    {"Item": "Warlock Boots", "Required level": 84, "Int.": 177, "ES": "(72-83)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Armour/Evasion (Strength/Dexterity)": [
+    {"Item": "Leatherscale Boots", "Required level": 6, "Str.": 9, "Dex.": 9, "AR": "(12-17)", "EV": "(12-17)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ironscale Boots", "Required level": 18, "Str.": 19, "Dex.": 19, "AR": "(34-44)", "EV": "(34-44)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Bronzescale Boots", "Required level": 30, "Str.": 30, "Dex.": 30, "AR": "(55-63)", "EV": "(55-63)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Steelscale Boots", "Required level": 36, "Str.": 35, "Dex.": 35, "AR": "(65-75)", "EV": "(65-75)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Serpentscale Boots", "Required level": 42, "Str.": 40, "Dex.": 40, "AR": "(76-90)", "EV": "(76-90)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Wyrmscale Boots", "Required level": 51, "Str.": 48, "Dex.": 48, "AR": "(92-103)", "EV": "(92-103)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Hydrascale Boots", "Required level": 59, "Str.": 56, "Dex.": 56, "AR": "(106-122)", "EV": "(106-122)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Dragonscale Boots", "Required level": 65, "Str.": 62, "Dex.": 62, "AR": "(121-139)", "EV": "(121-139)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Two-Toned Boots", "Required level": 70, "Str.": 62, "Dex.": 62, "AR": "(126-145)", "EV": "(126-145)", "Stats": "+(8-12)% to Fire and Cold Resistances", "Best" : 1},
+    {"Item": "Chimerascale Boots", "Required level": 78, "Str.": 85, "Dex.": 85, "AR": "(176-203)", "EV": "(176-203)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Wyvernscale Boots", "Required level": 84, "Str.": 85, "Dex.": 85, "AR": "(205-236)", "EV": "((205-236)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Armour/Energy Shield (Strength/Intelligence)": [
+    {"Item": "Chain Boots", "Required level": 5, "Str.": 8, "Int.": 8, "AR": "(11-15)", "ES": "(3-5)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ringmail Boots", "Required level": 13, "Str.": 15, "Int.": 15, "AR": "(25-32)", "ES": "(6-8)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Mesh Boots", "Required level": 28, "Str.": 28, "Int.": 28, "AR": "(51-64)", "ES": "(11-14)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Riveted Boots", "Required level": 36, "Str.": 35, "Int.": 35, "AR": "(65-71)", "ES": "(14-15)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Zealot Boots", "Required level": 40, "Str.": 39, "Int.": 39, "AR": "(73-87)", "ES": "(15-18)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Soldier Boots", "Required level": 49, "Str.": 47, "Int.": 47, "AR": "(88-99)", "ES": "(18-20)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Legion Boots", "Required level": 58, "Str.": 54, "Int.": 54, "AR": "(104-120)", "ES": "(21-25)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Crusader Boots", "Required level": 64, "Str.": 62, "Int.": 62, "AR": "(121-139)", "ES": "(25-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Two-Toned Boots", "Required level": 70, "Str.": 62, "Int.": 62, "AR": "(126-145)", "ES": "(26-30)", "Stats": "+(8-12)% to Fire and Lightning Resistances", "Best" : 1},
+    {"Item": "Martyr Boots", "Required level": 78, "Str.": 85, "Int.": 85, "AR": "(176-203)", "ES": "(35-41)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Paladin Boots", "Required level": 84, "Str.": 98, "Int.": 98, "AR": "(205-236)", "ES": "(41-47)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+,
+{
+  "Energy Shield/Evasion (Dexterity/Intelligence)": [
+    {"Item": "Wrapped Boots", "Required level": 6, "Dex.": 9, "Int.": 9, "EV": "(12-17)", "ES": "(4-5)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Strapped Boots", "Required level": 16, "Dex.": 18, "Int.": 18, "EV": "(30-39)", "ES": "(7-9)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Clasped Boots", "Required level": 27, "Dex.": 27, "Int.": 27, "EV": "(50-57)", "ES": "(11-12)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Shackled Boots", "Required level": 34, "Dex.": 34, "Int.": 34, "EV": "(62-71)", "ES": "(13-15)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Trapper Boots", "Required level": 41, "Dex.": 40, "Int.": 40, "EV": "(74-85)", "ES": "(16-18)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Ambush Boots", "Required level": 47, "Dex.": 45, "Int.": 45, "EV": "(85-95)", "ES": "(18-20)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Carnal Boots", "Required level": 55, "Dex.": 52, "Int.": 52, "EV": "(99-117)", "ES": "(20-24)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Assassin's Boots", "Required level": 63, "Dex.": 62, "Int.": 62, "EV": "(121-139)", "ES": "(25-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Murder Boots", "Required level": 69, "Dex.": 82, "Int.": 42, "EV": "(185-213)", "ES": "(18-21)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Fugitive Boots", "Required level": 70, "Dex.": 56, "Int.": 76, "EV": "(112-129)", "ES": "(32-37)", "Stats": "+(13-17)% to Chaos Resistance", "Best" : 1},
+    {"Item": "Two-Toned Boots", "Required level": 70, "Dex.": 62, "Int.": 62, "EV": "(126-145)", "ES": "(26-30)", "Stats": "+(8-12)% to Cold and Lightning Resistances", "Best" : 1},
+    {"Item": "Infiltrator Boots", "Required level": 78, "Dex.": 85, "Int.": 85, "EV": "(176-203)", "ES": "(35-41)", "Stats": "N/A", "Best": 0},
+    {"Item": "Phantom Boots", "Required level": 84, "Dex.": 98, "Int.": 98, "EV": "(205-236)", "ES": "(41-47)", "Stats": "N/A", "Best": 1}
+  ]
+}
+,
+{
+  "Ward (Strength/Dexterity/Intelligence)": [
+    {"Item": "Runic Greaves", "Required level": 24, "Str.": 20, "Dex.": 20, "Int.": 20, "WD": "(24-28)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Runic Sollerets", "Required level": 48, "Str.": 37, "Dex.": 37, "Int.": 37, "WD": "(62-71)", "Stats": "N/A", "Best" : 0},
+    {"Item": "Runic Sabatons", "Required level": 69, "Str.": 46, "Dex.": 46, "Int.": 46, "WD": "(102-117)", "Stats": "N/A", "Best" : 1}
+  ]
+}
+]

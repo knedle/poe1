@@ -7,8 +7,8 @@
     ['Heist brooch helper', 'heist/'],
     ['Debuff icons', 'debuff/'],
     ['Vendor prices', 'vendor-prices.html'],
+    ['Armour list', 'armour/'],
     ['Heist item prices', 'https://poe1-heist-replica-prices.onrender.com/'],
-    ['PoE armour', 'https://poe-armour.3tecky.cz/'],
   ];
   const here = location.pathname.replace(/index\.html$/, '');
   const nav = document.createElement('nav');
