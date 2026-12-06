@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Path of Exile – debuff icons</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <style>
+    :root {
+      --s: 48px;            /* velikost ikony */
+      --cols: 16;           /* sloupce atlasu (prepise se z JSON) */
+      --bg: #14110f;
+      --panel: #1e1a17;
+      --text: #d8cfc4;
+      --muted: #8f8579;
+      --accent: #c8a46a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px 20px 40px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    h1 { margin: 0 0 4px; font-size: 1.6em; color: var(--accent); font-weight: 600; }
+    .lead { margin: 0 0 20px; color: var(--muted); }
+    #blocks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+      gap: 20px;
+      align-items: start;
+    }
+    .block {
+      background: var(--panel);
+      border: 1px solid #2e2823;
+      border-radius: 8px;
+      padding: 12px 16px 16px;
+    }
+    .block > h2 { margin: 0 0 4px; font-size: 1.3em; }
+    .block > p { margin: 0 0 8px; color: var(--muted); font-size: .9em; }
+    h3 { margin: 14px 0 6px; font-size: 1em; color: var(--accent); font-weight: 600; }
+    h3 small { color: var(--muted); font-weight: 400; }
+    .grid { display: flex; flex-wrap: wrap; gap: 2px; }
+
+    /* slot = ikona + ramecek pres ni */
+    .slot {
+      position: relative;
+      display: grid;
+      place-items: center;
+      cursor: help;
+      border-radius: 4px;
+    }
+    .slot:hover, .slot.active { background: rgba(200, 164, 106, .15); }
+    .icon {
+      width: var(--s);
+      height: var(--s);
+      background-image: url(img/icons.webp);
+      background-repeat: no-repeat;
+      background-size: calc(var(--cols) * var(--s)) auto;
+    }
+    .slot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: no-repeat center / 100% 100%;
+      pointer-events: none;
+    }
+    /* hracske ramecky 98x96 kolem ikony 64 px */
+    .player .slot { width: calc(var(--s) * 98 / 64); height: calc(var(--s) * 96 / 64); }
+    .player .slot.debuff::after, .player .slot.mark::after { background-image: url(img/frame-debuff.png); }
+    .player .slot.curse::after { background-image: url(img/frame-curse.png); }
+    /* ramecek u listy zivota nepritele 66x66 kolem ikony 64 px */
+    .monster .slot { width: calc(var(--s) * 66 / 64 + 6px); height: calc(var(--s) * 66 / 64 + 6px); }
+    .monster .slot::after { background-image: url(img/frame-enemy.png); inset: 3px; }
+    .monster .slot.enemy::after { display: none; }
+
+    #tip {
+      position: fixed;
+      z-index: 10;
+      max-width: 340px;
+      max-height: calc(100vh - 16px);
+      overflow: auto;
+      padding: 8px 12px;
+      background: #0b0908f2;
+      border: 1px solid #5c4a30;
+      border-radius: 4px;
+      box-shadow: 0 4px 16px #000a;
+      pointer-events: none;
+      font-size: .9em;
+    }
+    #tip[hidden] { display: none; }
+    #tip .name { color: var(--accent); font-weight: 600; }
+    #tip .desc { margin: 0 0 6px; }
+    #tip .desc:last-child { margin-bottom: 0; }
+    #tip .cat { color: var(--muted); font-size: .85em; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
+    #error { color: #e07a5f; }
+    footer { margin-top: 24px; color: var(--muted); font-size: .8em; }
+  </style>
+</head>
+<body>
+
+<h1>Path of Exile – debuff icons</h1>
+<p class="lead">All debuff icons from the game client. Hover (or tap) an icon to see its name and description.</p>
+<p id="error" hidden></p>
+
+<div id="blocks">
+  <section class="block player" id="player">
+    <h2>Player</h2>
+    <p>As shown in your buff bar (curses have their own frame).</p>
+  </section>
+  <section class="block monster" id="monster">
+    <h2>Monster</h2>
+    <p>As shown next to the enemy life bar.</p>
+  </section>
+</div>
+
+<div id="tip" hidden></div>
+
+<footer>Data and icons extracted from the Path of Exile client. Path of Exile is a trademark of Grinding Gear Games; this is an unofficial fan page.</footer>
+
+<script>
+  const SECTIONS = [
+    ['debuff', 'Debuffs'],
+    ['curse', 'Curses'],
+    ['mark', 'Marks'],
+  ];
+  const CAT_LABEL = { debuff: 'Debuff', curse: 'Curse', mark: 'Mark', enemy: 'Monster status' };
+  const tip = document.getElementById('tip');
+  let pinned = null; // slot otevreny klepnutim (dotyk)
+
+  function iconDiv(i, data) {
+    const d = document.createElement('div');
+    d.className = 'icon';
+    const x = i % data.cols, y = Math.floor(i / data.cols);
+    d.style.backgroundPosition = `calc(${-x} * var(--s)) calc(${-y} * var(--s))`;
+    return d;
+  }
+
+  function slot(i, cat, entries, data) {
+    const s = document.createElement('div');
+    s.className = 'slot ' + cat;
+    s.appendChild(iconDiv(i, data));
+    s.tipData = { cat, entries };
+    s.setAttribute('aria-label', entries.map(e => e.name).join(', '));
+    s.tabIndex = 0;
+    return s;
+  }
+
+  function section(block, title, slots) {
+    const h = document.createElement('h3');
+    h.innerHTML = `${title} <small>(${slots.length})</small>`;
+    const g = document.createElement('div');
+    g.className = 'grid';
+    slots.forEach(s => g.appendChild(s));
+    block.append(h, g);
+  }
+
+  function render(data) {
+    document.documentElement.style.setProperty('--cols', data.cols);
+    for (const id of ['player', 'monster']) {
+      const block = document.getElementById(id);
+      for (const [cat, title] of SECTIONS) {
+        const items = data.debuffs.filter(d => d.cat === cat);
+        section(block, title, items.map(d => slot(d.icon, cat, d.entries, data)));
+      }
+    }
+    section(document.getElementById('monster'), 'Resistances & armour <small>– temporary</small>',
+      data.enemy.map(e => slot(e.icon, 'enemy', [{ name: e.label, desc: '' }], data)));
+  }
+
+  // --- tooltip ---
+  function fillTip(s) {
+    const { cat, entries } = s.tipData;
+    tip.replaceChildren();
+    const c = document.createElement('div');
+    c.className = 'cat';
+    c.textContent = CAT_LABEL[cat];
+    tip.appendChild(c);
+    for (const e of entries) {
+      const n = document.createElement('div');
+      n.className = 'name';
+      n.textContent = e.name;
+      const p = document.createElement('p');
+      p.className = 'desc';
+      p.textContent = e.desc;
+      tip.append(n, p);
+    }
+    tip.hidden = false;
+  }
+
+  // umisti tooltip vedle bodu (x, y), ale vzdy cely do okna
+  function placeTip(x, y) {
+    const m = 8, gap = 14;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let left = x + gap, top = y + gap;
+    if (left + w > innerWidth - m) left = x - gap - w;
+    if (top + h > innerHeight - m) top = innerHeight - m - h;
+    tip.style.left = Math.max(m, left) + 'px';
+    tip.style.top = Math.max(m, top) + 'px';
+  }
+
+  function hideTip() {
+    tip.hidden = true;
+    if (pinned) pinned.classList.remove('active');
+    pinned = null;
+  }
+
+  document.addEventListener('pointerover', ev => {
+    if (ev.pointerType !== 'mouse') return;
+    const s = ev.target.closest('.slot');
+    if (s && !pinned) fillTip(s);
+  });
+  document.addEventListener('pointermove', ev => {
+    if (ev.pointerType !== 'mouse' || pinned) return;
+    if (ev.target.closest('.slot')) placeTip(ev.clientX, ev.clientY);
+    else tip.hidden = true;
+  });
+  // klepnuti (dotyk) / klik: otevre tooltip u ikony, dalsi klepnuti jinam zavre
+  let lastPointer = 'mouse';
+  document.addEventListener('pointerdown', ev => { lastPointer = ev.pointerType; });
+  document.addEventListener('click', ev => {
+    if (lastPointer === 'mouse') return; // mys ma hover
+    const s = ev.target.closest('.slot');
+    if (!s || s === pinned) { hideTip(); return; }
+    hideTip();
+    pinned = s;
+    s.classList.add('active');
+    fillTip(s);
+    const r = s.getBoundingClientRect();
+    placeTip(r.right - 14, r.bottom - 14);
+  });
+  // klavesnice
+  document.addEventListener('focusin', ev => {
+    const s = ev.target.closest('.slot');
+    if (!s) return;
+    fillTip(s);
+    const r = s.getBoundingClientRect();
+    placeTip(r.right - 14, r.bottom - 14);
+  });
+  document.addEventListener('focusout', () => { if (!pinned) tip.hidden = true; });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') hideTip(); });
+  addEventListener('scroll', hideTip, { passive: true });
+
+  fetch('json/debuffs.json')
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(err => {
+      const e = document.getElementById('error');
+      e.hidden = false;
+      e.textContent = location.protocol === 'file:'
+        ? 'This page must be opened over HTTP, e.g. run: python -m http.server 8000'
+        : 'Could not load json/debuffs.json (' + err.message + ').';
+    });
+</script>
+
+</body>
+</html>

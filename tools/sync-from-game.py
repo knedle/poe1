@@ -167,6 +167,8 @@ def main():
     (ROOT / "img").mkdir(exist_ok=True)
     (ROOT / "json").mkdir(exist_ok=True)
     atlas.save(ROOT / "img/icons.webp", quality=90, method=6)
+    fav = next(i for i, (f, g) in enumerate(items) if any(e["name"] == "Shocked" for e in g["entries"]))
+    atlas.crop(((fav % COLS) * CELL, (fav // COLS) * CELL, (fav % COLS + 1) * CELL, (fav // COLS + 1) * CELL)).resize((32, 32), Image.LANCZOS).save(ROOT / "img/favicon.png")
     for out, name in FRAMES.items():
         im = ui_crop(ui, name)
         im.save(ROOT / f"img/{out}.png", optimize=True)
