@@ -22,6 +22,8 @@ Přepíše `json/debuffs.json`, `img/icons.webp`, `img/frame-*.png`, `img/favico
 - Sekce „Resistances & armour“ u moba je dočasná: ikony `IconEnemyResistance*` / `IconEnemyArmour*` (weak/strong) nemají v datech popis, popisky jsou ručně v `ENEMY` v generátoru.
 - Barva ikony (`color` v JSON, filtr na stránce) se počítá v generátoru (`main_color`): převažující odstín pixelů vážený sytostí a jasem, intervaly v `HUES` (red/orange/yellow/green/blue/purple), málo syté nebo tmavé ikony = `grey`. Tyrkysová spadá do `blue`. Seznam barev na stránce (`COLORS` v `index.html`) musí odpovídat.
 - Herní markup v textech (`[PlayerItemRarity|Item Rarity]`) se čistí funkcí `clean`; filtr `[DNT`/`UNUSED` se kontroluje na surovém textu, před čištěním.
+- Popisy jsou ve hře psané pro hráče („You are…“). Blok Monster je převádí za běhu funkcí `toEnemy` v `index.html` na 3. osobu („The enemy is…“, „…its…“, předmět „against you“ → „against it“); JSON zůstává původní. Heuristika: „you“ je podmět na začátku věty/vedlejší věty (`SUBJ_BEFORE`), sloveso se časuje (`third`), výjimky v `KEEP`/`NOT_VERB`. Po přegenerování dat projít výstup na nové popisy.
+- Lišta odkazů nahoře (`#sites`) = ostatní PoE1 weby (poe-heist, heist ceny, vendor prices, poe-armour); při novém PoE1 webu doplnit.
 - DDS: sRGB formáty (DXGI 29/72/78/99) se v hlavičce přepisují na UNORM (−1), jinak je Pillow neotevře.
 
 `data/` je v `.gitignore` (lokálně rozbalená surová data), grafika GGG jde do repa jen jako vygenerované výstupy v `img/`.

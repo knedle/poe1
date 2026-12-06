@@ -141,10 +141,20 @@
     #tip .desc { white-space: pre-line; }
     #tip .cat { color: var(--muted); font-size: .85em; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; column-span: all; }
     #error { color: #e07a5f; }
+    #sites { text-align: right; font-size: .9em; color: var(--muted); margin-bottom: 4px; }
+    #sites a { color: var(--accent); text-decoration: none; }
+    #sites a:hover { text-decoration: underline; }
     footer { margin-top: 24px; color: var(--muted); font-size: .8em; }
   </style>
 </head>
 <body>
+
+<nav id="sites" aria-label="Other Path of Exile 1 tools">
+  <a href="https://knedle.github.io/poe-heist/">Heist brooch helper</a> |
+  <a href="https://poe1-heist-replica-prices.onrender.com/">Heist item prices</a> |
+  <a href="https://knedle.github.io/poe1/vendor-prices.html">Vendor prices</a> |
+  <a href="https://poe-armour.3tecky.cz/">PoE armour</a>
+</nav>
 
 <h1>Path of Exile – debuff icons</h1>
 <p class="lead">All debuff icons from the game client. Hover (or tap) an icon to see its name and description.</p>
@@ -163,7 +173,7 @@
   </section>
   <section class="block monster" id="monster">
     <h2>Monster</h2>
-    <p>As shown next to the enemy life bar.</p>
+    <p>As shown next to the enemy life bar. Descriptions are reworded from the player's "you" to the enemy.</p>
   </section>
 </div>
 
@@ -188,6 +198,40 @@
     ['purple', 'Purple', '#8e44ad'],
     ['grey', 'Grey / dark', '#8a8a8a'],
   ];
+  // --- popisy pro blok Monster: hra je pise pro hrace ("You are..."), prevod na 3. osobu ---
+  const IRREG = { are: 'is', have: 'has', do: 'does', go: 'goes', were: 'was', "aren't": "isn't", "don't": "doesn't" };
+  const KEEP = new Set(['can', 'cannot', "can't", 'will', "won't", 'may', 'must', 'should', 'would', 'could', 'might', 'did', 'was', 'had', 'is', 'gains']);
+  // slova po "you", ktera nejsou sloveso ("You and your Minions", herni preklep "You Critical Strike")
+  const NOT_VERB = new Set(['and', 'or', 'to', 'when', 'as', 'with', 'from', 'more', 'less', 'for', 'by', 'in', 'on', 'at', 'of', 'if', 'that', 'per', 'while', 'critical', 'the', 'a', 'an']);
+  // "you" je podmet na zacatku vety / vedlejsi vety; jinak je to predmet ("against you")
+  const SUBJ_BEFORE = /(^|[.!?:;,]\s*|\b(?:and|or|but|if|when|while|as|until|unless|before|after|that|so|because|longer|once|whenever|where|damage)\s+)$/i;
+  const SENT_START = /(^|[.!?]\s+)$/;
+  function third(verb) {
+    const l = verb.toLowerCase();
+    if (IRREG[l]) return IRREG[l];
+    if (KEEP.has(l) || NOT_VERB.has(l) || !/^[a-z]+$/.test(l)) return verb;
+    if (/(s|sh|ch|x|z|o)$/.test(l)) return verb + 'es';
+    if (/[^aeiou]y$/.test(l)) return verb.slice(0, -1) + 'ies';
+    return verb + 's';
+  }
+  function toEnemy(text) {
+    const subject = (off, s) => SUBJ_BEFORE.test(s.slice(0, off));
+    const who = (off, s) => (SENT_START.test(s.slice(0, off)) ? 'The enemy' : 'it');
+    let t = text
+      .replace(/\byou're\b/gi, m => m[0] + 'ou are')
+      .replace(/\byou've\b/gi, m => m[0] + 'ou have')
+      .replace(/\byourself\b/gi, 'itself')
+      .replace(/\byour\b/gi, (m, off, s) => (SENT_START.test(s.slice(0, off)) ? "The enemy's" : 'its'));
+    t = t.replace(/\byou(\s+)(also|still|now|only|always|never)(\s+)([A-Za-z']+)/gi, (m, a, adv, b, v, off, s) =>
+      subject(off, s) ? `${who(off, s)}${a}${adv}${b}${third(v)}` : m);
+    t = t.replace(/\byou(\s+)([A-Za-z']+)/gi, (m, a, v, off, s) =>
+      subject(off, s) ? `${who(off, s)}${a}${third(v)}` : m);
+    // druhe sloveso v souvetí: "... and have ..." -> "and has"
+    t = t.replace(/\b(and|but|or)(\s+)(have|are|take|deal|die|lose|gain|grant|move|recover)\b/g, (m, c, sp, v) => `${c}${sp}${third(v)}`);
+    // zbyle "you" = predmet
+    return t.replace(/\byou\b/gi, (m, off, s) => (SENT_START.test(s.slice(0, off)) ? 'The enemy' : 'it'));
+  }
+
   const tip = document.getElementById('tip');
   const filter = { q: '', color: null };
   let pinned = null;      // slot otevreny klepnutim (dotyk)
@@ -304,6 +348,7 @@
   // --- tooltip ---
   function fillTip(s) {
     const { cat, entries } = s.tipData;
+    const enemy = !!s.closest('.monster');
     // stejne popisy sloucit: "Name A, Name B" + popis
     const groups = new Map();
     for (const e of entries) {
@@ -325,7 +370,7 @@
       if (desc) {
         const p = document.createElement('div');
         p.className = 'desc';
-        p.textContent = desc;
+        p.textContent = enemy ? toEnemy(desc) : desc;
         g.appendChild(p);
       }
       tip.appendChild(g);
