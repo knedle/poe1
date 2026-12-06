@@ -19,6 +19,14 @@ v inventáři. Řetěz jde od Scroll of Wisdom až po Orb of Alchemy.
 
 Data z [poewiki.net/wiki/Currency](https://www.poewiki.net/wiki/Currency), sekce *Vendor prices chart*.
 
+### [Debuff Icons](https://knedle.github.io/poe1-debuff/)
+
+Živě na **https://knedle.github.io/poe1-debuff/** (samostatné repo `knedle/poe1-debuff`).
+
+Ikonkový přehled všech debuffů, curse a marků ze hry – zvlášť jak je vidí hráč u sebe
+a jak se ukazují u lišty života nepřítele. Po najetí myší název a popis, nahoře vyhledávání
+a filtr podle barvy ikony.
+
 ---
 
 ## Chystá se
